@@ -2725,7 +2725,7 @@
                     "two_state": false
                   },
                   "logic": {
-                    "on_enter": "AnswerVisible(CurrentQuestion(),[2,3,4])",
+                    "on_enter": "var c1=[1,2,3];\nAnswerVisible(\"Q3-1_1\",c1);",
                     "on_next": "",
                     "rules": [
                       {
