@@ -390,7 +390,7 @@
                   "answers": [],
                   "topics": [],
                   "min": "1",
-                  "max": "10",
+                  "max": "1",
                   "unit": "",
                   "display_columns": 1,
                   "no_answer": false,
@@ -13215,7 +13215,7 @@
                   "answers": [],
                   "topics": [],
                   "min": "1",
-                  "max": "10",
+                  "max": "1",
                   "unit": "",
                   "display_columns": 1,
                   "no_answer": false,
@@ -18756,6 +18756,38 @@
                       },
                       "logic": {
                         "on_enter": "AnswerVisible(CurrentQuestion(),[1,2,3]);\nif(!Contains(H1,[1,2,3,4,5,6])){AnswerVisible(CurrentQuestion(),[1],false,false);};\nif(!Contains(H1,[7,8])){AnswerVisible(CurrentQuestion(),[2],false,false);};\nif(!Contains(H1,[9,10,11,12])){AnswerVisible(CurrentQuestion(),[3],false,false);};",
+                        "on_next": "",
+                        "rules": []
+                      },
+                      "conjoint": {},
+                      "number_grid": {},
+                      "form": {}
+                    },
+                    {
+                      "id": "GPS-D2",
+                      "type": "GPS",
+                      "text": "PVV ghi nhận GPS",
+                      "note": "",
+                      "media": "",
+                      "record": false,
+                      "readonly": false,
+                      "answers": [],
+                      "topics": [],
+                      "min": "",
+                      "max": "",
+                      "unit": "",
+                      "display_columns": 1,
+                      "no_answer": false,
+                      "integer_only": true,
+                      "realtime": false,
+                      "realcam": false,
+                      "options": {
+                        "answer_random": false,
+                        "topic_random": false,
+                        "search": false
+                      },
+                      "logic": {
+                        "on_enter": "",
                         "on_next": "",
                         "rules": []
                       },
