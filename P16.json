@@ -8860,9 +8860,1007 @@
               "conjoint": {},
               "number_grid": {},
               "form": {}
-            }
+            }            
           ],
           "children": []
+        },
+        {
+          "id": "CC1",
+          "type": "SINGLE",
+          "text": "Nhận định nào dưới đây miêu tả chính xác nhất trình độ học vấn cao nhất của người có thu nhập chính trong gia đình chị?\nPVV hỏi đáp viên và ghi nhận code tương ứng",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Mù chữ/Không biết chữ",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Biết đọc nhưng không đi học chính quy",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Học tiểu học nhưng chưa tốt nghiệp",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Tốt nghiệp tiểu học",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Học trung học cơ sở nhưng chưa tốt nghiệp",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "6. Tốt nghiệp trung học cơ sở",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "7. Học trung học phổ thông nhưng chưa tốt nghiệp",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "8. Tốt nghiệp trung học phổ thông",
+              "code": "8",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "9. Học cao đẳng/ đại học nhưng chưa tốt nghiệp",
+              "code": "9",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "10. Tốt nghiệp cao đẳng/ đại học",
+              "code": "10",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "11. Học cao học nhưng chưa hoàn tất",
+              "code": "11",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "12. Hoàn tất chương trình cao học",
+              "code": "12",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "CC2",
+          "type": "SINGLE",
+          "text": "Nhà chị có bao nhiêu phòng? Vui lòng tính luôn phòng tắm, nhà vệ sinh và nhà bếp nhưng không tính gác xép (tầng áp mái) và tầng hầm, trừ khi chúng được dùng để ở. \nLưu ý: Đối với phòng có cả nhà vệ sinh & nhà tắm trong cùng phòng thì chỉ được tính là 1 phòng",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "5",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "6",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "7",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "8",
+              "code": "8",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "9",
+              "code": "9",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "10",
+              "code": "10",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "11",
+              "code": "11",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "12+",
+              "code": "12",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "CC3",
+          "type": "MULTI",
+          "text": "Nhà chị hiện đang có những hệ thống tiện ích nào sau đây?",
+          "note": "SHOWTABLET",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Điện",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Hệ thống cung cấp gas (có ống dẫn trực tiếp vào nhà)",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Hệ thống sưởi trung tâm",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Điều hòa không khí/Máy lạnh (lắp đặt sẵn KHÔNG PHẢI dạng di chuyển được)",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Hệ thống an ninh điện tử cho gia đình (vd: chuông báo chống trộm)",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "6. Toilet có hệ thống dội nước, có hoặc không có bệ ngồi (KHÔNG xả bằng cách dùng xô dội)",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "7. Toilet/ bồn vệ sinh không có hệ thông dội nước, có hoặc không có bệ ngồi",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "1",
+          "max": "999",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": [
+              {
+                "condition": "(!Contains(CurrentQuestion(),[1]))||(!Contains(CurrentQuestion(),[6,7]))",
+                "action": "Hard",
+                "message": "NGƯNG",
+                "goto": ""
+              }
+            ]
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "CC4",
+          "type": "MULTI",
+          "text": "Nhà chị hiện đang sở hữu những thiết bị/vật dụng nào sau đây?",
+          "note": "SHOWTABLET",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Bồn rửa dành cho nhà bếp",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Bàn ăn (chỉ dùng cho mục đích ăn)",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Bếp dầu/bếp ga mini",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Tủ lạnh (loại đứng riêng – có thể có ngăn đá nhưng KHÔNG PHẢI dạng ngăn đá có cửa riêng)",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Tủ lạnh kèm tủ đông (tức là phần tủ đông có cửa riêng, tách rời với phần tủ lạnh)",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "6. Tủ đông",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "7. Bếp ga lớn, bếp nướng, lò nướng",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "8. Máy hút bụi",
+              "code": "8",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "9. Ấm đun nước bằng điện",
+              "code": "9",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "10. Lò vi sóng",
+              "code": "10",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "11. Máy giặt",
+              "code": "11",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "12. Máy sấy quần áo",
+              "code": "12",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "13. Máy rửa chén đĩa",
+              "code": "13",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "14. Chảo chiên sử dụng bằng điện",
+              "code": "14",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "15. Máy xay sinh tố/ Máy xay thực phẩm bằng điện",
+              "code": "15",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "16. Bàn ủi bằng điện",
+              "code": "16",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "17. Thiết bị lọc nước",
+              "code": "17",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "18. Điện thoại (cố định)",
+              "code": "18",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "19. Máy fax",
+              "code": "19",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "20. Dàn Hi-Fi / stereo (cassette, CD hoặc vinyl)",
+              "code": "20",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "21. Đầu VCD / Đầu máy video / đầu máy ghi băng video",
+              "code": "21",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "22. Đầu ghi DVD (tức là không chỉ là đầu phát DVD)",
+              "code": "22",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "23. Hệ thống định vị điện tử cho xe hơi (‘Sat Nav’) / hệ thống GPS",
+              "code": "23",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "24. Thiết bị kết nối (Docking station) (dành cho MP3 / iPod)",
+              "code": "24",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "25. Hệ thống home cinema / theatre / Hệ thống giải trí/máy HDD đa phương tiện",
+              "code": "25",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "1",
+          "max": "999",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": [
+              {
+                "condition": "Contains(S11,[2,3,4])&&!Contains(CurrentQuestion(),[11])",
+                "action": "Hard",
+                "message": "SAI LOGIC",
+                "goto": ""
+              }
+            ]
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "CC5",
+          "type": "NUMBER_GRID",
+          "text": "Xin cho biết số lượng mỗi loại vật dụng/ thiết bị sau đang được sử dụng trong gia đình bạn?\n",
+          "note": "SHOWTABLET",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [],
+          "topics": [],
+          "min": "0",
+          "max": "999999999",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "topic_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {
+            "headers": {
+              "topic": "",
+              "before": [],
+              "code": "",
+              "after": []
+            },
+            "rows": [
+              {
+                "topic": "Xe hơi",
+                "before": [],
+                "code": 1,
+                "after": []
+              },
+              {
+                "topic": "Xe đạp/xe xích lô kéo",
+                "before": [],
+                "code": 2,
+                "after": []
+              },
+              {
+                "topic": "Radio (không tính loại được tích hợp vào hệ thống Hi-Fi hay đồng hồ radio, không có chức năng nghe cassette hay CD)",
+                "before": [],
+                "code": 3,
+                "after": []
+              },
+              {
+                "topic": "Đồng hồ radio",
+                "before": [],
+                "code": 4,
+                "after": []
+              },
+              {
+                "topic": "Máy tính để bàn",
+                "before": [],
+                "code": 5,
+                "after": []
+              },
+              {
+                "topic": "Máy tính xách tay",
+                "before": [],
+                "code": 6,
+                "after": []
+              },
+              {
+                "topic": "Máy chụp hình (không phải dạng kỹ thuật số)",
+                "before": [],
+                "code": 7,
+                "after": []
+              },
+              {
+                "topic": "Máy chụp hình (kỹ thuật số)",
+                "before": [],
+                "code": 8,
+                "after": []
+              },
+              {
+                "topic": "Máy quay phim (không phải dạng kỹ thuật số)",
+                "before": [],
+                "code": 9,
+                "after": []
+              },
+              {
+                "topic": "Máy quay phim (kỹ thuật số)",
+                "before": [],
+                "code": 10,
+                "after": []
+              },
+              {
+                "topic": "Máy CD cá nhân/ máy cassette",
+                "before": [],
+                "code": 11,
+                "after": []
+              },
+              {
+                "topic": "Máy MP3 / iPod",
+                "before": [],
+                "code": 12,
+                "after": []
+              },
+              {
+                "topic": "Điện thoại di động không có chức năng email / điện thoại trên xe hơi",
+                "before": [],
+                "code": 13,
+                "after": []
+              },
+              {
+                "topic": "Điện thoại di động có chức năng gửi nhận email",
+                "before": [],
+                "code": 14,
+                "after": []
+              },
+              {
+                "topic": "Thiết bị chơi game (tại nhà hoặc di chuyển được / cầm tay)",
+                "before": [],
+                "code": 15,
+                "after": []
+              },
+              {
+                "topic": "TV trắng đen",
+                "before": [],
+                "code": 16,
+                "after": []
+              },
+              {
+                "topic": "TV màu CRT/TV màu thường (cathode ray tube)",
+                "before": [],
+                "code": 17,
+                "after": []
+              },
+              {
+                "topic": "TV màu LCD / TV Plasma",
+                "before": [],
+                "code": 18,
+                "after": []
+              }
+            ]
+          },
+          "form": {}
+        },
+        {
+          "id": "CC6",
+          "type": "MULTI",
+          "text": "Gia đình bạn hiện có những dụng cụ thể thao hoặc giải trí nào sau đây?",
+          "note": "SHOWTABLET",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Dụng cụ chơi golf",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Thiết bị lặn/lướt ván",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Thiết bị trượt tuyết/ trượt ván trên tuyết/ trượt băng",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Thiết bị chơi tàu lượn/ diều lượn / nhảy dù (không gắn động cơ)",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Máy chạy bộ / các máy tập gym khác",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "6. Ca-nô (thuyền máy) / thuyền buồm",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "7. Hồ bơi",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "8. Dụng cụ âm nhạc (vd: piano, violin ...)",
+              "code": "8",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "9. Bồn tắm nóng / bồn tắm thủy lực (Jacuzzi) / phòng xông hơi (Sauna)",
+              "code": "9",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "99. Không có",
+              "code": "99",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": true,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "1",
+          "max": "999",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "LSM",
+          "type": "SINGLE",
+          "text": "Tổng điểm LSM {0}\nPVV ghi nhận điểm LSM của đáp viên ",
+          "note": "SHOWTABLET",
+          "media": "",
+          "record": false,
+          "readonly": true,
+          "answers": [
+            {
+              "text": "0. LSM 0",
+              "code": "0",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "1. LSM 1",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2. LSM 2",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3. LSM 3",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4. LSM 4",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "5. LSM 5",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "6. LSM 6",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "7. LSM 7",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "8. LSM 8",
+              "code": "8",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "9. LSM 9",
+              "code": "9",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "10. LSM 10",
+              "code": "10",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "11. LSM 11",
+              "code": "11",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "12. LSM 12",
+              "code": "12",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "13. LSM 13",
+              "code": "13",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "14. LSM 14",
+              "code": "14",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "15. LSM 15",
+              "code": "15",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "16. LSM 16",
+              "code": "16",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "17. LSM 17",
+              "code": "17",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "18. LSM 18",
+              "code": "18",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "19. LSM 19",
+              "code": "19",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "var a = DiemTong();\nSetQuestionText(CurrentQuestion(),[a]);\nif(a<=130){SetAnswer(LSM,[1]);};\nif((a>=131)&&(a<=175)){SetAnswer(LSM,[2]);};\nif((a>=176)&&(a<=215)){SetAnswer(LSM,[3]);};\nif((a>=216)&&(a<=260)){SetAnswer(LSM,[4]);};\nif((a>=261)&&(a<=305)){SetAnswer(LSM,[5]);};\nif((a>=306)&&(a<=350)){SetAnswer(LSM,[6]);};\nif((a>=351)&&(a<=400)){SetAnswer(LSM,[7]);};\nif((a>=401)&&(a<=455)){SetAnswer(LSM,[8]);};\nif((a>=456)&&(a<=520)){SetAnswer(LSM,[9]);};\nif((a>=521)&&(a<=595)){SetAnswer(LSM,[10]);};\nif((a>=596)&&(a<=675)){SetAnswer(LSM,[11]);};\nif((a>=676)&&(a<=770)){SetAnswer(LSM,[12]);};\nif((a>=771)&&(a<=875)){SetAnswer(LSM,[13]);};\nif((a>=876)&&(a<=990)){SetAnswer(LSM,[14]);};\nif((a>=991)&&(a<=1125)){SetAnswer(LSM,[15]);};\nif((a>=1126)&&(a<=1275)){SetAnswer(LSM,[16]);};\nif((a>=1276)&&(a<=1445)){SetAnswer(LSM,[17]);};\nif((a>=1446)&&(a<=1850)){SetAnswer(LSM,[18]);};\nif(a>=1851){SetAnswer(LSM,[19]);};",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
         },
         {
           "id": "ChapterEnd",
