@@ -121,7 +121,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "((Answered(CurrentQuestion())>1150)&&(Answered(CurrentQuestion())<4001))||((Answered(CurrentQuestion())>4150)&&(Answered(CurrentQuestion())<10001))||((Answered(CurrentQuestion())>10150)&&(Answered(CurrentQuestion())<40001))",
+                    "condition": "((Answer(CurrentQuestion())>1150)&&(Answer(CurrentQuestion())<4001))||((Answer(CurrentQuestion())>4150)&&(Answer(CurrentQuestion())<10001))||((Answer(CurrentQuestion())>10150)&&(Answer(CurrentQuestion())<40001))",
                     "action": "Hard",
                     "message": "ID KHÔNG PHÙ HỢP",
                     "goto": ""
