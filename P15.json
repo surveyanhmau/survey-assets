@@ -2262,7 +2262,7 @@
                     "two_state": false
                   },
                   "logic": {
-                    "on_enter": "if(ContainsChoice(P5,1,[1])&&ContainsChoice(P5,2,[1])&&ContainsChoice(P5,3,[1])&&ContainsChoice(P5,4,[1])&&ContainsChoice(P5,5,[1])&&ContainsChoice(P5,6,[1])&&ContainsChoice(P5,7,[1])&&ContainsChoice(P5,8,[1])&&ContainsChoice(P5,9,[1])&&ContainsChoice(P5,10,[1])&&ContainsChoice(P5,11,[1])&&ContainsChoice(P5,12,[1])){QuestionHide()};\nTopicVisible(CurrentQuestion(),[1,2,3,4,5,6,7,8,9,10,11,12]);\nif(ContainsChoice(P5,1,[1])){TopicVisible(CurrentQuestion(),[1],false,false);}\nif(ContainsChoice(P5,1,[2])){TopicVisible(CurrentQuestion(),[2],false,false);}\nif(ContainsChoice(P5,1,[3])){TopicVisible(CurrentQuestion(),[3],false,false);}\nif(ContainsChoice(P5,1,[4])){TopicVisible(CurrentQuestion(),[4],false,false);}\nif(ContainsChoice(P5,1,[5])){TopicVisible(CurrentQuestion(),[5],false,false);}\nif(ContainsChoice(P5,1,[6])){TopicVisible(CurrentQuestion(),[6],false,false);}\nif(ContainsChoice(P5,1,[7])){TopicVisible(CurrentQuestion(),[7],false,false);}\nif(ContainsChoice(P5,1,[8])){TopicVisible(CurrentQuestion(),[8],false,false);}\nif(ContainsChoice(P5,1,[9])){TopicVisible(CurrentQuestion(),[9],false,false);}\nif(ContainsChoice(P5,1,[10])){TopicVisible(CurrentQuestion(),[10],false,false);}\nif(ContainsChoice(P5,1,[11])){TopicVisible(CurrentQuestion(),[11],false,false);}\nif(ContainsChoice(P5,1,[12])){TopicVisible(CurrentQuestion(),[12],false,false);}",
+                    "on_enter": "if(ContainsChoice(P5,1,[1])&&ContainsChoice(P5,2,[1])&&ContainsChoice(P5,3,[1])&&ContainsChoice(P5,4,[1])&&ContainsChoice(P5,5,[1])&&ContainsChoice(P5,6,[1])&&ContainsChoice(P5,7,[1])&&ContainsChoice(P5,8,[1])&&ContainsChoice(P5,9,[1])&&ContainsChoice(P5,10,[1])&&ContainsChoice(P5,11,[1])&&ContainsChoice(P5,12,[1])){QuestionHide()};\nTopicVisible(CurrentQuestion(),[1,2,3,4,5,6,7,8,9,10,11,12]);\nif(ContainsChoice(P5,1,[1])){TopicVisible(CurrentQuestion(),[1],false,false);}\nif(ContainsChoice(P5,2,[1])){TopicVisible(CurrentQuestion(),[2],false,false);}\nif(ContainsChoice(P5,3,[1])){TopicVisible(CurrentQuestion(),[3],false,false);}\nif(ContainsChoice(P5,4,[1])){TopicVisible(CurrentQuestion(),[4],false,false);}\nif(ContainsChoice(P5,5,[1])){TopicVisible(CurrentQuestion(),[5],false,false);}\nif(ContainsChoice(P5,6,[1])){TopicVisible(CurrentQuestion(),[6],false,false);}\nif(ContainsChoice(P5,7,[1])){TopicVisible(CurrentQuestion(),[7],false,false);}\nif(ContainsChoice(P5,8,[1])){TopicVisible(CurrentQuestion(),[8],false,false);}\nif(ContainsChoice(P5,9,[1])){TopicVisible(CurrentQuestion(),[9],false,false);}\nif(ContainsChoice(P5,10,[1])){TopicVisible(CurrentQuestion(),[10],false,false);}\nif(ContainsChoice(P5,11,[1])){TopicVisible(CurrentQuestion(),[11],false,false);}\nif(ContainsChoice(P5,12,[1])){TopicVisible(CurrentQuestion(),[12],false,false);}",
                     "on_next": "",
                     "rules": []
                   },
@@ -2725,7 +2725,7 @@
                     "two_state": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "AnswerVisible(CurrentQuestion(),[2,3,4])",
                     "on_next": "",
                     "rules": [
                       {
