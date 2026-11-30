@@ -1,5 +1,5 @@
 {
-  "functions": "",
+  "functions": "function DiemC1(){\nvar a=0;\nif(Contains(CC1,[1,2,3,4])){a=1};\t\nif(Contains(CC1,[5,6])){a=3};\nif(Contains(CC1,[7,8])){a=4};\nif(Contains(CC1,[9,10,11,12])){a=5};\nreturn a;\n}\nfunction DiemC2(){\nvar a=0;\nif(Contains(CC2,[1,2])){a=2};\t\nif(Contains(CC2,[3,4])){a=3};\nif(Contains(CC2,[5,6])){a=4};\nif(Contains(CC2,[7])){a=5};\nif(Contains(CC2,[8])){a=6};\nif(Contains(CC2,[9])){a=7};\nif(Contains(CC2,[10,11])){a=8};\nif(Contains(CC2,[12])){a=9};\nreturn a;\n}\nfunction DiemC3(){\nvar a=0;\nif(Contains(CC3,[1])){a=a+9};\t\nif(Contains(CC3,[2])){a=a+4};\nif(Contains(CC3,[3])){a=a+4};\t\nif(Contains(CC3,[4])){a=a+4};\t\nif(Contains(CC3,[5])){a=a+5};\nif(Contains(CC3,[6])){a=a+0};\t\nif(Contains(CC3,[7])){a=a-3};\nreturn a;\n}\nfunction DiemC4(){\nvar a=0;\nif(Contains(CC4,[1])){a=a+4};\t\nif(Contains(CC4,[2])){a=a+3};\nif(Contains(CC4,[3])){a=a-3};\t\nif(Contains(CC4,[4])){a=a+1};\t\nif(Contains(CC4,[5])){a=a+3};\nif(Contains(CC4,[6])){a=a+4};\t\nif(Contains(CC4,[7])){a=a+2};\nif(Contains(CC4,[8])){a=a+3};\nif(Contains(CC4,[9])){a=a+2};\nif(Contains(CC4,[10])){a=a+4};\nif(Contains(CC4,[11])){a=a+3};\nif(Contains(CC4,[12])){a=a+4};\nif(Contains(CC4,[13])){a=a+4};\nif(Contains(CC4,[14])){a=a+3};\nif(Contains(CC4,[15])){a=a+2};\nif(Contains(CC4,[16])){a=a+2};\nif(Contains(CC4,[17])){a=a+3};\nif(Contains(CC4,[18])){a=a+3};\nif(Contains(CC4,[19])){a=a+4};\nif(Contains(CC4,[20])){a=a+3};\nif(Contains(CC4,[21])){a=a+3};\nif(Contains(CC4,[22])){a=a+3};\nif(Contains(CC4,[23])){a=a+5};\nif(Contains(CC4,[24])){a=a+5};\nif(Contains(CC4,[25])){a=a+4};\nreturn a;\n}\nfunction DiemC5(){\nvar diem=0;\nif(AnswerChoice(CC5,1)==1){diem=diem+3;};\nif(AnswerChoice(CC5,1)==2){diem=diem+5;};\nif(AnswerChoice(CC5,1)==3){diem=diem+6;};\nif(AnswerChoice(CC5,1)==4){diem=diem+6;};\nif(AnswerChoice(CC5,1)>=5){diem=diem+6;};\nif(AnswerChoice(CC5,2)==1){diem=diem+0;};\nif(AnswerChoice(CC5,2)==2){diem=diem+2;};\nif(AnswerChoice(CC5,2)==3){diem=diem+3;};\nif(AnswerChoice(CC5,2)==4){diem=diem+4;};\nif(AnswerChoice(CC5,2)>=5){diem=diem+5;};\nif(AnswerChoice(CC5,3)==1){diem=diem+1;};\nif(AnswerChoice(CC5,3)==2){diem=diem+4;};\nif(AnswerChoice(CC5,3)==3){diem=diem+5;};\nif(AnswerChoice(CC5,3)==4){diem=diem+5;};\nif(AnswerChoice(CC5,3)>=5){diem=diem+5;};\nif(AnswerChoice(CC5,4)==1){diem=diem+3;};\nif(AnswerChoice(CC5,4)==2){diem=diem+5;};\nif(AnswerChoice(CC5,4)==3){diem=diem+7;};\nif(AnswerChoice(CC5,4)==4){diem=diem+7;};\nif(AnswerChoice(CC5,4)>=5){diem=diem+7;};\nif(AnswerChoice(CC5,5)==1){diem=diem+4;};\nif(AnswerChoice(CC5,5)==2){diem=diem+8;};\nif(AnswerChoice(CC5,5)==3){diem=diem+8;};\nif(AnswerChoice(CC5,5)==4){diem=diem+8;};\nif(AnswerChoice(CC5,5)>=5){diem=diem+8;};\nif(AnswerChoice(CC5,6)==1){diem=diem+4;};\nif(AnswerChoice(CC5,6)==2){diem=diem+7;};\nif(AnswerChoice(CC5,6)==3){diem=diem+7;};\nif(AnswerChoice(CC5,6)==4){diem=diem+7;};\nif(AnswerChoice(CC5,6)>=5){diem=diem+7;};\nif(AnswerChoice(CC5,7)==1){diem=diem+2;};\nif(AnswerChoice(CC5,7)==2){diem=diem+5;};\nif(AnswerChoice(CC5,7)==3){diem=diem+5;};\nif(AnswerChoice(CC5,7)==4){diem=diem+5;};\nif(AnswerChoice(CC5,7)>=5){diem=diem+5;};\nif(AnswerChoice(CC5,8)==1){diem=diem+4;};\nif(AnswerChoice(CC5,8)==2){diem=diem+7;};\nif(AnswerChoice(CC5,8)==3){diem=diem+7;};\nif(AnswerChoice(CC5,8)==4){diem=diem+7;};\nif(AnswerChoice(CC5,8)>=5){diem=diem+7;};\nif(AnswerChoice(CC5,9)==1){diem=diem+4;};\nif(AnswerChoice(CC5,9)==2){diem=diem+8;};\nif(AnswerChoice(CC5,9)==3){diem=diem+8;};\nif(AnswerChoice(CC5,9)==4){diem=diem+8;};\nif(AnswerChoice(CC5,9)>=5){diem=diem+8;};\nif(AnswerChoice(CC5,10)==1){diem=diem+4;};\nif(AnswerChoice(CC5,10)==2){diem=diem+9;};\nif(AnswerChoice(CC5,10)==3){diem=diem+9;};\nif(AnswerChoice(CC5,10)==4){diem=diem+9;};\nif(AnswerChoice(CC5,10)>=5){diem=diem+9;};\nif(AnswerChoice(CC5,11)==1){diem=diem+3;};\nif(AnswerChoice(CC5,11)==2){diem=diem+5;};\nif(AnswerChoice(CC5,11)==3){diem=diem+5;};\nif(AnswerChoice(CC5,11)==4){diem=diem+5;};\nif(AnswerChoice(CC5,11)>=5){diem=diem+5;};\nif(AnswerChoice(CC5,12)==1){diem=diem+3;};\nif(AnswerChoice(CC5,12)==2){diem=diem+5;};\nif(AnswerChoice(CC5,12)==3){diem=diem+6;};\nif(AnswerChoice(CC5,12)==4){diem=diem+6;};\nif(AnswerChoice(CC5,12)>=5){diem=diem+6;};\nif(AnswerChoice(CC5,13)==1){diem=diem+0;};\nif(AnswerChoice(CC5,13)==2){diem=diem+1;};\nif(AnswerChoice(CC5,13)==3){diem=diem+2;};\nif(AnswerChoice(CC5,13)==4){diem=diem+3;};\nif(AnswerChoice(CC5,13)>=5){diem=diem+4;};\nif(AnswerChoice(CC5,14)==1){diem=diem+2;};\nif(AnswerChoice(CC5,14)==2){diem=diem+3;};\nif(AnswerChoice(CC5,14)==3){diem=diem+4;};\nif(AnswerChoice(CC5,14)==4){diem=diem+4;};\nif(AnswerChoice(CC5,14)>=5){diem=diem+4;};\nif(AnswerChoice(CC5,15)==1){diem=diem+3;};\nif(AnswerChoice(CC5,15)==2){diem=diem+5;};\nif(AnswerChoice(CC5,15)==3){diem=diem+5;};\nif(AnswerChoice(CC5,15)==4){diem=diem+5;};\nif(AnswerChoice(CC5,15)>=5){diem=diem+5;};\nif(AnswerChoice(CC5,16)==1){diem=diem+0;};\nif(AnswerChoice(CC5,16)==2){diem=diem+0;};\nif(AnswerChoice(CC5,16)==3){diem=diem+0;};\nif(AnswerChoice(CC5,16)==4){diem=diem+0;};\nif(AnswerChoice(CC5,16)>=5){diem=diem+0;};\nif((AnswerChoice(CC5,17)==0)&&(AnswerChoice(CC5,18)==0)){diem=diem+0;};\nif((AnswerChoice(CC5,17)==1)&&(AnswerChoice(CC5,18)==0)){diem=diem+2;};\nif((AnswerChoice(CC5,17)>=2)&&(AnswerChoice(CC5,18)==0)){diem=diem+4;};\nif((AnswerChoice(CC5,17)==0)&&(AnswerChoice(CC5,18)==1)){diem=diem+4;};\nif((AnswerChoice(CC5,17)>=1)&&(AnswerChoice(CC5,18)>=1)&&((AnswerChoice(CC5,17)+AnswerChoice(CC5,18))>=2)){diem=diem+6;};\nreturn diem;\n}\nfunction DiemC6(){\nvar a=0;\nif(Contains(CC6,[1])){a=a+5};\t\nif(Contains(CC6,[2])){a=a+0};\t\nif(Contains(CC6,[3])){a=a+6};\t\nif(Contains(CC6,[4])){a=a+0};\t\nif(Contains(CC6,[5])){a=a+6};\t\nif(Contains(CC6,[6])){a=a+15};\t\nif(Contains(CC6,[7])){a=a+10};\t\nif(Contains(CC6,[8])){a=a+5};\t\nif(Contains(CC6,[9])){a=a+0};\t\nreturn a;\n}\nfunction DiemTong(){\nvar a=0;\na=DiemC1()+DiemC2()+DiemC3()+DiemC4()+DiemC5()+DiemC6();\na=a*10;\nreturn a;\n}\n",
   "chapters": [
     {
       "id": "Full",
@@ -203,8 +203,8 @@
           "children": []
         },
         {
-          "id": "Chapter1",
-          "name": "Chapter1",
+          "id": "ChapterD1",
+          "name": "ChapterD1",
           "record": false,
           "hide_back": false,
           "random_question": false,
@@ -214,12 +214,45 @@
             "loop_random": false,
             "iterations": []
           },
-          "questions": [],
+          "questions": [
+            {
+              "id": "Q1",
+              "type": "SINGLE",
+              "text": "",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            }
+          ],
           "children": []
         },
         {
-          "id": "Chapter3",
-          "name": "Chapter3",
+          "id": "ChapterRE",
+          "name": "ChapterRE",
           "record": false,
           "hide_back": false,
           "random_question": false,
@@ -9416,9 +9449,9 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(S11,[2,3,4])&&!Contains(CurrentQuestion(),[11])",
+                    "condition": "!Contains(CurrentQuestion(),[11])",
                     "action": "Hard",
-                    "message": "SAI LOGIC",
+                    "message": "NGƯNG",
                     "goto": ""
                   }
                 ]
@@ -9853,13 +9886,1507 @@
               "logic": {
                 "on_enter": "var a = DiemTong();\nSetQuestionText(CurrentQuestion(),[a]);\nif(a<=130){SetAnswer(LSM,[1]);};\nif((a>=131)&&(a<=175)){SetAnswer(LSM,[2]);};\nif((a>=176)&&(a<=215)){SetAnswer(LSM,[3]);};\nif((a>=216)&&(a<=260)){SetAnswer(LSM,[4]);};\nif((a>=261)&&(a<=305)){SetAnswer(LSM,[5]);};\nif((a>=306)&&(a<=350)){SetAnswer(LSM,[6]);};\nif((a>=351)&&(a<=400)){SetAnswer(LSM,[7]);};\nif((a>=401)&&(a<=455)){SetAnswer(LSM,[8]);};\nif((a>=456)&&(a<=520)){SetAnswer(LSM,[9]);};\nif((a>=521)&&(a<=595)){SetAnswer(LSM,[10]);};\nif((a>=596)&&(a<=675)){SetAnswer(LSM,[11]);};\nif((a>=676)&&(a<=770)){SetAnswer(LSM,[12]);};\nif((a>=771)&&(a<=875)){SetAnswer(LSM,[13]);};\nif((a>=876)&&(a<=990)){SetAnswer(LSM,[14]);};\nif((a>=991)&&(a<=1125)){SetAnswer(LSM,[15]);};\nif((a>=1126)&&(a<=1275)){SetAnswer(LSM,[16]);};\nif((a>=1276)&&(a<=1445)){SetAnswer(LSM,[17]);};\nif((a>=1446)&&(a<=1850)){SetAnswer(LSM,[18]);};\nif(a>=1851){SetAnswer(LSM,[19]);};",
                 "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[0,1,2,3,4])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L1",
+              "type": "SINGLE_GRID",
+              "text": "Đối với mỗi nhận định dưới đây, chị hãy cho biết mức độ đồng ý của chị là như thế nào?\n\nPVV HỎI CHO TỪNG NHẬN ĐỊNH",
+              "note": "SHOWTABLET THANG ĐIỂM VÀ NHẬN ĐỊNH",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Hoàn toàn không đồng ý",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "Hơi không đồng ý",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "Có thể đồng ý hoặc không",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "Hơi đồng ý",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "Hoàn toàn đồng ý",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Tôi thích làm mọi thứ theo cách của riêng tôi, sáng tạo và nghĩ ra những ý tưởng mới",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. Điều quan trọng là tôi được sống trong môi trường an toàn, để tránh những gì có thể gây nguy hiểm cho sự an toàn của tôi",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Có những khoảnh khắc đẹp là điều quan trọng với tôi. Tôi muốn nuông chiều bản thân mình.",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. Tôi nghĩ mọi người nên tuân thủ/làm theo các quy định tại mọi thời điểm, ngay cả khi không có ai đang theo dõi.",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "5. Sự hiểu biết và lắng nghe người khác với tôi là quan trọng – ngay cả khi tôi không đồng ý với họ",
+                  "code": "5",
+                  "is_other": false
+                },
+                {
+                  "text": "6. Mọi người nên hài lòng với những gì họ có và không yêu cầu nhiều hơn.",
+                  "code": "6",
+                  "is_other": false
+                },
+                {
+                  "text": "7. Sự thành công là điều quan trọng đối với tôi. Tôi muốn gây ấn tượng với người khác.",
+                  "code": "7",
+                  "is_other": false
+                },
+                {
+                  "text": "8. Tôi muốn cống hiến bản thân mình cho những người thân/gần gũi với tôi.",
+                  "code": "8",
+                  "is_other": false
+                },
+                {
+                  "text": "9. Tôi thích chấp nhận rủi ro và tìm kiếm những cuộc phiêu lưu. Tôi muốn một cuộc sống thú vị.",
+                  "code": "9",
+                  "is_other": false
+                },
+                {
+                  "text": "10. Tôi muốn là người lãnh đạo và nói cho người khác phải làm gì.",
+                  "code": "10",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": true,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
                 "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L2a",
+              "type": "MULTI",
+              "text": "Chị hãy cho biết nhận định nào dưới đây đúng với cách chị thường mua sắm Nước giặt? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Tôi thường thích mua những sản phẩm mà tôi đã từng sử dụng/trải nghiệm",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Tôi vẫn thích mua những sản phẩm mới dù cho tôi không thể kiểm tra chất lượng sản phẩm trước",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Tôi thường mua những sản phẩm đang được giảm giá hay sản phẩm có phiếu giảm giá",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Tôi mong đợi sản phẩm mà tôi mua sẽ giúp tôi nổi bật hơn",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Tôi luôn luôn chọn sản phẩm đem lại nhiều niềm vui cho bản thân",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Tôi hầu như luôn tìm kiếm những sản phẩm có thể giúp tôi tiết kiệm thời gian",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L2b",
+              "type": "MULTI",
+              "text": "Chị hãy cho biết nhận định nào dưới đây đúng với cách chị thường mua sắm Nước xả vải? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Tôi thường thích mua những sản phẩm mà tôi đã từng sử dụng/trải nghiệm",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Tôi vẫn thích mua những sản phẩm mới dù cho tôi không thể kiểm tra chất lượng sản phẩm trước",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Tôi thường mua những sản phẩm đang được giảm giá hay sản phẩm có phiếu giảm giá",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Tôi mong đợi sản phẩm mà tôi mua sẽ giúp tôi nổi bật hơn",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Tôi luôn luôn chọn sản phẩm đem lại nhiều niềm vui cho bản thân",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Tôi hầu như luôn tìm kiếm những sản phẩm có thể giúp tôi tiết kiệm thời gian",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "if(!Contains(S12,[5])){QuestionHide()};",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L3a",
+              "type": "MULTI",
+              "text": "Chị hãy cho biết nhận định nào dưới đây đúng với một nhãn hiệu Nước giặt lý tưởng mà chị mong đợi? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Giúp quần áo của tôi có mùi hương sạch sẽ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Làm sạch hiệu quả",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Giúp ngăn chặn và trung hòa mùi hôi trên quần áo",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Làm sạch một cách nhẹ nhàng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Diệt sạch vi trùng, kháng khuẩn và/hoặc khử trùng",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Mang đến sự tươi mát yên tâm cho cả gia đình",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Có sự thoáng mát / sự tươi mới như ở ngoài trời",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Bảo vệ quần áo của tôi",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Không gây hại cho tôi và gia đình",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Làm cho quần áo của tôi mềm mại",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Chăm sóc cho tôi và làn da",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. Làm cho quần áo của tôi trông mới lâu hơn",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. Làm cho tôi cảm thấy thật tuyệt khi mặc những bộ quần áo đó",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. Có mùi giặt giũ chân thật",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. Là sản phẩm cao cấp",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. Có mùi hương làm thăng hoa tâm trạng và làm cho tôi cảm thấy tốt",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. Cho tôi trải nghiệm thú vị",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. Giúp tôi trốn đến nơi tôi yêu thích",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. Kết nối tôi với thiên nhiên",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. Mới mẻ và có mùi hương khác biệt",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. Không gây hại và an toàn cho hành tinh",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không có nhận định nào kể trên",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L3b",
+              "type": "MULTI",
+              "text": "Bây giờ chị hãy nghĩ về sản phẩm nước giặt {0} mà chị dùng thường xuyên nhất.\nChị hãy cho biết nhận định nào dưới đây đúng với nhãn hiệu Nước giặt {1}? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Giúp quần áo của tôi có mùi hương sạch sẽ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Làm sạch hiệu quả",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Giúp ngăn chặn và trung hòa mùi hôi trên quần áo",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Làm sạch một cách nhẹ nhàng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Diệt sạch vi trùng, kháng khuẩn và/hoặc khử trùng",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Mang đến sự tươi mát yên tâm cho cả gia đình",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Có sự thoáng mát / sự tươi mới như ở ngoài trời",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Bảo vệ quần áo của tôi",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Không gây hại cho tôi và gia đình",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Làm cho quần áo của tôi mềm mại",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Chăm sóc cho tôi và làn da",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. Làm cho quần áo của tôi trông mới lâu hơn",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. Làm cho tôi cảm thấy thật tuyệt khi mặc những bộ quần áo đó",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. Có mùi giặt giũ chân thật",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. Là sản phẩm cao cấp",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. Có mùi hương làm thăng hoa tâm trạng và làm cho tôi cảm thấy tốt",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. Cho tôi trải nghiệm thú vị",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. Giúp tôi trốn đến nơi tôi yêu thích",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. Kết nối tôi với thiên nhiên",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. Mới mẻ và có mùi hương khác biệt",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. Không gây hại và an toàn cho hành tinh",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không có nhận định nào kể trên",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "SetQuestionText(CurrentQuestion(),[AnswerText(S16b),AnswerText(S16b)]);",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L4a",
+              "type": "MULTI",
+              "text": "Chị hãy cho biết nhận định nào dưới đây đúng với một nhãn hiệu Nước xả vải lý tưởng mà chị mong đợi? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Giúp quần áo của tôi có mùi hương sạch sẽ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Làm sạch hiệu quả",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Giúp ngăn chặn và trung hòa mùi hôi trên quần áo",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Làm sạch một cách nhẹ nhàng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Diệt sạch vi trùng, kháng khuẩn và/hoặc khử trùng",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Mang đến sự tươi mát yên tâm cho cả gia đình",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Có sự thoáng mát / sự tươi mới như ở ngoài trời",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Bảo vệ quần áo của tôi",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Không gây hại cho tôi và gia đình",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Làm cho quần áo của tôi mềm mại",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Chăm sóc cho tôi và làn da",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. Làm cho quần áo của tôi trông mới lâu hơn",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. Làm cho tôi cảm thấy thật tuyệt khi mặc những bộ quần áo đó",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. Có mùi giặt giũ chân thật",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. Là sản phẩm cao cấp",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. Có mùi hương làm thăng hoa tâm trạng và làm cho tôi cảm thấy tốt",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. Cho tôi trải nghiệm thú vị",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. Giúp tôi trốn đến nơi tôi yêu thích",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. Kết nối tôi với thiên nhiên",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. Mới mẻ và có mùi hương khác biệt",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. Không gây hại và an toàn cho hành tinh",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không có nhận định nào kể trên",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "if(!Contains(S12,[5])){QuestionHide()};",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L4b",
+              "type": "MULTI",
+              "text": "Bây giờ chị hãy nghĩ về sản phẩm nước xả vải {0} mà chị dùng thường xuyên nhất.\nChị hãy cho biết nhận định nào dưới đây đúng với nhãn hiệu Nước xả vải {1}? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Giúp quần áo của tôi có mùi hương sạch sẽ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Làm sạch hiệu quả",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Giúp ngăn chặn và trung hòa mùi hôi trên quần áo",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Làm sạch một cách nhẹ nhàng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Diệt sạch vi trùng, kháng khuẩn và/hoặc khử trùng",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Mang đến sự tươi mát yên tâm cho cả gia đình",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Có sự thoáng mát / sự tươi mới như ở ngoài trời",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Bảo vệ quần áo của tôi",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Không gây hại cho tôi và gia đình",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Làm cho quần áo của tôi mềm mại",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Chăm sóc cho tôi và làn da",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. Làm cho quần áo của tôi trông mới lâu hơn",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. Làm cho tôi cảm thấy thật tuyệt khi mặc những bộ quần áo đó",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. Có mùi giặt giũ chân thật",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. Là sản phẩm cao cấp",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. Có mùi hương làm thăng hoa tâm trạng và làm cho tôi cảm thấy tốt",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. Cho tôi trải nghiệm thú vị",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. Giúp tôi trốn đến nơi tôi yêu thích",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. Kết nối tôi với thiên nhiên",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. Mới mẻ và có mùi hương khác biệt",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. Không gây hại và an toàn cho hành tinh",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không có nhận định nào kể trên",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "if(!Contains(S12,[5])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(S17b),AnswerText(S17b)]);",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L5",
+              "type": "MULTI",
+              "text": "Vào những thời điểm nào sau đây chị thấy mùi hương của nước giặt là quan trọng?",
+              "note": "SHOWTABLET ",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Khi ngửi sản phẩm trực tiếp từ bao bì hoặc trong lúc đong liều lượng sản phẩm",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Khi sản phẩm được hòa tan trong nước (giai đoạn ngâm)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Trong lúc giặt và vò quần áo",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Trên quần áo còn ướt sau khi giặt / vừa lấy ra khỏi máy giặt",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Khi phơi quần áo còn ướt",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Trong không khí khi quần áo đang phơi khô",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Khi thu quần áo khô",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Trong lúc ủi (là) quần áo",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Khi mặc quần áo lần đầu sau khi giặt",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Trong suốt thời gian mặc quần áo trong ngày",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Trên ga giường/ khăn tắm",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L6",
+              "type": "MULTI",
+              "text": "Vào những thời điểm nào sau đây chị thấy mùi hương của nước xả vải là quan trọng? ",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Khi ngửi sản phẩm trực tiếp từ bao bì hoặc trong lúc đong liều lượng sản phẩm",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Khi sản phẩm được hòa tan trong nước (giai đoạn ngâm)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Trong lúc giặt và vò quần áo",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Trên quần áo còn ướt sau khi giặt / vừa lấy ra khỏi máy giặt",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Khi phơi quần áo còn ướt",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Trong không khí khi quần áo đang phơi khô",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Khi thu quần áo khô",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Trong lúc ủi (là) quần áo",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Khi mặc quần áo lần đầu sau khi giặt",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Trong suốt thời gian mặc quần áo trong ngày",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Trên ga giường/ khăn tắm",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "I1",
+              "type": "SINGLE",
+              "text": "Cám ơn chị vì đã tham gia buổi phỏng vấn này, dựa vào các thông tin chị chia sẻ thì chúng em muốn mời chị đến tham dự 1 chương trình hội thảo diễn ra từ ngày … đến … tại địa chỉ …\nTrong đó, em sẽ cần chị tham dự cả 2 ngày hội thảo, ở mỗi ngày thì chị sẽ được đánh giá một số mùi hương của sản phẩm Nước giặt, việc đánh giá sẽ diễn ra trong hơn 30 phút nhằm ghi nhận ý kiến đánh giá của người dùng trong việc phát triển sản phẩm bột giặt. Sau khi kết thúc chương trình bên em cũng sẽ có một phần quà nhằm tri ân sự tham gia của chị. \nChị có sẵn sàng tham gia 2 ngày hội thảo của bên em không?\n",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[2])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "I2",
+              "type": "SINGLE",
+              "text": "Do hội thảo bên em thực hiện là về đánh giá mùi hương, cho nên chị vui lòng trong 2 ngày đến dự hội thảo không được sử dụng nước hoa, các dung dịch/ sáp khử mùi cơ thể có mùi nồng/mạnh tránh để ảnh hưởng đến việc đánh giá sản phẩm?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Đồng ý",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không đồng ý",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[2])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "GPS-D1",
+              "type": "GPS",
+              "text": "PVV ghi nhận GPS",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "true",
+                    "action": "Goto",
+                    "message": "",
+                    "goto": "End"
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
               "form": {}
             }
           ],
+          "children": []
+        },
+        {
+          "id": "ChapteD2",
+          "name": "ChapteD2",
+          "record": false,
+          "hide_back": false,
+          "random_question": false,
+          "on_enter": "",
+          "loop": {
+            "enabled_loop": false,
+            "loop_random": false,
+            "iterations": []
+          },
+          "questions": [],
           "children": []
         },
         {
