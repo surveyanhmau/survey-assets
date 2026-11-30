@@ -1,9 +1,9 @@
 {
-  "functions": "",
+  "functions": "function Group(){\nvar a = Answer(ID)%1000;\nvar b=0;\nif((a<=30)&&(Contains(\"Q1-1\",[2]))){b=1};\nif((a<=30)&&(Contains(\"Q1-1\",[1]))){b=5};\nif((a>=31)&&(a<=60)&&(Contains(\"Q1-1\",[2]))){b=2};\nif((a>=31)&&(a<=60)&&(Contains(\"Q1-1\",[1]))){b=4};\nif((a>=61)&&(a<=90)&&(Contains(\"Q1-1\",[2]))){b=3};\nif((a>=61)&&(a<=90)&&(Contains(\"Q1-1\",[1]))){b=1};\nif((a>=91)&&(a<=120)&&(Contains(\"Q1-1\",[2]))){b=4};\nif((a>=91)&&(a<=120)&&(Contains(\"Q1-1\",[1]))){b=2};\nif((a>=121)&&(a<=150)&&(Contains(\"Q1-1\",[2]))){b=5};\nif((a>=121)&&(a<=150)&&(Contains(\"Q1-1\",[1]))){b=3};\nvar c1=[1,2,3];\nvar c2=[1,2,3];\nvar c3=[1,2,3];\nvar c4=[1,2,3];\nvar c5=[1,2,3];\nvar c6=[1,2,3];\nif(b==1){c1=[1,2,3];c2=[2,3,1];c3=[3,1,2];c4=[1,2,4];c5=[2,4,1];c6=[4,1,2];};\nif(b==2){c1=[1,2,5];c2=[2,5,1];c3=[5,1,2];c4=[1,3,4];c5=[3,4,1];c6=[4,1,3];};\nif(b==3){c1=[1,3,5];c2=[3,5,1];c3=[5,1,3];c4=[1,4,5];c5=[4,5,1];c6=[5,1,4];};\nif(b==4){c1=[2,3,4];c2=[3,4,2];c3=[4,2,3];c4=[2,3,5];c5=[3,5,2];c6=[5,2,3];};\nif(b==5){c1=[2,4,5];c2=[4,5,2];c3=[5,2,4];c4=[3,4,5];c5=[4,5,3];c6=[5,3,4];};\nAnswerVisible(\"Q3-1_1\",c1);\nAnswerRandom(\"Q3-1_1\",c1);\nAnswerVisible(\"Q3-1_2\",c2);\nAnswerRandom(\"Q3-1_2\",c2);\nAnswerVisible(\"Q3-1_3\",c3);\nAnswerRandom(\"Q3-1_3\",c3);\nAnswerVisible(\"Q3-1_4\",c4);\nAnswerRandom(\"Q3-1_4\",c4);\nAnswerVisible(\"Q3-1_5\",c5);\nAnswerRandom(\"Q3-1_5\",c5);\nAnswerVisible(\"Q3-1_6\",c6);\nAnswerRandom(\"Q3-1_6\",c6);\n}",
   "chapters": [
     {
-      "id": "Root",
-      "name": "Root",
+      "id": "Full",
+      "name": "Full",
       "record": false,
       "hide_back": false,
       "random_question": false,
@@ -13,8 +13,4107 @@
         "loop_random": false,
         "iterations": []
       },
-      "questions": [],
-      "children": []
+      "questions": [
+        {
+          "id": "HD0",
+          "type": "EMPTY",
+          "text": "Kính gửi Quý Anh/Chị,\t\t\t\t\t\t\t\nChúng tôi đang thực hiện một nghiên cứu nhằm tìm hiểu nhu cầu, thói quen sử dụng ứng dụng nhắn tin và đánh giá của người dùng về các định hướng phát triển của một ứng dụng nhắn tin mới. Ý kiến của Anh/Chị sẽ là cơ sở quan trọng để chúng tôi xây dựng sản phẩm phù hợp hơn với nhu cầu và kỳ vọng của người dùng.\t\t\t\t\t\t\t\nKhảo sát kéo dài khoảng [X] phút. Mọi câu trả lời đều được bảo mật tuyệt đối và chỉ dùng cho mục đích nghiên cứu.\t\t\t\t\t\t\t\nXin chân thành cảm ơn!",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        }
+      ],
+      "children": [
+        {
+          "id": "Chapter1",
+          "name": "Chapter1",
+          "record": false,
+          "hide_back": false,
+          "random_question": false,
+          "on_enter": "",
+          "loop": {
+            "enabled_loop": false,
+            "loop_random": false,
+            "iterations": []
+          },
+          "questions": [
+            {
+              "id": "GPS-Start",
+              "type": "GPS",
+              "text": "PVV ghi nhận GPS",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "ID",
+              "type": "NUMBER",
+              "text": "PVV ghi nhận ID bài",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1001",
+              "max": "40150",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "((Answered(CurrentQuestion())>1150)&&(Answered(CurrentQuestion())<4001))||((Answered(CurrentQuestion())>4150)&&(Answered(CurrentQuestion())<10001))||((Answered(CurrentQuestion())>10150)&&(Answered(CurrentQuestion())<40001))",
+                    "action": "Hard",
+                    "message": "ID KHÔNG PHÙ HỢP",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "TTDV",
+              "type": "FORM",
+              "text": "PVV ghi nhận thông tin đáp viên",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "(AnswerChoice(CurrentQuestion(),3)<300000000)||(AnswerChoice(CurrentQuestion(),3)>999999999)",
+                    "action": "Hard",
+                    "message": "Vui lòng ghi nhận chính xác SĐT",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {
+                "fields": [
+                  {
+                    "code": "1",
+                    "text": "Họ tên đáp viên",
+                    "type": "text"
+                  },
+                  {
+                    "code": "2",
+                    "text": "Địa chỉ",
+                    "type": "text"
+                  },
+                  {
+                    "code": "3",
+                    "text": "Số điện thoại",
+                    "type": "number",
+                    "unit": ""
+                  }
+                ]
+              }
+            },
+            {
+              "id": "Q1-1",
+              "type": "SINGLE",
+              "text": "KHÔNG HỎI, PVV TỰ GHI NHẬN THÀNH PHỐ THỰC HIỆN",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Thành phố Hà Nội",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Thành phố Hồ Chí Minh",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "(((Answer(ID)<=1150)||((Answer(ID)>=10001)&&(Answer(ID)<=10150)))&&Contains(CurrentQuestion(),[1]))||(((Answer(ID)>=40001)||((Answer(ID)>=4001)&&(Answer(ID)<=4150)))&&Contains(CurrentQuestion(),[2]))",
+                    "action": "Hard",
+                    "message": "ID KHÔNG PHÙ HỢP KHU VỰC",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Quan",
+              "type": "OPEN",
+              "text": "PVV Quận đáp viên sống",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "GetQuan(AnswerText(\"Q1-1\"),\"Quận\",\"Huyện\",\"Thị xã\")",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Phuong",
+              "type": "OPEN",
+              "text": "PVV ghi nhận Phường đáp viên sống",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "GetPhuong(Answer(Quan),\"Phường\",\"Xã\",\"Thị trấn\")",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-2",
+              "type": "SINGLE",
+              "text": "KHÔNG HỎI, PVV TỰ GHI NHẬN GIỚI TÍNH ĐÁP VIÊN",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Nam",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Nữ",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-3a",
+              "type": "NUMBER",
+              "text": "Anh/Chị sinh năm bao nhiêu?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1971",
+              "max": "2008",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-3b",
+              "type": "SINGLE",
+              "text": "PVV ghi nhận nhóm tuổi đáp viên",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": true,
+              "answers": [
+                {
+                  "text": "1. Dưới 18 tuổi",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. 18 – 24 tuổi",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. 25 – 34 tuổi",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. 35 – 44 tuổi",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. 45 - 55 tuổi",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "var a = 2026-Answer(\"Q1-3a\");\nif(a<=24){SetAnswer(CurrentQuestion(),[2])};\nif((a>=25)&&(a<=34)){SetAnswer(CurrentQuestion(),[3])};\nif((a>=35)&&(a<=44)){SetAnswer(CurrentQuestion(),[4])};\nif(a>=45){SetAnswer(CurrentQuestion(),[5])};",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-4",
+              "type": "SINGLE",
+              "text": "Anh/chị vui lòng cho biết thu nhập hằng tháng của hộ gia đình, bao gồm tất cả các nguồn như lương, thưởng, trợ cấp và các khoản thu nhập khác sau khi trừ thuế là khoảng bao nhiêu?",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Dưới 10,500,000 VNĐ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. 10,500,000 - 15,000,000 VNĐ",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. 15,000,001 - 20,000,000 VNĐ",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. 20,000,001 - 30,000,000 VNĐ",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Từ 30,000,001 VNĐ trở lên",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Từ chối trả lời",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[1,99])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-5",
+              "type": "SINGLE",
+              "text": "Anh/chị hay bất kì thành viên nào trong gia đình có làm trong các ngành nào dưới đây?",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Nghiên cứu thị trường hoặc nghiên cứu người tiêu dùng",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Phát triển phần mềm, ứng dụng hoặc sản phẩm công nghệ",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Thiết kế UX/UI, thiết kế sản phẩm số",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Kiểm thử phần mềm, QA/QC hoặc kiểm định chất lượng sản phẩm công nghệ",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Marketing, truyền thông, quảng cáo hoặc phát triển thương hiệu cho các ứng dụng nhắn tin, chat hoặc gọi điện",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Không biết / từ chối trả lời",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không có ngành nào kể trên",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[1,2,3,4,5,6])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-5a",
+              "type": "SINGLE",
+              "text": "Anh/chị có tham gia vào bất cứ cuộc nghiên cứu thị trường/hội thảo nào về về các ứng dụng trên thiết bị điện tử (laptop, điện thoại, ipad, ...) trong 6 tháng qua không?",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Có",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[1])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-6",
+              "type": "SINGLE",
+              "text": "Anh/chị có đang làm việc cho các Công ty trực thuộc/ liên quan đến tập đoàn VIN Group không?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Có",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[1])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-7a",
+              "type": "SINGLE",
+              "text": "Xin cho biết trình độ học vấn cao nhất của bạn?",
+              "note": "SHOW TABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Tốt nghiệp chương trình cấp 1 (tiểu học)",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Tốt nghiệp chương trình cấp 2 (trung học cơ sở)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Tốt nghiệp chương trình cấp 3 (trung học phổ thông)",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Tốt nghiệp trung cấp/cao đẳng (bao gồm trung cấp nghề, cao đẳng nghề)",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Tốt nghiệp đại học hoặc sau đại học (thạc sĩ, tiến sĩ)",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Không đi học/ Chưa từng đi học/ Chưa hoàn thành cấp 1 (tiểu học)",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[6])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-7b",
+              "type": "SINGLE",
+              "text": "Nghề nghiệp của Anh/Chị là gì?",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chủ công ty/doanh nghiệp (Làm chủ, người sáng lập công ty, doanh nghiệp)",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Chủ cửa hàng/chủ cơ sở kinh doanh nhỏ lẻ (có đăng ký kinh doanh, có nhân viên)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Nghề chuyên môn (bác sĩ, giáo viên, kỹ sư, IT, hướng dẫn viên du lịch…)",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Nhân viên văn phòng/ nhà nước cấp quản lý",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Nhân viên văn phòng/ nhà nước/ khách sạn (kế toán/ lễ tân/ nhân viên kinh doanh/ nhân viên thu ngân tại khối văn phòng…)",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Công nhân (làm nhà máy, xí nghiệp, xưởng…)",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Buôn bán nhỏ lẻ (tự buôn bán/ tự quản lý, không đăng ký)",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Lao động tự do (lao động không có hợp đồng VD: thợ chụp hình/xe ôm/grab/tài xế/khuân vác/thợ làm móng/thợ cắt tóc/thợ may/giữ trẻ…)",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Thất nghiệp",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Nội trợ",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Sinh viên/học sinh",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. Nghỉ hưu",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. Chăn nuôi/Làm nông",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. Bộ đội/Dân phòng",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. Bảo vệ",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. Nhân viên không thuộc văn phòng (nhân viên sửa chữa/ bảo trì/ tài xế/ nhân viên bán hàng tại các cửa hàng không thuộc khối văn phòng, v.v…)",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "97. Khác (vui lòng ghi rõ): ___________",
+                  "code": "97",
+                  "media": "",
+                  "is_other": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1-12",
+              "type": "SINGLE",
+              "text": "Anh/chị đang sở hữu bao nhiêu điện thoại thông minh (smartphone)?",
+              "note": "SHOWTABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "10",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "if(Contains(CurrentQuestion(),[1])){LoopVisible(Chapter2,[1])};\nif(Contains(CurrentQuestion(),[2])){LoopVisible(Chapter2,[1,2])};\nif(Contains(CurrentQuestion(),[3])){LoopVisible(Chapter2,[1,2,3])};\nif(Contains(CurrentQuestion(),[4])){LoopVisible(Chapter2,[1,2,3,4])};\nif(Contains(CurrentQuestion(),[5])){LoopVisible(Chapter2,[1,2,3,4,5])};",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            }
+          ],
+          "children": [
+            {
+              "id": "Chapter2",
+              "name": "Chapter2",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": true,
+                "loop_random": false,
+                "iterations": [
+                  {
+                    "name": "1",
+                    "index": 1
+                  },
+                  {
+                    "name": "2",
+                    "index": 2
+                  },
+                  {
+                    "name": "3",
+                    "index": 3
+                  },
+                  {
+                    "name": "4",
+                    "index": 4
+                  },
+                  {
+                    "name": "5",
+                    "index": 5
+                  }
+                ]
+              },
+              "questions": [
+                {
+                  "id": "Q1-14",
+                  "type": "SINGLE",
+                  "text": "Hệ điều hành trên điện thoại của Anh/chị là?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Android",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. iOS (iPhone)",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. HarmonyOS (Huawei)",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Khác (vui lòng ghi rõ): ___________",
+                      "code": "4",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Không biết",
+                      "code": "99",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(\"Q1-12\",[1])&&Contains(\"Q1-14_1\",[3,4,99])",
+                        "action": "Hard",
+                        "message": "NGƯNG",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter3",
+              "name": "Chapter3",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "Q1-15",
+                  "type": "SINGLE",
+                  "text": "Đâu là điện thoại mà anh/chị sử dụng thường xuyên nhất?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Điện thoại 1 - {0}",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Điện thoại 2 - {0}",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Điện thoại 3 - {0}",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Điện thoại 4 - {0}",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Điện thoại 5 - {0}",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(\"Q1-12\",[1])){SetAnswer(CurrentQuestion(),[1]);QuestionHide();};\nif(Contains(\"Q1-12\",[2])){AnswerVisible(CurrentQuestion(),[1,2])};\nif(Contains(\"Q1-12\",[3])){AnswerVisible(CurrentQuestion(),[1,2,3])};\nif(Contains(\"Q1-12\",[4])){AnswerVisible(CurrentQuestion(),[1,2,3,4])};\nif(Contains(\"Q1-12\",[5])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5])};\nSetAnswerText(CurrentQuestion(),1,[AnswerText(\"Q1-14_1\")]);\nSetAnswerText(CurrentQuestion(),2,[AnswerText(\"Q1-14_2\")]);\nSetAnswerText(CurrentQuestion(),3,[AnswerText(\"Q1-14_3\")]);\nSetAnswerText(CurrentQuestion(),4,[AnswerText(\"Q1-14_4\")]);\nSetAnswerText(CurrentQuestion(),5,[AnswerText(\"Q1-14_5\")]);",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "(Contains(CurrentQuestion(),[1])&&Contains(\"Q1-14_1\",[3,4,99]))||(Contains(CurrentQuestion(),[2])&&Contains(\"Q1-14_2\",[3,4,99]))||(Contains(CurrentQuestion(),[3])&&Contains(\"Q1-14_3\",[3,4,99]))||(Contains(CurrentQuestion(),[4])&&Contains(\"Q1-14_4\",[3,4,99]))||(Contains(CurrentQuestion(),[5])&&Contains(\"Q1-14_5\",[3,4,99]))",
+                        "action": "Hard",
+                        "message": "NGƯNG",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-16",
+                  "type": "MULTI",
+                  "text": "Anh/chị đã sử dụng những ứng dụng nhắn tin nào dưới đây thường xuyên trong 3 THÁNG QUA? (Tối đa 5 ứng dụng)\n\nPVV: Đoc hết 1 lượt rồi để ĐV tự chọn 5 ứng dụng, PVV reconfirm lại rồi next",
+                  "note": "SHOWTABLET & SHOWPHOTO",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Zalo",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Facebook Messenger",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Telegram",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. WhatsApp",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Discord",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Viber",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "7. LINE",
+                      "code": "7",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "8. Signal",
+                      "code": "8",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "9. Microsoft Teams",
+                      "code": "9",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "10. Skype",
+                      "code": "10",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "11. Google Chat",
+                      "code": "11",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "12. WeChat",
+                      "code": "12",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "13. KakaoTalk",
+                      "code": "13",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "14. Snapchat",
+                      "code": "14",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "15. IMO",
+                      "code": "15",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "16. Instagram DM",
+                      "code": "16",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (vui lòng ghi rõ): ___________",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Tôi không dùng ứng dụng nhắn tin nào",
+                      "code": "99",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "5",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": true,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(CurrentQuestion(),[99])",
+                        "action": "Hard",
+                        "message": "NGƯNG",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-16a",
+                  "type": "SINGLE",
+                  "text": "Anh/chị đã sử dụng những ứng dụng nhắn tin với mức độ thường xuyên như thế nào trong 3 tháng qua?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Dưới 5 lần/tuần",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. 5–6 lần/tuần",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. 7–10 lần/tuần",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Trên 10 lần/tuần",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(CurrentQuestion(),[1])",
+                        "action": "Hard",
+                        "message": "NGƯNG",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-16b",
+                  "type": "SINGLE",
+                  "text": "Trong 1 ngày, Anh/chị thường dành bao nhiêu thời gian sử dụng các ứng dụng nhắn tin/chat này trong 3 tháng qua?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Ít hơn 1 giờ/tuần",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Từ 1 giờ - dưới 2 giờ/tuần",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Từ 2 giờ - dưới 4 giờ/tuần",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Từ 4 giờ/tuần trở lên",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(CurrentQuestion(),[1,2])",
+                        "action": "Hard",
+                        "message": "NGƯNG",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-8",
+                  "type": "SINGLE",
+                  "text": "Khi biết đến một ứng dụng hoặc tính năng công nghệ mới, Anh/Chị thường làm gì? ",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Không chủ động tìm hiểu hoặc dùng thử",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Ít tìm hiểu, thường chỉ thử khi được giới thiệu hoặc khi cần",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chủ động tìm hiểu và dùng thử nếu thấy hữu ích",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Chủ động tìm, thử và so sánh ứng dụng mới, kể cả khi chưa cần dùng",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-9",
+                  "type": "SINGLE",
+                  "text": "Khi gặp vấn đề trong quá trình sử dụng ứng dụng hoặc thiết bị, Anh/Chị thường xử lý như thế nào?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Nhờ người khác xử lý ngay",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Tự thử vài cách đơn giản trước khi nhờ hỗ trợ",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Tìm hướng dẫn trên mạng và tự làm theo",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Tự tìm nguyên nhân và thử nhiều cách khắc phục",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-10",
+                  "type": "MULTI",
+                  "text": "Anh/Chị đã <u>tự thực hiện</u> những thao tác nào sau đây trên điện thoại hoặc máy tính mà không cần người khác làm thay?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Tự sao lưu, khôi phục hoặc chuyển dữ liệu sang thiết bị khác",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Tự bật xác thực hai bước hoặc cài đặt cách khôi phục tài khoản",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Tự điều chỉnh quyền truy cập, quyền riêng tư hoặc đồng bộ dữ liệu của ứng dụng",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Tự xuất, nhập hoặc kết hợp dữ liệu giữa các ứng dụng",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Tự tạo phím tắt hoặc cài đặt thao tác tự động",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Không biết cách tự thực hiện bất kỳ thao tác nào kể trên",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-11",
+                  "type": "MULTI",
+                  "text": "Anh/Chị đã sử dụng AI (như ChatGPT, Gemini, Copilot...) để làm những việc nào sau đây?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chưa sử dụng công cụ AI nào",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": true,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hỏi đáp, tra cứu, dịch thuật, tóm tắt hoặc viết nội dung",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Tạo hoặc chỉnh sửa hình ảnh, video, âm thanh bằng AI",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Trò chuyện trực tiếp với AI bằng giọng nói và nghe AI trả lời (S2S)",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Trao đổi nhiều lần với AI để chỉnh sửa kết quả theo ý muốn",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Dùng AI xử lý công việc nhiều bước (đọc tài liệu, phân tích dữ liệu, tổng hợp và kiểm tra kết quả)",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "7. Giao cho AI tự thực hiện công việc thay mình (ví dụ: tìm và đặt dịch vụ, quản lý lịch, thực hiện tác vụ tự động)",
+                      "code": "7",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "8. Dùng AI để tự xây dựng website, ứng dụng, trợ lý AI hoặc quy trình tự động (ví dụ: vibe coding, tạo AI Agent, thiết lập kết nối MCP)",
+                      "code": "8",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q-User",
+                  "type": "SINGLE",
+                  "text": "KHÔNG HỎI. KHÔNG HIỂN THỊ CHO ĐÁP VIÊN.\nTổng điểm: {0}",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": true,
+                  "answers": [
+                    {
+                      "text": "1. Mass user",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Tech-savvy",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "var a1=0;\nvar a2=0;\nvar a3=0;\nvar a4=0;\nvar tong=0;\nif(Contains(\"Q1-8\",[2])){a1=1};\nif(Contains(\"Q1-8\",[3])){a1=2};\nif(Contains(\"Q1-8\",[4])){a1=3};\nif(Contains(\"Q1-9\",[2])){a2=2};\nif(Contains(\"Q1-9\",[3])){a2=4};\nif(Contains(\"Q1-9\",[4])){a2=6};\nif(Contains(\"Q1-10\",[1])){a3=a3+2};\nif(Contains(\"Q1-10\",[2])){a3=a3+2};\nif(Contains(\"Q1-10\",[3])){a3=a3+2};\nif(Contains(\"Q1-10\",[4])){a3=a3+2};\nif(Contains(\"Q1-10\",[5])){a3=a3+4};\nif(Contains(\"Q1-11\",[2])){a4=a4+1};\nif(Contains(\"Q1-11\",[3])){a4=a4+1};\nif(Contains(\"Q1-11\",[4])){a4=a4+1};\nif(Contains(\"Q1-11\",[5])){a4=a4+2};\nif(Contains(\"Q1-11\",[6])){a4=a4+2};\nif(Contains(\"Q1-11\",[7])){a4=a4+2};\nif(Contains(\"Q1-11\",[8])){a4=a4+3};\ntong = a1+a2+a3+a4;\nSetQuestionText(CurrentQuestion(),[tong]);\nif((tong<=12)||Contains(\"Q1-9\",[1,2])||((a3/2)<=1)){SetAnswer(CurrentQuestion(),[1])};\nif((tong>=13)&&Contains(\"Q1-9\",[3,4])&&((a3/2)>=2)){SetAnswer(CurrentQuestion(),[2])};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-16c",
+                  "type": "SINGLE",
+                  "text": "Anh/chị đã từng sử dụng tính năng nhắn tin trực tiếp trên Duhat để gửi hoặc đọc tin nhắn chưa, dù chỉ một lần?",
+                  "note": "SHOWPHOTO",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Đã từng sử dụng",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Chưa từng sử dụng Duhat",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không biết Duhat",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Không chắc chắn/Không nhớ",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(CurrentQuestion(),[4])",
+                        "action": "Hard",
+                        "message": "NGƯNG",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1-18",
+                  "type": "SINGLE",
+                  "text": "Hãy tưởng tượng sắp tới sẽ có một ứng dụng nhắn tin mới tại Việt Nam. Ứng dụng đáp ứng đầy đủ các nhu cầu nhắn tin, gọi điện và giao tiếp hằng ngày, đồng thời được thiết kế với định vị là nền tảng nhắn tin an toàn và bảo mật.\nVới những thông tin hiện có, khả năng Anh/Chị tải ứng dụng này để dùng thử là như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không tải",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có lẽ sẽ không tải",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chưa chắc / cần thêm thông tin",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Có lẽ sẽ tải về dùng thử",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ tải về dùng thử",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "P5",
+                  "type": "SINGLE_GRID",
+                  "text": "Trong 3 tháng qua, Anh/Chị đã gặp hoặc thực hiện những tình huống sau với tần suất như thế nào? Nếu không nhớ chính xác, vui lòng ước lượng gần đúng.",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Không lần nào",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "1 lần",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2–3 lần",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4–11 lần",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Từ 12 lần trở lên",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Hỗ trợ người thân sử dụng điện thoại hoặc các ứng dụng",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Kiểm tra hoặc xác minh cuộc gọi, tin nhắn đáng ngờ của mình hoặc người thân",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Cùng bạn bè, gia đình hoặc đồng nghiệp lên kế hoạch đi ăn, đi chơi, gặp mặt",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Trao đổi để thống nhất thời gian, địa điểm và người tham gia một hoạt động chung",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Muốn gửi tin nhắn nhưng không tiện hoặc không muốn gõ chữ",
+                      "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. Nhận tin nhắn thoại nhưng không tiện nghe",
+                      "code": "6",
+                      "is_other": false
+                    },
+                    {
+                      "text": "7. Gặp khó khăn khi trò chuyện hoặc đọc tin nhắn bằng ngôn ngữ khác",
+                      "code": "7",
+                      "is_other": false
+                    },
+                    {
+                      "text": "8. Sử dụng sticker, emoji hoặc GIF để thể hiện cảm xúc",
+                      "code": "8",
+                      "is_other": false
+                    },
+                    {
+                      "text": "9. Muốn tìm hình ảnh hoặc sticker phù hợp với cảm xúc, câu nói của mình",
+                      "code": "9",
+                      "is_other": false
+                    },
+                    {
+                      "text": "10. Tổ chức sự kiện hoặc quản lý thông tin đăng ký tham gia",
+                      "code": "10",
+                      "is_other": false
+                    },
+                    {
+                      "text": "11. Theo dõi và sắp xếp lịch các cuộc hẹn, sự kiện hoặc hoạt động chung",
+                      "code": "11",
+                      "is_other": false
+                    },
+                    {
+                      "text": "12. Quên lịch hoặc bỏ sót thông tin về cuộc hẹn, sự kiện đã được lên kế hoạch",
+                      "code": "12",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": true,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "ContainsChoice(CurrentQuestion(),1,[2,3,4,5])&&(Contains(\"Q1-9\",[1])||Contains(\"Q1-10\",[6]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "AnswerChoice(P5,12)>AnswerChoice(P5,11)",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "P6",
+                  "type": "SINGLE_GRID",
+                  "text": "Khi gặp những tình huống dưới đây, các ứng dụng, công cụ hoặc cách xử lý mà Anh/Chị đang sử dụng hiện nay đáp ứng nhu cầu của Anh/Chị ở mức độ nào?\n\nVui lòng đánh giá dựa trên trải nghiệm thực tế của Anh/Chị đối với từng tình huống.",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Hoàn toàn không đáp ứng được nhu cầu",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Chỉ đáp ứng được một phần nhỏ nhu cầu",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Đáp ứng được khoảng nửa nhu cầu",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Đáp ứng được phần lớn nhu cầu",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Đáp ứng hoàn toàn nhu cầu",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Hỗ trợ người thân sử dụng điện thoại hoặc các ứng dụng",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Kiểm tra hoặc xác minh cuộc gọi, tin nhắn đáng ngờ của mình hoặc người thân",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Cùng bạn bè, gia đình hoặc đồng nghiệp lên kế hoạch đi ăn, đi chơi, gặp mặt",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Trao đổi để thống nhất thời gian, địa điểm và người tham gia một hoạt động chung",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Muốn gửi tin nhắn nhưng không tiện hoặc không muốn gõ chữ",
+                      "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. Nhận tin nhắn thoại nhưng không tiện nghe",
+                      "code": "6",
+                      "is_other": false
+                    },
+                    {
+                      "text": "7. Gặp khó khăn khi trò chuyện hoặc đọc tin nhắn bằng ngôn ngữ khác",
+                      "code": "7",
+                      "is_other": false
+                    },
+                    {
+                      "text": "8. Sử dụng sticker, emoji hoặc GIF để thể hiện cảm xúc",
+                      "code": "8",
+                      "is_other": false
+                    },
+                    {
+                      "text": "9. Muốn tìm hình ảnh hoặc sticker phù hợp với cảm xúc, câu nói của mình",
+                      "code": "9",
+                      "is_other": false
+                    },
+                    {
+                      "text": "10. Tổ chức sự kiện hoặc quản lý thông tin đăng ký tham gia",
+                      "code": "10",
+                      "is_other": false
+                    },
+                    {
+                      "text": "11. Theo dõi và sắp xếp lịch các cuộc hẹn, sự kiện hoặc hoạt động chung",
+                      "code": "11",
+                      "is_other": false
+                    },
+                    {
+                      "text": "12. Quên lịch hoặc bỏ sót thông tin về cuộc hẹn, sự kiện đã được lên kế hoạch",
+                      "code": "12",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": true,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "if(ContainsChoice(P5,1,[1])&&ContainsChoice(P5,2,[1])&&ContainsChoice(P5,3,[1])&&ContainsChoice(P5,4,[1])&&ContainsChoice(P5,5,[1])&&ContainsChoice(P5,6,[1])&&ContainsChoice(P5,7,[1])&&ContainsChoice(P5,8,[1])&&ContainsChoice(P5,9,[1])&&ContainsChoice(P5,10,[1])&&ContainsChoice(P5,11,[1])&&ContainsChoice(P5,12,[1])){QuestionHide()};\nTopicVisible(CurrentQuestion(),[1,2,3,4,5,6,7,8,9,10,11,12]);\nif(ContainsChoice(P5,1,[1])){TopicVisible(CurrentQuestion(),[1],false,false);}\nif(ContainsChoice(P5,1,[2])){TopicVisible(CurrentQuestion(),[2],false,false);}\nif(ContainsChoice(P5,1,[3])){TopicVisible(CurrentQuestion(),[3],false,false);}\nif(ContainsChoice(P5,1,[4])){TopicVisible(CurrentQuestion(),[4],false,false);}\nif(ContainsChoice(P5,1,[5])){TopicVisible(CurrentQuestion(),[5],false,false);}\nif(ContainsChoice(P5,1,[6])){TopicVisible(CurrentQuestion(),[6],false,false);}\nif(ContainsChoice(P5,1,[7])){TopicVisible(CurrentQuestion(),[7],false,false);}\nif(ContainsChoice(P5,1,[8])){TopicVisible(CurrentQuestion(),[8],false,false);}\nif(ContainsChoice(P5,1,[9])){TopicVisible(CurrentQuestion(),[9],false,false);}\nif(ContainsChoice(P5,1,[10])){TopicVisible(CurrentQuestion(),[10],false,false);}\nif(ContainsChoice(P5,1,[11])){TopicVisible(CurrentQuestion(),[11],false,false);}\nif(ContainsChoice(P5,1,[12])){TopicVisible(CurrentQuestion(),[12],false,false);}",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "P7",
+                  "type": "SINGLE_GRID",
+                  "text": "Đối với Anh/Chị, việc đáp ứng tốt những nhu cầu sau quan trọng như thế nào?\n",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Hoàn toàn không quan trọng",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Không quan trọng",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Quan trọng ở mức vừa phải",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Khá quan trọng",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Rất quan trọng",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Bảo vệ bản thân và người thân trước các nguy cơ lừa đảo qua điện thoại hoặc tin nhắn",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Dễ dàng thống nhất và tổ chức các hoạt động chung với mọi người",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Giao tiếp thuận tiện, kể cả khi không tiện gõ chữ, nghe tin nhắn thoại hoặc gặp rào cản ngôn ngữ",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Thể hiện cảm xúc và cá tính trong các cuộc trò chuyện",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Theo dõi và quản lý thông tin, lịch trình của các cuộc hẹn hoặc sự kiện",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": true,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter4",
+              "name": "Chapter4",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HD00",
+                  "type": "EMPTY",
+                  "text": "Ở phần tiếp theo, Anh/Chị sẽ được xem một số minh họa về các tính năng có thể được tích hợp trong ứng dụng nhắn tin mới vừa được giới thiệu. Anh/Chị vui lòng xem kĩ, chúng tôi muốn hiểu rõ hơn mức độ ưu tiên của Anh/Chị giữa các tính năng này. \n\nKhông có câu trả lời đúng hay sai — hãy chọn theo cảm nhận thực sự của Anh/Chị.\n\nPVV lưu ý: \n_ Thứ tự giới thiệu: đọc TÊN TÍNH NĂNG --> nội dung tính năng --> mở video cho ĐV xem.\n_ Đọc mỗi tính năng 1 lần, đảm bảo ĐV biết tên tính năng.\n_ Trong trường hợp đáp viên chưa xem và nghe rõ thì có thể cho đáp viên xem lại video, chỉ tiếp tục khi đáp viên xác nhận đã xem kĩ.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter5",
+              "name": "Chapter5",
+              "record": false,
+              "hide_back": false,
+              "random_question": true,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HD1#1",
+                  "type": "EMPTY",
+                  "text": "<blue>Lá chắn gia đình Duhat Radar\nKết nối các thành viên trong gia đình để cùng hỗ trợ và bảo vệ nhau trước những nguy cơ lừa đảo.</blue>\n\nTính năng giúp nhận diện người gọi, phát hiện các dấu hiệu đáng ngờ và đưa ra cảnh báo khi có nguy cơ lừa đảo. Qua đó, bạn có thể chủ động nhận biết rủi ro và hỗ trợ người thân, đặc biệt là bố mẹ hoặc những thành viên chưa quen với công nghệ, khi sử dụng điện thoại và ứng dụng nhắn tin.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD1#2",
+                  "type": "EMPTY",
+                  "text": "<blue>Rủ rê và lên kèo cùng AI\nBiến những lời rủ rê trong nhóm chat thành kế hoạch cụ thể.</blue>\n\nBạn có thể tạo kèo đi ăn, uống cà phê, đi chơi hoặc gặp mặt; đề xuất thời gian, địa điểm, gửi lời mời và theo dõi phản hồi của từng thành viên. Người tạo kèo có thể quản lý người tham gia, chốt phương án, nhắc lịch và lựa chọn tạo nhóm chat riêng sau khi chốt kèo. AI hỗ trợ đưa ra các gợi ý để cả nhóm dễ dàng thống nhất kế hoạch.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD1#3",
+                  "type": "EMPTY",
+                  "text": "<blue>Chat thông minh cùng AI\nNhắn tin theo cách tự nhiên hơn với sự hỗ trợ của AI.</blue>\n\nBạn có thể nói thay vì gõ, chuyển lời nói thành văn bản và dùng giọng nói để chỉnh sửa nội dung tin nhắn. AI hỗ trợ nhận diện và trình bày các thông tin như tên riêng, số điện thoại, thời gian hoặc số liệu. Khi trò chuyện với người sử dụng ngôn ngữ khác, bạn có thể dịch tin nhắn thoại, từng tin nhắn văn bản hoặc toàn bộ cuộc hội thoại ngay trong ứng dụng.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD1#4",
+                  "type": "EMPTY",
+                  "text": "<blue>Sticker đúng chất mình\nThể hiện cảm xúc và cá tính riêng trong mỗi cuộc trò chuyện với các bộ sticker lấy cảm hứng từ những câu nói thịnh hành, nhân vật có bản quyền và nội dung độc quyền.</blue>\n\nKhi bạn nhập những từ ngữ hoặc câu nói thể hiện cảm xúc, ứng dụng có thể gợi ý sticker phù hợp với nội dung tin nhắn. Trải nghiệm còn hướng đến khả năng tạo sticker mang hình ảnh, avatar và phong cách riêng của mỗi người.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD1#5",
+                  "type": "EMPTY",
+                  "text": "<blue>Lịch hẹn thông minh\nTạo và quản lý các sự kiện như sinh nhật, workshop, buổi gặp mặt hoặc hoạt động cộng đồng ngay trong ứng dụng nhắn tin.</blue>\n\nMỗi sự kiện có thể được thiết lập với ảnh bìa, nội dung giới thiệu, thời gian, địa điểm và thông tin đăng ký. Người tổ chức có thể thiết lập câu hỏi đăng ký, xét duyệt và theo dõi danh sách người tham gia. Các thành viên có thể đồng bộ sự kiện vào lịch và nhận thông báo nhắc lịch trước khi sự kiện diễn ra.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter6",
+              "name": "Chapter6",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HD2",
+                  "type": "EMPTY",
+                  "text": "Anh/Chị sẽ thấy 6 nhóm, mỗi nhóm gồm 3 tính năng. Với mỗi nhóm, vui lòng chọn:\n- 1 tính năng Anh/Chị MUỐN SỬ DỤNG NHIỀU NHẤT\n- 1 tính năng Anh/Chị ÍT MUỐN SỬ DỤNG NHẤT",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "Group();",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter7",
+              "name": "Chapter7",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": true,
+                "loop_random": false,
+                "iterations": [
+                  {
+                    "name": "1",
+                    "index": 1
+                  },
+                  {
+                    "name": "2",
+                    "index": 2
+                  },
+                  {
+                    "name": "3",
+                    "index": 3
+                  },
+                  {
+                    "name": "4",
+                    "index": 4
+                  },
+                  {
+                    "name": "5",
+                    "index": 5
+                  },
+                  {
+                    "name": "6",
+                    "index": 6
+                  }
+                ]
+              },
+              "questions": [
+                {
+                  "id": "Q3-1",
+                  "type": "SINGLE_GRID",
+                  "text": "Trong các tính năng dưới đây, Anh/Chị MUỐN SỬ DỤNG TÍNH NĂNG NÀO NHẤT và ÍT MUỐN SỬ DỤNG TÍNH NĂNG NÀO NHẤT giả sử các tính năng này đều có trên một ứng dụng nhắn tin?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Lá chắn gia đình Duhat Radar",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Rủ rê và lên kèo cùng AI",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Chat thông minh cùng AI",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Sticker đúng chất mình",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Lịch hẹn thông minh",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Muốn dùng nhất",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Ít muốn dùng nhất",
+                      "code": "2",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "flip_table": true,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "AnswerChoice(CurrentQuestion(),1)==AnswerChoice(CurrentQuestion(),2)",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter8",
+              "name": "Chapter8",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "Q3-2",
+                  "type": "MULTI",
+                  "text": "Trong các tính năng dưới đây, Anh/Chị hãy chọn ra những tính năng mà Anh/Chị sẽ sử dụng thường xuyên? (chọn tối đa 3 tính năng)\n\nPVV: để ĐV tự đọc rồi chọn,  nhắc ĐV đọc kĩ, PVV reconfirm rõ ràng Tên tính năng trước khi next.",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Lá chắn gia đình Duhat Radar",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Rủ rê và lên kèo cùng AI",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chat thông minh cùng AI",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Sticker đúng chất mình",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Lịch hẹn thông minh",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "3",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": true,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q3-3",
+                  "type": "MULTI",
+                  "text": "Nếu chỉ được giữ lại tối đa 3 tính năng, bạn sẽ giữ lại những tính năng nào?\n\nPVV: để ĐV tự đọc rồi chọn,  nhắc ĐV đọc kĩ, PVV reconfirm rõ ràng Tên tính năng trước khi next.",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Lá chắn gia đình Duhat Radar",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Rủ rê và lên kèo cùng AI",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chat thông minh cùng AI",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Sticker đúng chất mình",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Lịch hẹn thông minh",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "3",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": true,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q3-5",
+                  "type": "RANKING",
+                  "text": "Hãy xếp hạng các tính năng dưới đây theo mức độ khiến Anh/Chị muốn CHUYỂN SANG tải và sử dụng một ứng dụng nhắn tin mới, với thứ tự từ 1 = Quan trọng nhất đến 5 = Ít quan trọng nhất.\n\nPVV:\n- Xoay dọc tablet, đảm bảo ĐV thấy toàn bộ tính năng trong 1 màn hình\n- Để ĐV tự đọc và xếp hạng. ĐV xếp thứ tự tới đâu thì đọc lên tới đó (VD: Thứ nhất là ... / Thứ 2 là ...)",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Lá chắn gia đình Duhat Radar",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Rủ rê và lên kèo cùng AI",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chat thông minh cùng AI",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Sticker đúng chất mình",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Lịch hẹn thông minh",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "5",
+                  "max": "5",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": true,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q3-7",
+                  "type": "RANKING",
+                  "text": "Hãy xếp hạng các tính năng dưới đây theo mức độ khiến Anh/Chị sẵn sàng GIỚI THIỆU ứng dụng nhắn tin mới này cho bạn bè/người thân, với thứ tự từ 1 = Sẵn sàng giới thiệu nhất đến 5 = Không sẵn sàng giới thiệu nhất.\n\nPVV: \n- Xoay dọc tablet, đảm bảo ĐV thấy toàn bộ tính năng trong 1 màn hình\n- Để ĐV tự đọc và xếp hạng. ĐV xếp thứ tự tới đâu thì đọc lên tới đó (VD: Thứ nhất là ... / Thứ 2 là ...)",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Lá chắn gia đình Duhat Radar",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Rủ rê và lên kèo cùng AI",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chat thông minh cùng AI",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Sticker đúng chất mình",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Lịch hẹn thông minh",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "5",
+                  "max": "5",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": true,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q3-8",
+                  "type": "RANKING",
+                  "text": "Hãy xếp hạng các tính năng dưới đây theo mức độ khiến Anh/Chị cảm thấy ứng dụng nhắn tin mới này KHÁC BIỆT HƠN so với các ứng dụng nhắn tin khác, với thứ tự từ 1 = Khác biệt nhất đến 5 = Ít khác biệt nhất.\n\nPVV: \n- Xoay dọc tablet, đảm bảo ĐV thấy toàn bộ tính năng trong 1 màn hình\n- Để ĐV tự đọc và xếp hạng. ĐV xếp thứ tự tới đâu thì đọc lên tới đó (VD: Thứ nhất là ... / Thứ 2 là ...)",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Lá chắn gia đình Duhat Radar",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Rủ rê và lên kèo cùng AI",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chat thông minh cùng AI",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Sticker đúng chất mình",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Lịch hẹn thông minh",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "5",
+                  "max": "5",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": true,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter9",
+              "name": "Chapter9",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HD3",
+                  "type": "EMPTY",
+                  "text": "SHOWTABLT - PVV ĐỌC LÊN CHO ĐV\nTiếp theo, chúng tôi muốn tìm hiểu cảm nhận của Anh/Chị khi một ứng dụng nhắn tin mới có hoặc không có từng nhóm tính năng vừa được giới thiệu. Trong từng trường hợp, giả định các chức năng khác của ứng dụng vẫn được giữ nguyên.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "KANO-F",
+                  "type": "SINGLE_GRID",
+                  "text": "Giả sử ứng dụng nhắn tin mới <blue>CÓ</blue> cung cấp từng nhóm tính năng dưới đây. Đối với mỗi nhóm tính năng, Anh/Chị sẽ cảm thấy như thế nào nếu ứng dụng <blue>CÓ</blue> cung cấp các khả năng được mô tả?\n\nPVV ĐỌC VÀ HỎI TỪNG CÂU NHẬN ĐỊNH: Nếu ứng dụng nhắn tin mới CÓ tính năng ... (Đọc từng câu nhận định)\nPVV lưu ý: Sau khi đáp viên chọn 1-2 tính năng đầu tiên, nhờ đáp viên giải thích lý do/ý nghĩa lựa chọn của mình để đảm bảo đáp viên hiểu đúng nội dung tính năng và chọn đúng với quan điểm của bản thân.\n\"Em nhờ Anh/Chị giải thích lại vì sao chọn phương án \"Tôi thích như vậy/Tôi kỳ vọng điều đó phải như vậy/...\" cho tính năng này?",
+                  "note": "SHOW TABLET YẾU TỐ VÀ THANG ĐIỂM",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Tôi thích như vậy",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Tôi kỳ vọng điều đó phải như vậy",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Tôi không có cảm nhận đặc biệt",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Tôi có thể chấp nhận như vậy",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Tôi không thích như vậy",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. <b>Lá chắn gia đình Duhat Radar</b>\\n• Kết nối tài khoản các thành viên trong gia đình để hỗ trợ lẫn nhau.\\n• Nhận diện người gọi và phát hiện dấu hiệu lừa đảo.\\n• Cảnh báo nguy cơ lừa đảo để hỗ trợ bảo vệ người thân.",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. <b>Rủ rê và lên kèo cùng AI</b>\\n• Tạo lời rủ, đề xuất thời gian, địa điểm và gửi lời mời trong nhóm chat.\\n• Nhận gợi ý từ AI để lên kế hoạch cho hoạt động chung.\\n• Theo dõi phản hồi, chốt kế hoạch và nhắc lịch cho người tham gia.",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. <b>Nhắn tin thông minh với AI</b>\\n• Soạn và chỉnh sửa nội dung tin nhắn bằng giọng nói.\\n• Chuyển tin nhắn thoại thành văn bản.\\n• Dịch tin nhắn thoại, tin nhắn văn bản hoặc toàn bộ cuộc hội thoại.",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. <b>Sticker cá nhân hóa và biểu đạt cảm xúc</b>\\n• Sử dụng sticker mang bản sắc cá nhân, nhân vật có bản quyền và nội dung độc quyền.\\n• Nhận gợi ý sticker phù hợp với nội dung tin nhắn.\\n• Cá nhân hóa sticker theo hình ảnh và phong cách riêng.",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. <b>Tổ chức sự kiện và đồng bộ lịch</b>\\n• Tạo sự kiện với thông tin về nội dung, thời gian và địa điểm.\\n• Tùy chỉnh thông tin đăng ký và quản lý người tham gia.\\n• Đồng bộ sự kiện vào lịch cá nhân và nhận thông báo nhắc lịch.",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "KANO-D",
+                  "type": "SINGLE_GRID",
+                  "text": "Giả sử ứng dụng nhắn tin mới <blue>KHÔNG</blue> cung cấp từng nhóm quyền lợi dưới đây. Các chức năng khác vẫn được giữ nguyên. Đối với mỗi nhóm quyền lợi, Anh/Chị sẽ cảm thấy như thế nào nếu ứng dụng <blue>KHÔNG</blue> cung cấp các khả năng được mô tả?\n \nPVV ĐỌC VÀ HỎI TỪNG CÂU NHẬN ĐỊNH: Nếu ứng dụng nhắn tin mới KHÔNG CÓ tính năng ... (Đọc từng câu nhận định)\nPVV lưu ý: Sau khi đáp viên chọn 1-2 tính năng đầu tiên, nhờ đáp viên giải thích lý do/ý nghĩa lựa chọn của mình để đảm bảo đáp viên hiểu đúng nội dung tính năng và chọn đúng với quan điểm của bản thân.\n\"Em nhờ Anh/Chị giải thích lại vì sao chọn phương án \"Tôi thích như vậy/Tôi kỳ vọng điều đó phải như vậy/...\" cho tính năng này?\n",
+                  "note": "SHOW TABLET YẾU TỐ VÀ THANG ĐIỂM",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Tôi thích như vậy",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Tôi kỳ vọng điều đó phải như vậy",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Tôi không có cảm nhận đặc biệt",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Tôi có thể chấp nhận như vậy",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Tôi không thích như vậy",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. <b>Lá chắn gia đình Duhat Radar</b>\\n• Kết nối tài khoản các thành viên trong gia đình để hỗ trợ lẫn nhau.\\n• Nhận diện người gọi và phát hiện dấu hiệu lừa đảo.\\n• Cảnh báo nguy cơ lừa đảo để hỗ trợ bảo vệ người thân.",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. <b>Rủ rê và lên kèo cùng AI</b>\\n• Tạo lời rủ, đề xuất thời gian, địa điểm và gửi lời mời trong nhóm chat.\\n• Nhận gợi ý từ AI để lên kế hoạch cho hoạt động chung.\\n• Theo dõi phản hồi, chốt kế hoạch và nhắc lịch cho người tham gia.",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. <b>Nhắn tin thông minh với AI</b>\\n• Soạn và chỉnh sửa nội dung tin nhắn bằng giọng nói.\\n• Chuyển tin nhắn thoại thành văn bản.\\n• Dịch tin nhắn thoại, tin nhắn văn bản hoặc toàn bộ cuộc hội thoại.",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. <b>Sticker cá nhân hóa và biểu đạt cảm xúc</b>\\n• Sử dụng sticker mang bản sắc cá nhân, nhân vật có bản quyền và nội dung độc quyền.\\n• Nhận gợi ý sticker phù hợp với nội dung tin nhắn.\\n• Cá nhân hóa sticker theo hình ảnh và phong cách riêng.",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. <b>Tổ chức sự kiện và đồng bộ lịch</b>\\n• Tạo sự kiện với thông tin về nội dung, thời gian và địa điểm.\\n• Tùy chỉnh thông tin đăng ký và quản lý người tham gia.\\n• Đồng bộ sự kiện vào lịch cá nhân và nhận thông báo nhắc lịch.",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "(ContainsChoice(\"KANO-F\",1,[1,2])&&ContainsChoice(\"KANO-D\",1,[1,2]))||(ContainsChoice(\"KANO-F\",2,[1,2])&&ContainsChoice(\"KANO-D\",2,[1,2]))(ContainsChoice(\"KANO-F\",3,[1,2])&&ContainsChoice(\"KANO-D\",3,[1,2]))(ContainsChoice(\"KANO-F\",4,[1,2])&&ContainsChoice(\"KANO-D\",4,[1,2]))(ContainsChoice(\"KANO-F\",5,[1,2])&&ContainsChoice(\"KANO-D\",5,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "(ContainsChoice(\"KANO-F\",1,[4])&&ContainsChoice(\"KANO-D\",1,[4,5]))||(ContainsChoice(\"KANO-F\",2,[4])&&ContainsChoice(\"KANO-D\",2,[4,5]))(ContainsChoice(\"KANO-F\",3,[4])&&ContainsChoice(\"KANO-D\",3,[4,5]))(ContainsChoice(\"KANO-F\",4,[4])&&ContainsChoice(\"KANO-D\",4,[4,5]))(ContainsChoice(\"KANO-F\",5,[4])&&ContainsChoice(\"KANO-D\",5,[4,5]))\n",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "(ContainsChoice(\"KANO-F\",1,[5])&&ContainsChoice(\"KANO-D\",1,[3,4,5]))||(ContainsChoice(\"KANO-F\",2,[5])&&ContainsChoice(\"KANO-D\",2,[3,4,5]))(ContainsChoice(\"KANO-F\",3,[5])&&ContainsChoice(\"KANO-D\",3,[3,4,5]))(ContainsChoice(\"KANO-F\",4,[5])&&ContainsChoice(\"KANO-D\",4,[3,4,5]))(ContainsChoice(\"KANO-F\",5,[5])&&ContainsChoice(\"KANO-D\",5,[3,4,5]))\n\n",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter10",
+              "name": "Chapter10",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HD4",
+                  "type": "EMPTY",
+                  "text": "Ở phần tiếp theo, Anh/Chị sẽ được xem lại một số mô tả về các tính năng có thể được tích hợp trong ứng dụng nhắn tin mới vừa được giới thiệu. Hãy xem kĩ phần minh họa và đánh giá từng tình năng nhé.\n\nPVV lưu ý: \n_ Đọc lại Tên + Nội dung tính năng lần nữa để nhắc nhớ ĐV. Không xem video",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter11",
+              "name": "Chapter11",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": true,
+                "loop_random": false,
+                "iterations": [
+                  {
+                    "name": "1",
+                    "index": 1
+                  },
+                  {
+                    "name": "2",
+                    "index": 2
+                  },
+                  {
+                    "name": "3",
+                    "index": 3
+                  },
+                  {
+                    "name": "4",
+                    "index": 4
+                  },
+                  {
+                    "name": "5",
+                    "index": 5
+                  }
+                ]
+              },
+              "questions": [
+                {
+                  "id": "HD4#1",
+                  "type": "EMPTY",
+                  "text": "<blue>Lá chắn gia đình Duhat Radar\nKết nối các thành viên trong gia đình để cùng hỗ trợ và bảo vệ nhau trước những nguy cơ lừa đảo.</blue>\n\nTính năng giúp nhận diện người gọi, phát hiện các dấu hiệu đáng ngờ và đưa ra cảnh báo khi có nguy cơ lừa đảo. Qua đó, bạn có thể chủ động nhận biết rủi ro và hỗ trợ người thân, đặc biệt là bố mẹ hoặc những thành viên chưa quen với công nghệ, khi sử dụng điện thoại và ứng dụng nhắn tin.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=1){QuestionHide()}",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD4#2",
+                  "type": "EMPTY",
+                  "text": "<blue>Rủ rê và lên kèo cùng AI\nBiến những lời rủ rê trong nhóm chat thành kế hoạch cụ thể.</blue>\n\nBạn có thể tạo kèo đi ăn, uống cà phê, đi chơi hoặc gặp mặt; đề xuất thời gian, địa điểm, gửi lời mời và theo dõi phản hồi của từng thành viên. Người tạo kèo có thể quản lý người tham gia, chốt phương án, nhắc lịch và lựa chọn tạo nhóm chat riêng sau khi chốt kèo. AI hỗ trợ đưa ra các gợi ý để cả nhóm dễ dàng thống nhất kế hoạch.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=2){QuestionHide()}",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD4#3",
+                  "type": "EMPTY",
+                  "text": "<blue>Chat thông minh cùng AI\nNhắn tin theo cách tự nhiên hơn với sự hỗ trợ của AI.</blue>\n\nBạn có thể nói thay vì gõ, chuyển lời nói thành văn bản và dùng giọng nói để chỉnh sửa nội dung tin nhắn. AI hỗ trợ nhận diện và trình bày các thông tin như tên riêng, số điện thoại, thời gian hoặc số liệu. Khi trò chuyện với người sử dụng ngôn ngữ khác, bạn có thể dịch tin nhắn thoại, từng tin nhắn văn bản hoặc toàn bộ cuộc hội thoại ngay trong ứng dụng.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=3){QuestionHide()}",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD4#4",
+                  "type": "EMPTY",
+                  "text": "<blue>Sticker đúng chất mình\nThể hiện cảm xúc và cá tính riêng trong mỗi cuộc trò chuyện với các bộ sticker lấy cảm hứng từ những câu nói thịnh hành, nhân vật có bản quyền và nội dung độc quyền.</blue>\n\nKhi bạn nhập những từ ngữ hoặc câu nói thể hiện cảm xúc, ứng dụng có thể gợi ý sticker phù hợp với nội dung tin nhắn. Trải nghiệm còn hướng đến khả năng tạo sticker mang hình ảnh, avatar và phong cách riêng của mỗi người.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=4){QuestionHide()}",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD4#5",
+                  "type": "EMPTY",
+                  "text": "<blue>Lịch hẹn thông minh\nTạo và quản lý các sự kiện như sinh nhật, workshop, buổi gặp mặt hoặc hoạt động cộng đồng ngay trong ứng dụng nhắn tin.</blue>\n\nMỗi sự kiện có thể được thiết lập với ảnh bìa, nội dung giới thiệu, thời gian, địa điểm và thông tin đăng ký. Người tổ chức có thể thiết lập câu hỏi đăng ký, xét duyệt và theo dõi danh sách người tham gia. Các thành viên có thể đồng bộ sự kiện vào lịch và nhận thông báo nhắc lịch trước khi sự kiện diễn ra.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=5){QuestionHide()}",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2-1",
+                  "type": "SINGLE",
+                  "text": "Anh/chị đánh giá MỨC ĐỘ HẤP DẪN của tính năng này như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không hấp dẫn",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không hấp dẫn",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Bình thường",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hấp dẫn",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Hoàn toàn hấp dẫn",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2-3",
+                  "type": "SINGLE",
+                  "text": "Anh/chị đánh giá tính năng này PHÙ HỢP VỚI NHU CẦU của Anh/Chị như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không phù hợp",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi không phù hợp",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Bình thường",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Khá phù hợp",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Hoàn toàn phù hợp",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2-6",
+                  "type": "SINGLE",
+                  "text": "Anh/chị đánh giá MỨC ĐỘ KHÁC BIỆT của tính năng này như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không khác biệt",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không khác biệt",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Trung lập",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Khác biệt",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Hoàn toàn khác biệt",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2-9",
+                  "type": "SINGLE",
+                  "text": "Anh/chị có tin rằng tính năng này sẽ HOẠT ĐỘNG ĐÚNG NHƯ MÔ TẢ?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không tin",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không tin",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Trung lập",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Tin",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Hoàn toàn tin tưởng",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2-12",
+                  "type": "SINGLE",
+                  "text": "Nếu tính năng {0} này có sẵn trên các ỨNG DỤNG NHẮN TIN HIỆN TẠI thì Ý ĐỊNH SỬ DỤNG trong thời gian tới của Anh/Chị sẽ như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không dùng",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Khả năng cao sẽ không dùng",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Trung lập",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Khả năng cao sẽ dùng",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ dùng",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2-15",
+                  "type": "SINGLE",
+                  "text": "Nếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng tải và sử dụng ứng dụng của anh/chị là như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không tải  và không dùng",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Khả năng cao sẽ không tải và không dùng",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Trung lập",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Khả năng cao sẽ tải và dùng",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ tải và dùng",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2-16",
+                  "type": "SINGLE",
+                  "text": "Nếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng chuyển sang sử dụng ứng dụng mới của anh/chị là như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không chuyển sang",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Khả năng cao sẽ không chuyển sang",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Trung lập",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Khả năng cao sẽ chuyển sang",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ chuyển sang",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter12",
+              "name": "Chapter12",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "End",
+                  "type": "EMPTY",
+                  "text": "Cảm ơn Anh/Chị đã dành thời gian tham gia khảo sát! Những ý kiến đóng góp quý giá của Anh/Chị sẽ giúp chúng tôi phát triển những tính năng thực sự hữu ích và phù hợp với người dùng Việt Nam.\t\t\t\t\t\t\t",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
