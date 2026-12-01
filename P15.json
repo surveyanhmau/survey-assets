@@ -1119,11 +1119,11 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
-                    "on_next": "",
+                    "on_enter": "if(Contains(\"Q1-12\",[1])){SetAnswer(CurrentQuestion(),[1]);QuestionHide();SetAnswer(QuotaHDH,[Answer(\"Q1-14_1\")]);};\nif(Contains(\"Q1-12\",[2])){AnswerVisible(CurrentQuestion(),[1,2])};\nif(Contains(\"Q1-12\",[3])){AnswerVisible(CurrentQuestion(),[1,2,3])};\nif(Contains(\"Q1-12\",[4])){AnswerVisible(CurrentQuestion(),[1,2,3,4])};\nif(Contains(\"Q1-12\",[5])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5])};\nSetAnswerText(CurrentQuestion(),1,[AnswerText(\"Q1-14_1\")]);\nSetAnswerText(CurrentQuestion(),2,[AnswerText(\"Q1-14_2\")]);\nSetAnswerText(CurrentQuestion(),3,[AnswerText(\"Q1-14_3\")]);\nSetAnswerText(CurrentQuestion(),4,[AnswerText(\"Q1-14_4\")]);\nSetAnswerText(CurrentQuestion(),5,[AnswerText(\"Q1-14_5\")]);",
+                    "on_next": "if(Contains(CurrentQuestion(),[1])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_1\")])};\nif(Contains(CurrentQuestion(),[2])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_2\")])};\nif(Contains(CurrentQuestion(),[3])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_3\")])};\nif(Contains(CurrentQuestion(),[4])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_4\")])};\nif(Contains(CurrentQuestion(),[5])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_5\")])};",
                     "rules": [
                       {
-                        "condition": "Contains(\"Q1-12\",[1])&&Contains(\"Q1-14_1\",[3,4,99])",
+                        "condition": "(Contains(CurrentQuestion(),[1])&&Contains(\"Q1-14_1\",[3,4,99]))||(Contains(CurrentQuestion(),[2])&&Contains(\"Q1-14_2\",[3,4,99]))||(Contains(CurrentQuestion(),[3])&&Contains(\"Q1-14_3\",[3,4,99]))||(Contains(CurrentQuestion(),[4])&&Contains(\"Q1-14_4\",[3,4,99]))||(Contains(CurrentQuestion(),[5])&&Contains(\"Q1-14_5\",[3,4,99]))",
                         "action": "Hard",
                         "message": "NGƯNG",
                         "goto": ""
@@ -1209,7 +1209,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(\"Q1-12\",[1])){SetAnswer(CurrentQuestion(),[1]);QuestionHide();};\nif(Contains(\"Q1-12\",[2])){AnswerVisible(CurrentQuestion(),[1,2])};\nif(Contains(\"Q1-12\",[3])){AnswerVisible(CurrentQuestion(),[1,2,3])};\nif(Contains(\"Q1-12\",[4])){AnswerVisible(CurrentQuestion(),[1,2,3,4])};\nif(Contains(\"Q1-12\",[5])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5])};\nSetAnswerText(CurrentQuestion(),1,[AnswerText(\"Q1-14_1\")]);\nSetAnswerText(CurrentQuestion(),2,[AnswerText(\"Q1-14_2\")]);\nSetAnswerText(CurrentQuestion(),3,[AnswerText(\"Q1-14_3\")]);\nSetAnswerText(CurrentQuestion(),4,[AnswerText(\"Q1-14_4\")]);\nSetAnswerText(CurrentQuestion(),5,[AnswerText(\"Q1-14_5\")]);",
+                    "on_enter": "if(Contains(\"Q1-12\",[1])){SetAnswer(CurrentQuestion(),[1]);QuestionHide();SetAnswer(QuotaHDH,[Answer(\"Q1-14_1\")])};\nif(Contains(\"Q1-12\",[2])){AnswerVisible(CurrentQuestion(),[1,2])};\nif(Contains(\"Q1-12\",[3])){AnswerVisible(CurrentQuestion(),[1,2,3])};\nif(Contains(\"Q1-12\",[4])){AnswerVisible(CurrentQuestion(),[1,2,3,4])};\nif(Contains(\"Q1-12\",[5])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5])};\nSetAnswerText(CurrentQuestion(),1,[AnswerText(\"Q1-14_1\")]);\nSetAnswerText(CurrentQuestion(),2,[AnswerText(\"Q1-14_2\")]);\nSetAnswerText(CurrentQuestion(),3,[AnswerText(\"Q1-14_3\")]);\nSetAnswerText(CurrentQuestion(),4,[AnswerText(\"Q1-14_4\")]);\nSetAnswerText(CurrentQuestion(),5,[AnswerText(\"Q1-14_5\")]);",
                     "on_next": "if(Contains(CurrentQuestion(),[1])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_1\")])};\nif(Contains(CurrentQuestion(),[2])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_2\")])};\nif(Contains(CurrentQuestion(),[3])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_3\")])};\nif(Contains(CurrentQuestion(),[4])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_4\")])};\nif(Contains(CurrentQuestion(),[5])){SetAnswer(QuotaHDH,[Answer(\"Q1-14_5\")])};",
                     "rules": [
                       {
