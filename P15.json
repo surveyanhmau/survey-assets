@@ -2181,13 +2181,13 @@
                       {
                         "condition": "ContainsChoice(CurrentQuestion(),1,[2,3,4,5])&&(Contains(\"Q1-9\",[1])||Contains(\"Q1-10\",[6]))",
                         "action": "Hard",
-                        "message": "SAI LOGIC",
+                        "message": "không được chọn P5_01 nếu  Q1_9=1 hoặc Q1_10=6",
                         "goto": ""
                       },
                       {
                         "condition": "AnswerChoice(P5,12)>AnswerChoice(P5,11)",
                         "action": "Hard",
-                        "message": "SAI LOGIC",
+                        "message": "Tần suất của P5_12 không được lớn hơn P5_11",
                         "goto": ""
                       }
                     ]
@@ -3641,7 +3641,7 @@
                 {
                   "id": "Q2-1",
                   "type": "SINGLE",
-                  "text": "Anh/chị đánh giá MỨC ĐỘ HẤP DẪN của tính năng này như thế nào?",
+                  "text": "{0}\nAnh/chị đánh giá MỨC ĐỘ HẤP DẪN của tính năng này như thế nào?",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -3697,7 +3697,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -3708,7 +3708,7 @@
                 {
                   "id": "Q2-3",
                   "type": "SINGLE",
-                  "text": "Anh/chị đánh giá tính năng này PHÙ HỢP VỚI NHU CẦU của Anh/Chị như thế nào?",
+                  "text": "{0}\nAnh/chị đánh giá tính năng này PHÙ HỢP VỚI NHU CẦU của Anh/Chị như thế nào?",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -3764,7 +3764,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -3775,7 +3775,7 @@
                 {
                   "id": "Q2-6",
                   "type": "SINGLE",
-                  "text": "Anh/chị đánh giá MỨC ĐỘ KHÁC BIỆT của tính năng này như thế nào?",
+                  "text": "{0}\nAnh/chị đánh giá MỨC ĐỘ KHÁC BIỆT của tính năng này như thế nào?",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -3831,7 +3831,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -3842,7 +3842,7 @@
                 {
                   "id": "Q2-9",
                   "type": "SINGLE",
-                  "text": "Anh/chị có tin rằng tính năng này sẽ HOẠT ĐỘNG ĐÚNG NHƯ MÔ TẢ?",
+                  "text": "{0}\nAnh/chị có tin rằng tính năng này sẽ HOẠT ĐỘNG ĐÚNG NHƯ MÔ TẢ?",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -3898,7 +3898,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -3976,7 +3976,7 @@
                 {
                   "id": "Q2-15",
                   "type": "SINGLE",
-                  "text": "Nếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng tải và sử dụng ứng dụng của anh/chị là như thế nào?",
+                  "text": "{0}\nNếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng tải và sử dụng ứng dụng của anh/chị là như thế nào?",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -4032,7 +4032,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "SetQuestionText(CurrentQuestion(),[]);",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -4043,7 +4043,7 @@
                 {
                   "id": "Q2-16",
                   "type": "SINGLE",
-                  "text": "Nếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng chuyển sang sử dụng ứng dụng mới của anh/chị là như thế nào?",
+                  "text": "{0}\nNếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng chuyển sang sử dụng ứng dụng mới của anh/chị là như thế nào?",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -4099,7 +4099,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "SetQuestionText(CurrentQuestion(),[]);",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": []
                   },
