@@ -1779,7 +1779,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "if(Contains(\"Q1-9\",[1,2])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -1875,7 +1875,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "if(Contains(\"Q1-9\",[1,2])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
