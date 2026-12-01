@@ -1119,7 +1119,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": [
                       {
