@@ -1038,23 +1038,23 @@
                 "loop_random": false,
                 "iterations": [
                   {
-                    "name": "1",
+                    "name": "Điện thoại thứ 1",
                     "index": 1
                   },
                   {
-                    "name": "2",
+                    "name": "Điện thoại thứ 2",
                     "index": 2
                   },
                   {
-                    "name": "3",
+                    "name": "Điện thoại thứ 3",
                     "index": 3
                   },
                   {
-                    "name": "4",
+                    "name": "Điện thoại thứ 4",
                     "index": 4
                   },
                   {
-                    "name": "5",
+                    "name": "Điện thoại thứ 5",
                     "index": 5
                   }
                 ]
@@ -1063,7 +1063,7 @@
                 {
                   "id": "Q1-14",
                   "type": "SINGLE",
-                  "text": "Hệ điều hành trên điện thoại của Anh/chị là?",
+                  "text": "Hệ điều hành trên điện thoại của Anh/chị là?\n{0}",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -1119,7 +1119,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
                     "rules": [
                       {
@@ -1227,7 +1227,7 @@
                 {
                   "id": "Q1-16",
                   "type": "MULTI",
-                  "text": "Anh/chị đã sử dụng những ứng dụng nhắn tin nào dưới đây thường xuyên trong 3 THÁNG QUA? (Tối đa 5 ứng dụng)\n\nPVV: Đoc hết 1 lượt rồi để ĐV tự chọn 5 ứng dụng, PVV reconfirm lại rồi next",
+                  "text": "Anh/chị đã sử dụng những ứng dụng nhắn tin nào dưới đây thường xuyên trong 3 THÁNG QUA? (Tối đa 5 ứng dụng)\n\nPVV: Đọc hết 1 lượt rồi để ĐV tự chọn 5 ứng dụng, PVV reconfirm lại rồi next",
                   "note": "SHOWTABLET & SHOWPHOTO",
                   "media": "",
                   "record": false,
@@ -1477,7 +1477,7 @@
                 {
                   "id": "Q1-16b",
                   "type": "SINGLE",
-                  "text": "Trong 1 ngày, Anh/chị thường dành bao nhiêu thời gian sử dụng các ứng dụng nhắn tin/chat này trong 3 tháng qua?",
+                  "text": "Trong 1 tuần, Anh/chị thường dành bao nhiêu thời gian sử dụng các ứng dụng nhắn tin/chat này trong 3 tháng qua?",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -2424,7 +2424,7 @@
                   "type": "EMPTY",
                   "text": "<blue>Kết nối gia đình và bảo vệ ba mẹ khỏi lừa đảo\nKết nối các thành viên trong gia đình để dễ dàng quan tâm, chăm sóc và bảo vệ lẫn nhau, đặc biệt trước những nguy cơ lừa đảo trên môi trường số.</blue>\n\n- Tính năng hỗ trợ nhận diện người gọi, phát hiện các dấu hiệu đáng ngờ và cảnh báo nguy cơ lừa đảo, giúp bạn chủ động bảo vệ người thân, đặc biệt là ba mẹ.\n- Bên cạnh đó, bạn có thể theo dõi lịch sinh nhật, lịch sự kiện và những dịp quan trọng của các thành viên trong gia đình để duy trì sự gắn kết trong cuộc sống hằng ngày.\n- Trong tương lai, ứng dụng dự kiến bổ sung thêm các tiện ích phục vụ nhu cầu kết nối gia đình.",
                   "note": "",
-                  "media": "",
+                  "media": "1.mp4",
                   "record": false,
                   "readonly": false,
                   "answers": [],
@@ -2453,9 +2453,9 @@
                 {
                   "id": "HD1#2",
                   "type": "EMPTY",
-                  "text": "<blue>Rủ rê và lên kèo cùng AI\nBiến những lời rủ rê trong nhóm chat thành kế hoạch cụ thể.</blue>\n\nBiến lời rủ rê thành những cuộc hẹn thực tế với sự hỗ trợ của AI.\n\n- Nhận diện và tạo kèo: AI nhận diện lời rủ rê, gợi ý tạo kèo và thu thập thông tin về thời gian, địa điểm, người tham gia.\n- Quản lý và chốt kèo: Gửi lời mời, theo dõi phản hồi, chốt kèo và tạo nhóm chat riêng nếu cần.\n- Khám phá cùng Du hí: Tìm kiếm sự kiện, hoạt động thú vị trên bản đồ và tạo kèo rủ bạn bè tham gia.\n- Chia tiền: Phân chia chi phí chung và theo dõi trạng thái thanh toán của từng thành viên ngay trong nhóm chat.",
+                  "text": "<blue>Rủ rê và lên kèo cùng AI\nBiến những lời rủ rê trong nhóm chat thành kế hoạch cụ thể.</blue>\n\n- Nhận diện và tạo kèo: AI nhận diện lời rủ rê, gợi ý tạo kèo và thu thập thông tin về thời gian, địa điểm, người tham gia.\n- Quản lý và chốt kèo: Gửi lời mời, theo dõi phản hồi, chốt kèo và tạo nhóm chat riêng nếu cần.\n- Khám phá cùng Du hí: Tìm kiếm sự kiện, hoạt động thú vị trên bản đồ và tạo kèo rủ bạn bè tham gia.\n- Chia tiền: Phân chia chi phí chung và theo dõi trạng thái thanh toán của từng thành viên ngay trong nhóm chat.",
                   "note": "",
-                  "media": "",
+                  "media": "2.mp4",
                   "record": false,
                   "readonly": false,
                   "answers": [],
@@ -2486,7 +2486,7 @@
                   "type": "EMPTY",
                   "text": "<blue>Chat thông minh cùng AI\nNhắn tin bằng giọng nói một cách tự nhiên mà không cần gõ chữ, kể cả khi bạn nói nhỏ hoặc nói thì thầm</blue>\n\n- AI có thể nhận diện nhiều ngôn ngữ trong cùng một lời nói và dịch nội dung ngay tức thì, đồng thời nhận diện và hiểu lời nói ngay cả khi bạn phát âm tiếng Anh chưa hoàn toàn chuẩn.\n- Tính năng còn hỗ trợ loại bỏ những từ thừa, chỉnh sửa tin nhắn bằng giọng nói và trình bày các thông tin như tên riêng, thời gian, số điện thoại hoặc số liệu.\n- Bạn cũng có thể chuyển tin nhắn thoại thành văn bản, dịch từng tin nhắn hoặc toàn bộ cuộc hội thoại ngay trong ứng dụng.",
                   "note": "",
-                  "media": "",
+                  "media": "3.mp4",
                   "record": false,
                   "readonly": false,
                   "answers": [],
@@ -2517,7 +2517,7 @@
                   "type": "EMPTY",
                   "text": "<blue>Tạo sticker thể hiện cá tính và phong cách riêng\nBiến những nội dung tin nhắn thông thường thành sticker sinh động, nhiều màu sắc để thể hiện cảm xúc và cá tính trong mỗi cuộc trò chuyện.</blue>\n- Với thư viện các nhân vật sticker có sẵn, ứng dụng có thể tạo sticker dựa trên nội dung bạn muốn truyền tải hoặc kết hợp câu chữ của tin nhắn với hình ảnh nhân vật, chẳng hạn như hiển thị nội dung trên đầu nhân vật sticker. Trong tương lai, tính năng dự kiến cho phép tạo nhân vật sticker hoạt hình dựa trên hình ảnh của chính người dùng.",
                   "note": "",
-                  "media": "",
+                  "media": "4.mp4",
                   "record": false,
                   "readonly": false,
                   "answers": [],
@@ -2548,7 +2548,7 @@
                   "type": "EMPTY",
                   "text": "<blue>Tạo lịch sự kiện</blue>\n\nDễ dàng tạo, chia sẻ và quản lý các sự kiện như sinh nhật, buổi gặp mặt, workshop hoặc hoạt động cộng đồng ngay trong ứng dụng nhắn tin.\n\n- Bạn có thể chia sẻ lời mời ra bên ngoài ứng dụng để mọi người xem thông tin và xác nhận tham gia, ngay cả khi chưa có tài khoản trên ứng dụng DuHat.\n- Mỗi sự kiện có thể được trang trí bằng những hình ảnh vui nhộn, mang phong cách riêng của người tổ chức hoặc nhóm bạn.\n- Bạn cũng có thể thiết lập thời gian, địa điểm, câu hỏi đăng ký, xét duyệt và quản lý người tham gia.\n- Các thành viên có thể theo dõi lịch sự kiện trong tài khoản cá nhân và nhận thông báo nhắc lịch trước khi sự kiện diễn ra.",
                   "note": "",
-                  "media": "",
+                  "media": "5.mp4",
                   "record": false,
                   "readonly": false,
                   "answers": [],
@@ -3415,23 +3415,23 @@
                 "loop_random": false,
                 "iterations": [
                   {
-                    "name": "1",
+                    "name": "Kết nối gia đình và bảo vệ ba mẹ khỏi lừa đảo",
                     "index": 1
                   },
                   {
-                    "name": "2",
+                    "name": "Rủ rê và lên kèo (cùng AI)",
                     "index": 2
                   },
                   {
-                    "name": "3",
+                    "name": "Chat thông minh cùng AI",
                     "index": 3
                   },
                   {
-                    "name": "4",
+                    "name": "Tạo sticker thể hiện cá tính và phong cách riêng",
                     "index": 4
                   },
                   {
-                    "name": "5",
+                    "name": "Tạo lịch sự kiện",
                     "index": 5
                   }
                 ]
@@ -3471,7 +3471,7 @@
                 {
                   "id": "HD4#2",
                   "type": "EMPTY",
-                  "text": "<blue>Rủ rê và lên kèo cùng AI\nBiến những lời rủ rê trong nhóm chat thành kế hoạch cụ thể.</blue>\n\nBiến lời rủ rê thành những cuộc hẹn thực tế với sự hỗ trợ của AI.\n\n- Nhận diện và tạo kèo: AI nhận diện lời rủ rê, gợi ý tạo kèo và thu thập thông tin về thời gian, địa điểm, người tham gia.\n- Quản lý và chốt kèo: Gửi lời mời, theo dõi phản hồi, chốt kèo và tạo nhóm chat riêng nếu cần.\n- Khám phá cùng Du hí: Tìm kiếm sự kiện, hoạt động thú vị trên bản đồ và tạo kèo rủ bạn bè tham gia.\n- Chia tiền: Phân chia chi phí chung và theo dõi trạng thái thanh toán của từng thành viên ngay trong nhóm chat.\n",
+                  "text": "<blue>Rủ rê và lên kèo cùng AI\nBiến những lời rủ rê trong nhóm chat thành kế hoạch cụ thể.</blue>\n\n- Nhận diện và tạo kèo: AI nhận diện lời rủ rê, gợi ý tạo kèo và thu thập thông tin về thời gian, địa điểm, người tham gia.\n- Quản lý và chốt kèo: Gửi lời mời, theo dõi phản hồi, chốt kèo và tạo nhóm chat riêng nếu cần.\n- Khám phá cùng Du hí: Tìm kiếm sự kiện, hoạt động thú vị trên bản đồ và tạo kèo rủ bạn bè tham gia.\n- Chia tiền: Phân chia chi phí chung và theo dõi trạng thái thanh toán của từng thành viên ngay trong nhóm chat.\n",
                   "note": "",
                   "media": "",
                   "record": false,
