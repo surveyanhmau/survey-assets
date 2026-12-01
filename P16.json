@@ -1259,41 +1259,9 @@
                   "form": {}
                 },
                 {
-                  "id": "D1-HD4",
-                  "type": "EMPTY",
-                  "text": "<img Q6.jpg>",
-                  "note": "SHOWTABLET BẢNG MÀU",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
                   "id": "D1-Q6",
                   "type": "NUMBER_GRID",
-                  "text": "Bây giờ chị hãy nhìn vào bảng màu sau đây và chọn giúp em 3 MÀU mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?<img Q6.jpg>",
+                  "text": "Bây giờ chị hãy nhìn vào bảng màu sau đây và chọn giúp em 3 MÀU mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?",
                   "note": "SHOWTABLET BẢNG MÀU",
                   "media": "",
                   "record": false,
@@ -1356,40 +1324,9 @@
                   "form": {}
                 },
                 {
-                  "id": "D1-HD5",
-                  "type": "EMPTY",
-                  "text": "<img Q71.jpg><img Q72.jpg><img Q73.jpg><img Q74.jpg>",
-                  "note": "SHOWTABLET HÌNH ẢNH",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
                   "id": "D1-Q7",
                   "type": "MULTI",
-                  "text": "Bây giờ chị hãy nhìn vào các hình ảnh sau đây và chọn giúp em 3 hình ảnh mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?<img Q71.jpg><img Q72.jpg><img Q73.jpg><img Q74.jpg>",
+                  "text": "Bây giờ chị hãy nhìn vào các hình ảnh sau đây và chọn giúp em 3 hình ảnh mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?",
                   "note": "SHOWTABLET HÌNH ẢNH",
                   "media": "",
                   "record": false,
@@ -14084,41 +14021,9 @@
                   "form": {}
                 },
                 {
-                  "id": "D2-HD4",
-                  "type": "EMPTY",
-                  "text": "<img Q6.jpg>",
-                  "note": "SHOWTABLET BẢNG MÀU",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
                   "id": "D2-Q6",
                   "type": "NUMBER_GRID",
-                  "text": "Bây giờ chị hãy nhìn vào bảng màu sau đây và chọn giúp em 3 MÀU mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?<img Q6.jpg>",
+                  "text": "Bây giờ chị hãy nhìn vào bảng màu sau đây và chọn giúp em 3 MÀU mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?",
                   "note": "SHOWTABLET BẢNG MÀU",
                   "media": "",
                   "record": false,
@@ -14181,40 +14086,9 @@
                   "form": {}
                 },
                 {
-                  "id": "D2-HD5",
-                  "type": "EMPTY",
-                  "text": "<img Q71.jpg><img Q72.jpg><img Q73.jpg><img Q74.jpg>",
-                  "note": "SHOWTABLET HÌNH ẢNH",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
                   "id": "D2-Q7",
                   "type": "MULTI",
-                  "text": "Bây giờ chị hãy nhìn vào các hình ảnh sau đây và chọn giúp em 3 hình ảnh mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?<img Q71.jpg><img Q72.jpg><img Q73.jpg><img Q74.jpg>",
+                  "text": "Bây giờ chị hãy nhìn vào các hình ảnh sau đây và chọn giúp em 3 hình ảnh mà chị thấy là PHÙ HỢP NHẤT với mùi hương nước giặt này?",
                   "note": "SHOWTABLET HÌNH ẢNH",
                   "media": "",
                   "record": false,
