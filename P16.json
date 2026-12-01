@@ -159,11 +159,6 @@
                     "text": "Số điện thoại",
                     "type": "number",
                     "unit": ""
-                  },
-                  {
-                    "code": "4",
-                    "text": "PVV Recruit",
-                    "type": "text"
                   }
                 ]
               }
@@ -670,7 +665,7 @@
                       "is_other": false
                     },
                     {
-                      "text": "3. B Nước giặt giúp loại bỏ/ trung hòa mùi hôi khó chịu trên quần áo",
+                      "text": "3. Nước giặt giúp loại bỏ/ trung hòa mùi hôi khó chịu trên quần áo",
                       "code": "3",
                       "is_other": false
                     },
@@ -828,7 +823,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "11. Mang lại cảm giac dễ chịu",
+                      "text": "11. Mang lại cảm giác dễ chịu",
                       "code": "11",
                       "media": "",
                       "is_other": false,
@@ -1037,7 +1032,7 @@
                 {
                   "id": "D1-Q5",
                   "type": "MULTI",
-                  "text": "Tiếp theo đây là mốt số từ có thể hoặc không thể dùng để mô tả mùi hương nước giặt trong khăn và quần áo mà chị vừa ngửi, chị hãy đọc kĩ sau đó chọn ra MỘT HOẶC NHIỀU TỪ PHÙ HỢP ĐỂ MÔ TẢ MÙI HƯƠNG NÀY?\n{0}",
+                  "text": "Tiếp theo đây là một số từ có thể hoặc không thể dùng để mô tả mùi hương nước giặt trong khăn và quần áo mà chị vừa ngửi, chị hãy đọc kĩ sau đó chọn ra MỘT HOẶC NHIỀU TỪ PHÙ HỢP ĐỂ MÔ TẢ MÙI HƯƠNG NÀY?\n{0}",
                   "note": "SHOWTABLET + SHOWCARD",
                   "media": "",
                   "record": false,
@@ -1687,7 +1682,7 @@
                   "id": "D1-Q9",
                   "type": "SINGLE_GRID",
                   "text": "Chị hãy cho biết MỨC ĐỘ PHÙ HỢP của mùi hương nước giặt này với các mô tả về cảm nhận và liên tưởng sau đây là như thế nào?",
-                  "note": "SHOWTABLET + SHOWPHOTO",
+                  "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -1730,7 +1725,7 @@
                       "is_other": false
                     },
                     {
-                      "text": "3. <b>Tinh khiết / dành cho em bé</b>\\nMùi hương này mang lại cảm giác tinh khiết, dịu nhẹ và phù hợp với trẻ nhỏ hoặc làn da nhạy cảm",
+                      "text": "3. <b>Tinh khiết / Dịu nhẹ</b>\\nMùi hương này mang lại cho tôi cảm giác tinh khiết, dịu nhẹ và an tâm, phù hợp cho em bé và làn da nhạy cảm",
                       "code": "3",
                       "is_other": false
                     },
@@ -1740,8 +1735,13 @@
                       "is_other": false
                     },
                     {
-                      "text": "5. <b>Sang trọng tinh tế</b>\\nMùi hương này mang đến cho quần áo của tôi cảm giác sang trọng & thanh lịch một cách tinh tế",
+                      "text": "5. <b>Sang trọng tinh tế</b>\\nMùi hương này mang đến cho quần áo của tôi cảm giác sang trọng, tinh tế nhưng không phô trương",
                       "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. <b>Tươi mát ngoài trời</b>\\nMùi hương này hiện đại, đầy năng lượng và mang đến cảm giác tươi mát như ở ngoài trời",
+                      "code": "6",
                       "is_other": false
                     }
                   ],
@@ -1780,7 +1780,7 @@
                     {
                       "text": "1. OMO",
                       "code": "1",
-                      "media": "",
+                      "media": "1.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -1788,7 +1788,7 @@
                     {
                       "text": "2. SURF",
                       "code": "2",
-                      "media": "",
+                      "media": "2.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -1796,7 +1796,7 @@
                     {
                       "text": "3. ARIEL",
                       "code": "3",
-                      "media": "",
+                      "media": "3.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -1804,7 +1804,7 @@
                     {
                       "text": "4. LIX",
                       "code": "4",
-                      "media": "",
+                      "media": "4.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -1812,7 +1812,7 @@
                     {
                       "text": "5. CHANTE",
                       "code": "5",
-                      "media": "",
+                      "media": "5.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -3197,7 +3197,20 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "Contains(S12,[2])&&Contains(S13,[4])",
+                    "action": "Hard",
+                    "message": "NẾU S12 CHỌN CODE 2 THÌ S13 KHÔNG ĐƯỢC CHỌN CODE 4",
+                    "goto": ""
+                  },
+                  {
+                    "condition": "(!Contains(S12,[2]))&&(!Contains(S13,[4]))",
+                    "action": "Hard",
+                    "message": "NẾU S12 KHÔNG CODE 2 THÌ S13 PHẢI CHỌN CODE 4",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
@@ -3266,9 +3279,15 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "(Contains(S13,[4])&&(!Contains(S14,[1,2])))||(Contains(S13,[1])&&(Contains(S14,[1,2])))",
+                    "condition": "Contains(S13,[4])&&(!Contains(S14,[1,2]))",
                     "action": "Hard",
-                    "message": "SAI LOGIC",
+                    "message": "NẾU S13 CHỌN CODE 4 THÌ S14 PHẢI CHỌN CODE 1/2",
+                    "goto": ""
+                  },
+                  {
+                    "condition": "Contains(S13,[1,2,3])&&Contains(S14,[1,2])\n",
+                    "action": "Hard",
+                    "message": "NẾU S13 CHỌN CODE 1/2/3 THÌ S14 KHÔNG ĐƯỢC CHỌN CODE 1/2",
                     "goto": ""
                   }
                 ]
@@ -7251,7 +7270,7 @@
             },
             {
               "id": "S16c",
-              "type": "SINGLE",
+              "type": "MULTI",
               "text": "Nhãn hiệu bột giặt/nước giặt nào chị sẽ từ chối mua và sử dụng trong tương lai?",
               "note": "SHOWPHOTO",
               "media": "",
@@ -7263,6 +7282,7 @@
                   "code": "1000",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7270,6 +7290,7 @@
                   "code": "1",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7277,6 +7298,7 @@
                   "code": "2",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7284,6 +7306,7 @@
                   "code": "3",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7291,6 +7314,7 @@
                   "code": "4",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7298,6 +7322,7 @@
                   "code": "5",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7305,6 +7330,7 @@
                   "code": "6",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7312,6 +7338,7 @@
                   "code": "7",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7319,6 +7346,7 @@
                   "code": "8",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7326,6 +7354,7 @@
                   "code": "9",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7333,6 +7362,7 @@
                   "code": "10",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7340,6 +7370,7 @@
                   "code": "11",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7347,6 +7378,7 @@
                   "code": "12",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7354,6 +7386,7 @@
                   "code": "13",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7361,6 +7394,7 @@
                   "code": "14",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7368,6 +7402,7 @@
                   "code": "15",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7375,6 +7410,7 @@
                   "code": "16",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7382,6 +7418,7 @@
                   "code": "17",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7389,6 +7426,7 @@
                   "code": "18",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7396,6 +7434,7 @@
                   "code": "19",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7403,6 +7442,7 @@
                   "code": "20",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7410,6 +7450,7 @@
                   "code": "21",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7417,6 +7458,7 @@
                   "code": "22",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7424,6 +7466,7 @@
                   "code": "23",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7431,6 +7474,7 @@
                   "code": "24",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7438,6 +7482,7 @@
                   "code": "25",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7445,6 +7490,7 @@
                   "code": "26",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7452,6 +7498,7 @@
                   "code": "27",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7459,6 +7506,7 @@
                   "code": "28",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7466,6 +7514,7 @@
                   "code": "29",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7473,6 +7522,7 @@
                   "code": "30",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7480,6 +7530,7 @@
                   "code": "31",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7487,6 +7538,7 @@
                   "code": "32",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7494,6 +7546,7 @@
                   "code": "33",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7501,6 +7554,7 @@
                   "code": "34",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7508,6 +7562,7 @@
                   "code": "35",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7515,6 +7570,7 @@
                   "code": "36",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7522,6 +7578,7 @@
                   "code": "37",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7529,6 +7586,7 @@
                   "code": "38",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7536,6 +7594,7 @@
                   "code": "39",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7543,6 +7602,7 @@
                   "code": "40",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7550,6 +7610,7 @@
                   "code": "41",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7557,6 +7618,7 @@
                   "code": "42",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7564,6 +7626,7 @@
                   "code": "43",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7571,6 +7634,7 @@
                   "code": "44",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7578,6 +7642,7 @@
                   "code": "45",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7585,6 +7650,7 @@
                   "code": "46",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7592,6 +7658,7 @@
                   "code": "47",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7599,6 +7666,7 @@
                   "code": "48",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7606,6 +7674,7 @@
                   "code": "49",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7613,6 +7682,7 @@
                   "code": "50",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7620,6 +7690,7 @@
                   "code": "51",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7627,6 +7698,7 @@
                   "code": "52",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7634,6 +7706,7 @@
                   "code": "53",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7641,6 +7714,7 @@
                   "code": "54",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7648,6 +7722,7 @@
                   "code": "55",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7655,6 +7730,7 @@
                   "code": "56",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7662,6 +7738,7 @@
                   "code": "57",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7669,6 +7746,7 @@
                   "code": "58",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7676,6 +7754,7 @@
                   "code": "59",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7683,6 +7762,7 @@
                   "code": "60",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7690,6 +7770,7 @@
                   "code": "61",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7697,6 +7778,7 @@
                   "code": "62",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7704,6 +7786,7 @@
                   "code": "63",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7711,6 +7794,7 @@
                   "code": "64",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7718,6 +7802,7 @@
                   "code": "65",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7725,6 +7810,7 @@
                   "code": "66",
                   "media": "",
                   "is_other": true,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7732,6 +7818,7 @@
                   "code": "2000",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7739,6 +7826,7 @@
                   "code": "101",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7746,6 +7834,7 @@
                   "code": "102",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7753,6 +7842,7 @@
                   "code": "103",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7760,6 +7850,7 @@
                   "code": "104",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7767,6 +7858,7 @@
                   "code": "105",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7774,6 +7866,7 @@
                   "code": "106",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7781,6 +7874,7 @@
                   "code": "107",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7788,6 +7882,7 @@
                   "code": "108",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7795,6 +7890,7 @@
                   "code": "109",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7802,6 +7898,7 @@
                   "code": "110",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7809,6 +7906,7 @@
                   "code": "111",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7816,6 +7914,7 @@
                   "code": "112",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7823,6 +7922,7 @@
                   "code": "113",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7830,6 +7930,7 @@
                   "code": "114",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7837,6 +7938,7 @@
                   "code": "115",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7844,6 +7946,7 @@
                   "code": "116",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7851,6 +7954,7 @@
                   "code": "117",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7858,6 +7962,7 @@
                   "code": "118",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7865,6 +7970,7 @@
                   "code": "119",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7872,6 +7978,7 @@
                   "code": "120",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7879,6 +7986,7 @@
                   "code": "121",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7886,6 +7994,7 @@
                   "code": "122",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7893,6 +8002,7 @@
                   "code": "123",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7900,6 +8010,7 @@
                   "code": "124",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7907,6 +8018,7 @@
                   "code": "125",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7914,6 +8026,7 @@
                   "code": "126",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7921,6 +8034,7 @@
                   "code": "127",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7928,6 +8042,7 @@
                   "code": "128",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7935,6 +8050,7 @@
                   "code": "129",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7942,6 +8058,7 @@
                   "code": "130",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7949,6 +8066,7 @@
                   "code": "131",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7956,6 +8074,7 @@
                   "code": "132",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -7963,6 +8082,7 @@
                   "code": "133",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7970,6 +8090,7 @@
                   "code": "134",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7977,6 +8098,7 @@
                   "code": "135",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7984,6 +8106,7 @@
                   "code": "136",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7991,6 +8114,7 @@
                   "code": "137",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -7998,6 +8122,7 @@
                   "code": "138",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8005,6 +8130,7 @@
                   "code": "139",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8012,6 +8138,7 @@
                   "code": "140",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8019,6 +8146,7 @@
                   "code": "141",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8026,6 +8154,7 @@
                   "code": "142",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8033,6 +8162,7 @@
                   "code": "143",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8040,6 +8170,7 @@
                   "code": "144",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8047,6 +8178,7 @@
                   "code": "145",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8054,6 +8186,7 @@
                   "code": "146",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8061,6 +8194,7 @@
                   "code": "147",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8068,6 +8202,7 @@
                   "code": "148",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8075,6 +8210,7 @@
                   "code": "149",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8082,6 +8218,7 @@
                   "code": "150",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8089,6 +8226,7 @@
                   "code": "151",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8096,6 +8234,7 @@
                   "code": "152",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8103,6 +8242,7 @@
                   "code": "153",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8110,6 +8250,7 @@
                   "code": "154",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8117,6 +8258,7 @@
                   "code": "155",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8124,6 +8266,7 @@
                   "code": "156",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8131,6 +8274,7 @@
                   "code": "157",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8138,6 +8282,7 @@
                   "code": "158",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8145,6 +8290,7 @@
                   "code": "159",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8152,6 +8298,7 @@
                   "code": "160",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8159,6 +8306,7 @@
                   "code": "161",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8166,6 +8314,7 @@
                   "code": "162",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8173,6 +8322,7 @@
                   "code": "163",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8180,6 +8330,7 @@
                   "code": "164",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8187,6 +8338,7 @@
                   "code": "165",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8194,6 +8346,7 @@
                   "code": "166",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8201,6 +8354,7 @@
                   "code": "167",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8208,6 +8362,7 @@
                   "code": "168",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8215,6 +8370,7 @@
                   "code": "169",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8222,6 +8378,7 @@
                   "code": "170",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8229,6 +8386,7 @@
                   "code": "171",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8236,6 +8394,7 @@
                   "code": "172",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8243,6 +8402,7 @@
                   "code": "173",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8250,6 +8410,7 @@
                   "code": "174",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8257,6 +8418,7 @@
                   "code": "175",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8264,6 +8426,7 @@
                   "code": "176",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8271,6 +8434,7 @@
                   "code": "177",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8278,6 +8442,7 @@
                   "code": "178",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8285,6 +8450,7 @@
                   "code": "179",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8292,6 +8458,7 @@
                   "code": "180",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8299,6 +8466,7 @@
                   "code": "181",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8306,6 +8474,7 @@
                   "code": "182",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8313,6 +8482,7 @@
                   "code": "183",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8320,6 +8490,7 @@
                   "code": "184",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8327,6 +8498,7 @@
                   "code": "185",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8334,6 +8506,7 @@
                   "code": "186",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8341,6 +8514,7 @@
                   "code": "187",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8348,6 +8522,7 @@
                   "code": "188",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8355,6 +8530,7 @@
                   "code": "189",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8362,6 +8538,7 @@
                   "code": "190",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8369,6 +8546,7 @@
                   "code": "191",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8376,6 +8554,7 @@
                   "code": "192",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8383,6 +8562,7 @@
                   "code": "193",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8390,6 +8570,7 @@
                   "code": "194",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8397,6 +8578,7 @@
                   "code": "195",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8404,6 +8586,7 @@
                   "code": "196",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8411,6 +8594,7 @@
                   "code": "197",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8418,6 +8602,7 @@
                   "code": "198",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8425,6 +8610,7 @@
                   "code": "199",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8432,6 +8618,7 @@
                   "code": "200",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8439,6 +8626,7 @@
                   "code": "201",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8446,6 +8634,7 @@
                   "code": "202",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8453,6 +8642,7 @@
                   "code": "203",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8460,6 +8650,7 @@
                   "code": "204",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8467,6 +8658,7 @@
                   "code": "205",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8474,6 +8666,7 @@
                   "code": "206",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8481,6 +8674,7 @@
                   "code": "207",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8488,6 +8682,7 @@
                   "code": "208",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8495,6 +8690,7 @@
                   "code": "209",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8502,6 +8698,7 @@
                   "code": "210",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8509,6 +8706,7 @@
                   "code": "211",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8516,6 +8714,7 @@
                   "code": "212",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8523,6 +8722,7 @@
                   "code": "213",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8530,6 +8730,7 @@
                   "code": "214",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8537,6 +8738,7 @@
                   "code": "215",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8544,6 +8746,7 @@
                   "code": "216",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8551,6 +8754,7 @@
                   "code": "217",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8558,6 +8762,7 @@
                   "code": "218",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8565,6 +8770,7 @@
                   "code": "219",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8572,6 +8778,7 @@
                   "code": "220",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8579,6 +8786,7 @@
                   "code": "221",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8586,6 +8794,7 @@
                   "code": "222",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8593,6 +8802,7 @@
                   "code": "223",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8600,6 +8810,7 @@
                   "code": "224",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8607,6 +8818,7 @@
                   "code": "225",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8614,6 +8826,7 @@
                   "code": "226",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8621,6 +8834,7 @@
                   "code": "227",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8628,6 +8842,7 @@
                   "code": "228",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8635,6 +8850,7 @@
                   "code": "229",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8642,6 +8858,7 @@
                   "code": "230",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8649,6 +8866,7 @@
                   "code": "231",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8656,6 +8874,7 @@
                   "code": "232",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8663,6 +8882,7 @@
                   "code": "233",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8670,6 +8890,7 @@
                   "code": "234",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8677,6 +8898,7 @@
                   "code": "235",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8684,6 +8906,7 @@
                   "code": "236",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8691,6 +8914,7 @@
                   "code": "237",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8698,6 +8922,7 @@
                   "code": "238",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8705,6 +8930,7 @@
                   "code": "239",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8712,6 +8938,7 @@
                   "code": "240",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8719,6 +8946,7 @@
                   "code": "241",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8726,6 +8954,7 @@
                   "code": "242",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8733,6 +8962,7 @@
                   "code": "243",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8740,6 +8970,7 @@
                   "code": "244",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8747,6 +8978,7 @@
                   "code": "245",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8754,6 +8986,7 @@
                   "code": "246",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8761,6 +8994,7 @@
                   "code": "247",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8768,6 +9002,7 @@
                   "code": "248",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8775,6 +9010,7 @@
                   "code": "249",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8782,6 +9018,7 @@
                   "code": "250",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8789,6 +9026,7 @@
                   "code": "251",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8796,6 +9034,7 @@
                   "code": "252",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8803,6 +9042,7 @@
                   "code": "253",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8810,6 +9050,7 @@
                   "code": "254",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8817,6 +9058,7 @@
                   "code": "255",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8824,6 +9066,7 @@
                   "code": "256",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8831,6 +9074,7 @@
                   "code": "257",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8838,6 +9082,7 @@
                   "code": "258",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8845,6 +9090,7 @@
                   "code": "259",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8852,6 +9098,7 @@
                   "code": "260",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8859,6 +9106,7 @@
                   "code": "261",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8866,6 +9114,7 @@
                   "code": "262",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8873,6 +9122,7 @@
                   "code": "263",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8880,6 +9130,7 @@
                   "code": "264",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8887,6 +9138,7 @@
                   "code": "265",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8894,6 +9146,7 @@
                   "code": "266",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8901,6 +9154,7 @@
                   "code": "267",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8908,6 +9162,7 @@
                   "code": "268",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8915,6 +9170,7 @@
                   "code": "269",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8922,6 +9178,7 @@
                   "code": "270",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8929,6 +9186,7 @@
                   "code": "271",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8936,6 +9194,7 @@
                   "code": "272",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8943,6 +9202,7 @@
                   "code": "273",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8950,6 +9210,7 @@
                   "code": "274",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8957,6 +9218,7 @@
                   "code": "275",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
@@ -8964,6 +9226,7 @@
                   "code": "276",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": true
                 },
                 {
@@ -8971,12 +9234,21 @@
                   "code": "277",
                   "media": "",
                   "is_other": true,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có nhãn hiệu nào",
+                  "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
                   "is_header": false
                 }
               ],
               "topics": [],
-              "min": "",
-              "max": "",
+              "min": "1",
+              "max": "999",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -8993,6 +9265,12 @@
                 "rules": [
                   {
                     "condition": "Contains(CurrentQuestion(),[102,103,104,105,106,107,108,109,110,111,112,113,114,115,116])",
+                    "action": "Hard",
+                    "message": "NGƯNG",
+                    "goto": ""
+                  },
+                  {
+                    "condition": "Contains(CurrentQuestion(),[133,134,135,136,137,138,139,140,141,142,143,144])",
                     "action": "Hard",
                     "message": "NGƯNG",
                     "goto": ""
@@ -11599,7 +11877,7 @@
               "realcam": false,
               "options": {
                 "answer_random": false,
-                "topic_random": true,
+                "topic_random": false,
                 "flip_table": false,
                 "two_state": false
               },
@@ -11680,7 +11958,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -11760,7 +12038,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -11968,7 +12246,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -12176,7 +12454,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -12384,7 +12662,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -12592,7 +12870,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -12712,7 +12990,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -12832,11 +13110,11 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
-                "on_enter": "",
+                "on_enter": "if(!Contains(S12,[5])){QuestionHide()};",
                 "on_next": "",
                 "rules": []
               },
@@ -12847,12 +13125,27 @@
             {
               "id": "I1",
               "type": "SINGLE",
-              "text": "Cám ơn chị vì đã tham gia buổi phỏng vấn này, dựa vào các thông tin chị chia sẻ thì chúng em muốn mời chị đến tham dự 1 chương trình hội thảo diễn ra từ ngày … đến … tại địa chỉ …\nTrong đó, em sẽ cần chị tham dự cả 2 ngày hội thảo, ở mỗi ngày thì chị sẽ được đánh giá một số mùi hương của sản phẩm Nước giặt, việc đánh giá sẽ diễn ra trong hơn 30 phút nhằm ghi nhận ý kiến đánh giá của người dùng trong việc phát triển sản phẩm bột giặt. Sau khi kết thúc chương trình bên em cũng sẽ có một phần quà nhằm tri ân sự tham gia của chị. \nChị có sẵn sàng tham gia 2 ngày hội thảo của bên em không?\n",
+              "text": "Cám ơn chị vì đã tham gia buổi phỏng vấn này, dựa vào các thông tin chị chia sẻ thì chúng em muốn mời chị đến tham dự 1 chương trình hội thảo diễn ra từ ngày … đến … tại địa chỉ …\nTrong đó, em sẽ cần chị tham dự cả 2 ngày hội thảo, ở mỗi ngày thì chị sẽ được đánh giá một số mùi hương của sản phẩm Nước giặt, việc đánh giá sẽ diễn ra trong hơn 30 phút nhằm ghi nhận ý kiến đánh giá của người dùng trong việc phát triển sản phẩm nước giặt. Sau khi kết thúc chương trình bên em cũng sẽ có một phần quà nhằm tri ân sự tham gia của chị. \nChị có sẵn sàng tham gia 2 ngày hội thảo của bên em không? ",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
-              "answers": [],
+              "answers": [
+                {
+                  "text": "1. Có",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
               "topics": [],
               "min": "",
               "max": "",
@@ -13432,7 +13725,7 @@
                       "is_other": false
                     },
                     {
-                      "text": "3. B Nước giặt giúp loại bỏ/ trung hòa mùi hôi khó chịu trên quần áo",
+                      "text": "3. Nước giặt giúp loại bỏ/ trung hòa mùi hôi khó chịu trên quần áo",
                       "code": "3",
                       "is_other": false
                     },
@@ -13590,7 +13883,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "11. Mang lại cảm giac dễ chịu",
+                      "text": "11. Mang lại cảm giác dễ chịu",
                       "code": "11",
                       "media": "",
                       "is_other": false,
@@ -13799,7 +14092,7 @@
                 {
                   "id": "D2-Q5",
                   "type": "MULTI",
-                  "text": "Tiếp theo đây là mốt số từ có thể hoặc không thể dùng để mô tả mùi hương nước giặt trong khăn và quần áo mà chị vừa ngửi, chị hãy đọc kĩ sau đó chọn ra MỘT HOẶC NHIỀU TỪ PHÙ HỢP ĐỂ MÔ TẢ MÙI HƯƠNG NÀY?\n{0}",
+                  "text": "Tiếp theo đây là một số từ có thể hoặc không thể dùng để mô tả mùi hương nước giặt trong khăn và quần áo mà chị vừa ngửi, chị hãy đọc kĩ sau đó chọn ra MỘT HOẶC NHIỀU TỪ PHÙ HỢP ĐỂ MÔ TẢ MÙI HƯƠNG NÀY?\n{0}",
                   "note": "SHOWTABLET + SHOWCARD",
                   "media": "",
                   "record": false,
@@ -14492,7 +14785,7 @@
                       "is_other": false
                     },
                     {
-                      "text": "3. <b>Tinh khiết / dành cho em bé</b>\\nMùi hương này mang lại cảm giác tinh khiết, dịu nhẹ và phù hợp với trẻ nhỏ hoặc làn da nhạy cảm",
+                      "text": "3. <b>Tinh khiết / Dịu nhẹ</b>\\nMùi hương này mang lại cho tôi cảm giác tinh khiết, dịu nhẹ và an tâm, phù hợp cho em bé và làn da nhạy cảm",
                       "code": "3",
                       "is_other": false
                     },
@@ -14502,8 +14795,13 @@
                       "is_other": false
                     },
                     {
-                      "text": "5. <b>Sang trọng tinh tế</b>\\nMùi hương này mang đến cho quần áo của tôi cảm giác sang trọng & thanh lịch một cách tinh tế",
+                      "text": "5. <b>Sang trọng tinh tế</b>\\nMùi hương này mang đến cho quần áo của tôi cảm giác sang trọng, tinh tế nhưng không phô trương",
                       "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. <b>Tươi mát ngoài trời</b>\\nMùi hương này hiện đại, đầy năng lượng và mang đến cảm giác tươi mát như ở ngoài trời",
+                      "code": "6",
                       "is_other": false
                     }
                   ],
@@ -14542,7 +14840,7 @@
                     {
                       "text": "1. OMO",
                       "code": "1",
-                      "media": "",
+                      "media": "1.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -14550,7 +14848,7 @@
                     {
                       "text": "2. SURF",
                       "code": "2",
-                      "media": "",
+                      "media": "2.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -14558,7 +14856,7 @@
                     {
                       "text": "3. ARIEL",
                       "code": "3",
-                      "media": "",
+                      "media": "3.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -14566,7 +14864,7 @@
                     {
                       "text": "4. LIX",
                       "code": "4",
-                      "media": "",
+                      "media": "4.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
@@ -14574,7 +14872,7 @@
                     {
                       "text": "5. CHANTE",
                       "code": "5",
-                      "media": "",
+                      "media": "5.jpg",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
