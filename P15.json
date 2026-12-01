@@ -1123,7 +1123,7 @@
                     "on_next": "",
                     "rules": [
                       {
-                        "condition": "(Contains(CurrentQuestion(),[1])&&Contains(\"Q1-14_1\",[3,4,99]))||(Contains(CurrentQuestion(),[2])&&Contains(\"Q1-14_2\",[3,4,99]))||(Contains(CurrentQuestion(),[3])&&Contains(\"Q1-14_3\",[3,4,99]))||(Contains(CurrentQuestion(),[4])&&Contains(\"Q1-14_4\",[3,4,99]))||(Contains(CurrentQuestion(),[5])&&Contains(\"Q1-14_5\",[3,4,99]))",
+                        "condition": "Contains(\"Q1-12\",[1])&&Contains(\"Q1-14_1\",[3,4,99])",
                         "action": "Hard",
                         "message": "NGƯNG",
                         "goto": ""
