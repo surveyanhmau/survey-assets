@@ -3824,7 +3824,7 @@
                 {
                   "id": "B6d",
                   "type": "NUMBER",
-                  "text": "Trung bình một tháng cửa hàng của Bạn chi bao nhiêu tiền để nhập nước tăng lực? \nNếu đáp viên không nhớ/ không biết thì điền code 999",
+                  "text": "Trung bình một tháng cửa hàng của Bạn chi bao nhiêu tiền để nhập<blue> nước tăng lực</blue>? \nNếu đáp viên không nhớ/ không biết thì điền code 999\n",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -3845,7 +3845,291 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(S5a,[2])){QuestionHide()};\nvar a9=0;\nvar a12=0;\nvar a16=0;\nif(Answered(B6a_9)){a9=Answer(B6a_9)};\nif(Answered(B6a_12)){a12=Answer(B6a_12)};\nif(Answered(B6a_16)){a16=Answer(B6a_16)};\nif(!((a9==999)||(a12==999)||(a16==999))){QuestionHide()};",
+                    "on_enter": "if(Contains(S5a,[2])){QuestionHide()};\nvar a1=0;\nvar a2=0;\nvar a3=0;\nvar a4=0;\nvar a5=0;\nvar a6=0;\nvar a7=0;\nvar a8=0;\nif(Answered(B6a_1)){a1=Answer(B6a_1)};\nif(Answered(B6a_2)){a2=Answer(B6a_2)};\nif(Answered(B6a_3)){a3=Answer(B6a_3)};\nif(Answered(B6a_4)){a4=Answer(B6a_4)};\nif(Answered(B6a_5)){a5=Answer(B6a_5)};\nif(Answered(B6a_6)){a6=Answer(B6a_6)};\nif(Answered(B6a_7)){a7=Answer(B6a_7)};\nif(Answered(B6a_8)){a8=Answer(B6a_8)};\nif(!((a1==999)||(a2==999)||(a3==999)||(a4==999)||(a5==999)||(a6==999)||(a7==999)||(a8==999))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B6e",
+                  "type": "NUMBER",
+                  "text": "Trung bình một tháng cửa hàng của Bạn chi bao nhiêu tiền để nhập<blue> cà phê hòa tan/cà phê rang xay/cà phê lon uống liền</blue> nói chung? \nNếu đáp viên không nhớ/ không biết thì điền code 999",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "0",
+                  "max": "999999999",
+                  "unit": "Đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(S5b,[2])){QuestionHide()};\nvar a9=0;\nvar a10=0;\nvar a11=0;\nvar a12=0;\nvar a16=0;\nif(Answered(B6a_9)){a9=Answer(B6a_9)};\nif(Answered(B6a_10)){a10=Answer(B6a_10)};\nif(Answered(B6a_11)){a11=Answer(B6a_11)};\nif(Answered(B6a_12)){a12=Answer(B6a_12)};\nif(Answered(B6a_16)){a16=Answer(B6a_16)};\nif(!((a9==999)||(a10==999)||(a11==999)||(a12==999)||(a16==999))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B7",
+                  "type": "SINGLE",
+                  "text": "Cửa hàng của Bạn khi nhập hàng <blue>nước tăng lực</blue> thì phương thức thanh toán chủ yếu là gì?",
+                  "note": "SHOW SCREEN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Trả tiền khi nhận hàng",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Nhập hàng dạng ký gửi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Nhận hàng thanh toán sau (trả chậm/ gối đầu)",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (ghi rõ:………)",
+                      "code": "97",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(S5a,[2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B8",
+                  "type": "NUMBER",
+                  "text": "Cửa hàng của Bạn khi nhập hàng <blue>nước tăng lực</blue> được trả chậm bao nhiêu ngày?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "Ngày",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B9",
+                  "type": "NUMBER",
+                  "text": "Số tiền tối đa cửa hàng của Bạn được <blue>trả chậm</blue> khi nhập hàng <blue>nước tăng lực</blue> là bao nhiêu?\n\nNếu không có/ không biết hạn mức tối đa thì nhập code 999",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B10",
+                  "type": "SINGLE",
+                  "text": "Bên cho cửa hàng của Bạn trả chậm khi nhập hàng <blue>nước tăng lực</blue> là ai?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Bên phân phối",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Nhân viên bán hàng của nhãn hàng/nhà sản xuất",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B11a",
+                  "type": "SINGLE",
+                  "text": "PVV chụp hình tủ mát/ sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp hình trưng bày sản phẩm nếu có.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. CÓ THỂ CHỤP",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. KHÔNG CÓ CẢ TỦ MÁT/ SẢN PHẨM TRƯNG BÀY.",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. ĐÁP VIÊN TỪ CHỐI CHO CHỤP HÌNH.",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "10",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B11b",
+                  "type": "MEDIA",
+                  "text": "PVV chụp hình tủ mát/ sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp hình trưng bày sản phẩm nếu có.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "5",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(B11a,[2,3])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
