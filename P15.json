@@ -3840,6 +3840,73 @@
                   "form": {}
                 },
                 {
+                  "id": "Q2-17",
+                  "type": "SINGLE",
+                  "text": "Anh/chị đánh giá MỨC ĐỘ DỄ HIỂU của tính năng này như thế nào?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không dễ hiểu",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không dễ hiểu",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Bình thường",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Dễ hiểu",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Hoàn toàn dễ hiểu",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
                   "id": "Q2-9",
                   "type": "SINGLE",
                   "text": "{0}\nAnh/chị có tin rằng tính năng này sẽ HOẠT ĐỘNG ĐÚNG NHƯ MÔ TẢ?",
@@ -3976,7 +4043,7 @@
                 {
                   "id": "Q2-15",
                   "type": "SINGLE",
-                  "text": "{0}\nNếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng tải và sử dụng ứng dụng của anh/chị là như thế nào?",
+                  "text": "{0}\nNếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng tải và sử dụng ứng dụng của anh/chị là như thế nào?\n\nPVV đọc lại câu hỏi Q1.18 để nhắc nhớ ĐV: Hãy tưởng tượng sắp tới sẽ có một ứng dụng nhắn tin mới tại Việt Nam. Ứng dụng đáp ứng đầy đủ các nhu cầu nhắn tin, gọi điện và giao tiếp hằng ngày, đồng thời được thiết kế với định vị là nền tảng nhắn tin an toàn và bảo mật.",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
@@ -4043,7 +4110,7 @@
                 {
                   "id": "Q2-16",
                   "type": "SINGLE",
-                  "text": "{0}\nNếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng chuyển sang sử dụng ứng dụng mới của anh/chị là như thế nào?",
+                  "text": "{0}\nNếu ỨNG DỤNG NHẮN TIN MỚI được giới thiệu ở trên <blue>Q1-18</blue> có tính năng này, thì mức độ sẵn sàng chuyển sang sử dụng ứng dụng mới của anh/chị là như thế nào?\n\nPVV đọc lại câu hỏi Q1.18 để nhắc nhớ ĐV: Hãy tưởng tượng sắp tới sẽ có một ứng dụng nhắn tin mới tại Việt Nam. Ứng dụng đáp ứng đầy đủ các nhu cầu nhắn tin, gọi điện và giao tiếp hằng ngày, đồng thời được thiết kế với định vị là nền tảng nhắn tin an toàn và bảo mật.",
                   "note": "SHOWTABLET",
                   "media": "",
                   "record": false,
