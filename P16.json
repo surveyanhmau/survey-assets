@@ -409,7 +409,7 @@
                 {
                   "id": "D1-HD3",
                   "type": "EMPTY",
-                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: “BÂY GIỜ EM NHỜ CHỊ NGỬI MÙI TRONG KHĂN VÀ BỘ QUẦN ÁO, SAU ĐÓ EM SẼ HỎI CHỊ MỘT VÀI CÂU HỎI LIÊN QUAN ĐẾN VIỆC ĐÁNH GIÁ MÙI HƯƠNG NÀY. TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CŨNG CÓ THỂ MỞ NẮP XÔ VÀ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
+                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: <blue>“BÂY GIỜ EM NHỜ CHỊ NGỬI MÙI TRONG KHĂN VÀ BỘ QUẦN ÁO, SAU ĐÓ EM SẼ HỎI CHỊ MỘT VÀI CÂU HỎI LIÊN QUAN ĐẾN VIỆC ĐÁNH GIÁ MÙI HƯƠNG NÀY. TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CŨNG CÓ THỂ MỞ NẮP XÔ VÀ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”</blue>\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -441,7 +441,7 @@
                 {
                   "id": "D1-HD31",
                   "type": "EMPTY",
-                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: “TIẾP THEO EM NHỜ CHỊ TIẾP TỤC NGỬI VÀ ĐÁNH GIÁ MÙI NÀY, LƯU Ý LÀ TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CÓ THỂ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
+                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: <blue>“TIẾP THEO EM NHỜ CHỊ TIẾP TỤC NGỬI VÀ ĐÁNH GIÁ MÙI NÀY, LƯU Ý LÀ TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CÓ THỂ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”</blue>\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -1688,27 +1688,27 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "Hoàn toàn không phù hợp",
+                      "text": "1. Hoàn toàn không phù hợp",
                       "code": "1",
                       "is_other": false
                     },
                     {
-                      "text": "Không phù hợp",
+                      "text": "2. Không phù hợp",
                       "code": "2",
                       "is_other": false
                     },
                     {
-                      "text": "Không chắc / Trung lập",
+                      "text": "3. Không chắc / Trung lập",
                       "code": "3",
                       "is_other": false
                     },
                     {
-                      "text": "Khá phù hợp",
+                      "text": "4. Khá phù hợp",
                       "code": "4",
                       "is_other": false
                     },
                     {
-                      "text": "Rất phù hợp",
+                      "text": "5. Rất phù hợp",
                       "code": "5",
                       "is_other": false
                     }
@@ -1836,7 +1836,7 @@
                   "realtime": false,
                   "realcam": false,
                   "options": {
-                    "answer_random": false,
+                    "answer_random": true,
                     "search": false
                   },
                   "logic": {
@@ -2227,7 +2227,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -2314,7 +2314,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -2478,7 +2478,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": true,
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -3199,15 +3199,15 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(S12,[2])&&Contains(S13,[4])",
+                    "condition": "Contains(\"S12-Recode\",[2])&&Contains(S13,[4])",
                     "action": "Hard",
-                    "message": "NẾU S12 CHỌN CODE 2 THÌ S13 KHÔNG ĐƯỢC CHỌN CODE 4",
+                    "message": "NẾU \"S12-Recode\" CHỌN CODE 2 THÌ S13 KHÔNG ĐƯỢC CHỌN CODE 4",
                     "goto": ""
                   },
                   {
-                    "condition": "(!Contains(S12,[2]))&&(!Contains(S13,[4]))",
+                    "condition": "(!Contains(\"S12-Recode\",[2]))&&(!Contains(S13,[4]))",
                     "action": "Hard",
-                    "message": "NẾU S12 KHÔNG CODE 2 THÌ S13 PHẢI CHỌN CODE 4",
+                    "message": "NẾU \"S12-Recode\" KHÔNG CODE 2 THÌ S13 PHẢI CHỌN CODE 4",
                     "goto": ""
                   }
                 ]
@@ -13469,7 +13469,7 @@
                 {
                   "id": "D2-HD3",
                   "type": "EMPTY",
-                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: “BÂY GIỜ EM NHỜ CHỊ NGỬI MÙI TRONG KHĂN VÀ BỘ QUẦN ÁO, SAU ĐÓ EM SẼ HỎI CHỊ MỘT VÀI CÂU HỎI LIÊN QUAN ĐẾN VIỆC ĐÁNH GIÁ MÙI HƯƠNG NÀY. TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CŨNG CÓ THỂ MỞ NẮP XÔ VÀ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
+                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: <blue>“BÂY GIỜ EM NHỜ CHỊ NGỬI MÙI TRONG KHĂN VÀ BỘ QUẦN ÁO, SAU ĐÓ EM SẼ HỎI CHỊ MỘT VÀI CÂU HỎI LIÊN QUAN ĐẾN VIỆC ĐÁNH GIÁ MÙI HƯƠNG NÀY. TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CŨNG CÓ THỂ MỞ NẮP XÔ VÀ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”</blue>\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -13501,7 +13501,7 @@
                 {
                   "id": "D2-HD31",
                   "type": "EMPTY",
-                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: “TIẾP THEO EM NHỜ CHỊ TIẾP TỤC NGỬI VÀ ĐÁNH GIÁ MÙI NÀY, LƯU Ý LÀ TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CÓ THỂ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
+                  "text": "1.\tPVV LẤY ĐÚNG MẪU ĐANG ĐƯỢC ĐÁNH GIÁ ĐỂ LÊN BÀN TRƯỚC MẶT ĐÁP VIÊN\n2.\tPVV NHỜ ĐÁP VIÊN ĐEO GĂNG TAY VÀ NGỬI KHĂN GIẤY KHÔNG MÙI\n3.\tSAU KHI ĐÁP VIÊN XÁC NHẬN KHÔNG CÒN MÙI NÀO TRONG MŨI THÌ MỚI BẮT ĐẦU CHO ĐÁNH GIÁ.\n4.\tPVV NÓI: <blue>“TIẾP THEO EM NHỜ CHỊ TIẾP TỤC NGỬI VÀ ĐÁNH GIÁ MÙI NÀY, LƯU Ý LÀ TRONG QUÁ TRÌNH PHỎNG VẤN, CHỊ CÓ THỂ NGỬI LẠI MÙI HƯƠNG BẤT CỨ KHI NÀO NẾU MUỐN”</blue>\n5.\tPVV NHẮC ĐÁP VIÊN ĐÓNG NẮP KÍN SAU MỖI LẦN NGỬI ",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -14748,27 +14748,27 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "Hoàn toàn không phù hợp",
+                      "text": "1. Hoàn toàn không phù hợp",
                       "code": "1",
                       "is_other": false
                     },
                     {
-                      "text": "Không phù hợp",
+                      "text": "2. Không phù hợp",
                       "code": "2",
                       "is_other": false
                     },
                     {
-                      "text": "Không chắc / Trung lập",
+                      "text": "3. Không chắc / Trung lập",
                       "code": "3",
                       "is_other": false
                     },
                     {
-                      "text": "Khá phù hợp",
+                      "text": "4. Khá phù hợp",
                       "code": "4",
                       "is_other": false
                     },
                     {
-                      "text": "Rất phù hợp",
+                      "text": "5. Rất phù hợp",
                       "code": "5",
                       "is_other": false
                     }
@@ -14896,7 +14896,7 @@
                   "realtime": false,
                   "realcam": false,
                   "options": {
-                    "answer_random": false,
+                    "answer_random": true,
                     "search": false
                   },
                   "logic": {
@@ -14924,6 +14924,38 @@
                 "iterations": []
               },
               "questions": [
+                {
+                  "id": "D2HD4",
+                  "type": "EMPTY",
+                  "text": "",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
                 {
                   "id": "H1",
                   "type": "MULTI",
@@ -15061,7 +15093,7 @@
                   },
                   "logic": {
                     "on_enter": "",
-                    "on_next": "",
+                    "on_next": "if(Contains(CurrentQuestion(),[3])&&(!Contains(CurrentQuestion(),[7]))){SetAnswer(\"H-User\",[1])};\nif(Contains(CurrentQuestion(),[7])&&(!Contains(CurrentQuestion(),[3]))){SetAnswer(\"H-User\",[2])};",
                     "rules": []
                   },
                   "conjoint": {},
