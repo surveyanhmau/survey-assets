@@ -3587,7 +3587,7 @@
               },
               "logic": {
                 "on_enter": "AnswerVisible(CurrentQuestion(),[98])\nif(Contains(S5a,[1])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5,6,7,8],true,false)};\nif(Contains(S5b,[1])){AnswerVisible(CurrentQuestion(),[9,10,11,12,16],true,false)};",
-                "on_next": "",
+                "on_next": "FilterLoopByAnswer(ChapterB6,B5);",
                 "rules": []
               },
               "conjoint": {},
@@ -3602,13 +3602,258 @@
               "record": false,
               "hide_back": false,
               "random_question": false,
+              "on_enter": "if(Contains(B5,[98])){ChapterHide()};",
+              "loop": {
+                "enabled_loop": true,
+                "loop_random": false,
+                "iterations": [
+                  {
+                    "name": "Nước tăng lực Number 1",
+                    "index": 1
+                  },
+                  {
+                    "name": "Nước tăng lực Red Bull Thái",
+                    "index": 2
+                  },
+                  {
+                    "name": "Nước tăng lực Red Bull Việt",
+                    "index": 3
+                  },
+                  {
+                    "name": "Nước tăng lực Sting",
+                    "index": 4
+                  },
+                  {
+                    "name": "Nước tăng lực Wake Up 247",
+                    "index": 5
+                  },
+                  {
+                    "name": "Nước tăng lực Rockstar",
+                    "index": 6
+                  },
+                  {
+                    "name": "Nước tăng lực Warrior",
+                    "index": 7
+                  },
+                  {
+                    "name": "Nước tăng lực Boss chai nhựa",
+                    "index": 8
+                  },
+                  {
+                    "name": "Cà phê uống liền Birdy",
+                    "index": 9
+                  },
+                  {
+                    "name": "Cà phê uống liền Boss",
+                    "index": 10
+                  },
+                  {
+                    "name": "Cà phê uống liền Nescafé",
+                    "index": 11
+                  },
+                  {
+                    "name": "Cà phê hòa tan 3 trong 1 Nescafé – dạng hộp 20 gói",
+                    "index": 12
+                  },
+                  {
+                    "name": "Cà phê rang xay Trung Nguyên",
+                    "index": 16
+                  }
+                ]
+              },
+              "questions": [
+                {
+                  "id": "B6a",
+                  "type": "NUMBER",
+                  "text": "Trung bình <blue>1 tháng</blue> cửa hàng của Bạn nhập bao nhiêu {0} {1}?\n\nNếu đáp viên không nhớ/ không biết thì điền code 999",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "9999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "var a=\"thùng\";\nif(LoopIndex()==12){a=\"hộp\"};\nif(LoopIndex()==16){a=\"kg\"};\nSetQuestionText(CurrentQuestion(),[a,LoopName()]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B6b",
+                  "type": "NUMBER",
+                  "text": "Giá mua vào của 1 {0} {1} là bao nhiêu?\n<no>{2}</no>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "9999999",
+                  "unit": "Đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "var a=\"thùng\";\nvar b=\"\";\nif(LoopIndex()==12){a=\"hộp\";b=\"PVV LƯU Ý: NẾU CỬA HÀNG CÓ BÁN NHIỀU LOẠI NESCAFE 3 TRONG 1 (ĐẬM ĐÀ/ ĐẬM VỪA/ CÀ PHÊ SỮA ĐÁ) THÌ HỎI CHO DẠNG NÀO NHẬP NHIỀU NHẤT.\"};\nif(LoopIndex()==16){a=\"kg\"};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B6c",
+                  "type": "SINGLE",
+                  "text": "Bên cung cấp sản phẩm {0} là loại hình nào?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Nhà phân phối",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Chợ sỉ",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Đại lý",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Siêu thị/ Siêu thị bán sỉ",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Trực tiếp từ công ty sản xuất",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Tạp hóa",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (ghi rõ:……….)",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "9999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter4",
+              "name": "Chapter4",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
               "on_enter": "",
               "loop": {
                 "enabled_loop": false,
                 "loop_random": false,
                 "iterations": []
               },
-              "questions": [],
+              "questions": [
+                {
+                  "id": "B6d",
+                  "type": "NUMBER",
+                  "text": "Trung bình một tháng cửa hàng của Bạn chi bao nhiêu tiền để nhập nước tăng lực? \nNếu đáp viên không nhớ/ không biết thì điền code 999",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "0",
+                  "max": "999999999",
+                  "unit": "Đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(S5a,[2])){QuestionHide()};\nvar a9=0;\nvar a12=0;\nvar a16=0;\nif(Answered(B6a_9)){a9=Answer(B6a_9)};\nif(Answered(B6a_12)){a12=Answer(B6a_12)};\nif(Answered(B6a_16)){a16=Answer(B6a_16)};\nif(!((a9==999)||(a12==999)||(a16==999))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
               "children": []
             }
           ]
