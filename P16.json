@@ -628,27 +628,27 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "Hoàn toàn không đồng ý",
+                      "text": "1. Hoàn toàn không đồng ý",
                       "code": "1",
                       "is_other": false
                     },
                     {
-                      "text": "Hơi không đồng ý",
+                      "text": "2. Hơi không đồng ý",
                       "code": "2",
                       "is_other": false
                     },
                     {
-                      "text": "Có thể đồng ý hoặc không",
+                      "text": "3. Có thể đồng ý hoặc không",
                       "code": "3",
                       "is_other": false
                     },
                     {
-                      "text": "Hơi đồng ý",
+                      "text": "4. Hơi đồng ý",
                       "code": "4",
                       "is_other": false
                     },
                     {
-                      "text": "Hoàn toàn đồng ý",
+                      "text": "5. Hoàn toàn đồng ý",
                       "code": "5",
                       "is_other": false
                     }
@@ -3199,15 +3199,15 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(\"S12-Recode\",[2])&&Contains(S13,[4])",
+                    "condition": "Contains(S12,[5])&&Contains(S13,[4])",
                     "action": "Hard",
-                    "message": "NẾU \"S12-Recode\" CHỌN CODE 2 THÌ S13 KHÔNG ĐƯỢC CHỌN CODE 4",
+                    "message": "NẾU S12 CHỌN CODE 5 THÌ S13 KHÔNG ĐƯỢC CHỌN CODE 4",
                     "goto": ""
                   },
                   {
-                    "condition": "(!Contains(\"S12-Recode\",[2]))&&(!Contains(S13,[4]))",
+                    "condition": "(!Contains(S12,[5]))&&(!Contains(S13,[4]))",
                     "action": "Hard",
-                    "message": "NẾU \"S12-Recode\" KHÔNG CODE 2 THÌ S13 PHẢI CHỌN CODE 4",
+                    "message": "NẾU S12 KHÔNG CODE 5 THÌ S13 PHẢI CHỌN CODE 4",
                     "goto": ""
                   }
                 ]
@@ -9260,7 +9260,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(Contains(S12,[1])){AnswerVisible(CurrentQuestion(),[1000,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,2000,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277])};\nif(!Contains(S12,[1])){AnswerVisible(CurrentQuestion(),[2000,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277])};",
+                "on_enter": "if(Contains(S12,[1])){AnswerVisible(CurrentQuestion(),[1000,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,2000,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,999])};\nif(!Contains(S12,[1])){AnswerVisible(CurrentQuestion(),[2000,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,999])};",
                 "on_next": "",
                 "rules": [
                   {
@@ -11790,27 +11790,27 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "Hoàn toàn không đồng ý",
+                  "text": "1. Hoàn toàn không đồng ý",
                   "code": "1",
                   "is_other": false
                 },
                 {
-                  "text": "Hơi không đồng ý",
+                  "text": "2. Hơi không đồng ý",
                   "code": "2",
                   "is_other": false
                 },
                 {
-                  "text": "Có thể đồng ý hoặc không",
+                  "text": "3. Có thể đồng ý hoặc không",
                   "code": "3",
                   "is_other": false
                 },
                 {
-                  "text": "Hơi đồng ý",
+                  "text": "4. Hơi đồng ý",
                   "code": "4",
                   "is_other": false
                 },
                 {
-                  "text": "Hoàn toàn đồng ý",
+                  "text": "5. Hoàn toàn đồng ý",
                   "code": "5",
                   "is_other": false
                 }
@@ -13688,27 +13688,27 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "Hoàn toàn không đồng ý",
+                      "text": "1. Hoàn toàn không đồng ý",
                       "code": "1",
                       "is_other": false
                     },
                     {
-                      "text": "Hơi không đồng ý",
+                      "text": "2. Hơi không đồng ý",
                       "code": "2",
                       "is_other": false
                     },
                     {
-                      "text": "Có thể đồng ý hoặc không",
+                      "text": "3. Có thể đồng ý hoặc không",
                       "code": "3",
                       "is_other": false
                     },
                     {
-                      "text": "Hơi đồng ý",
+                      "text": "4. Hơi đồng ý",
                       "code": "4",
                       "is_other": false
                     },
                     {
-                      "text": "Hoàn toàn đồng ý",
+                      "text": "5. Hoàn toàn đồng ý",
                       "code": "5",
                       "is_other": false
                     }
@@ -18852,98 +18852,110 @@
                       "readonly": false,
                       "answers": [
                         {
-                          "text": "<b>Các sản phẩm tẩy rửa</b> (bao gồm nước lau sàn, chất tẩy rửa đa năng, chất tẩy rửa nhà bếp, phòng tắm và bồn cầu)",
+                          "text": "1. Mùi thức ăn khi nấu nướng",
                           "code": "1",
                           "is_other": false,
                           "is_exclusive": false
                         },
                         {
-                          "text": "<b>Các sản phẩm rửa chén</b> (bao gồm nước rửa chén bằng tay và chất tẩy rửa dùng cho máy rửa chén)",
+                          "text": "2. Mùi dầu mỡ từ món chiên xào",
                           "code": "2",
                           "is_other": false,
                           "is_exclusive": false
                         },
                         {
-                          "text": "<b>Các sản phẩm khử mùi/ làm thơm không khí</b> (bao gồm dạng xịt, dạng đặt cố định và nến thơm)",
+                          "text": "3. Mùi cá, hải sản",
                           "code": "3",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "4. Mùi rác thải, thức ăn thừa",
+                          "code": "4",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "5. Mùi từ nhà vệ sinh",
+                          "code": "5",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "6. Mùi từ phòng tắm hoặc cống thoát nước",
+                          "code": "6",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "7. Mùi ẩm mốc",
+                          "code": "7",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "8. Mùi quần áo, vải vóc bị ẩm",
+                          "code": "8",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "9. Mùi mồ hôi, mùi cơ thể hoặc giày dép",
+                          "code": "9",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "10. Mùi thú cưng",
+                          "code": "10",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "11. Mùi khói thuốc lá",
+                          "code": "11",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "12. Mùi nhang hoặc muỗi nhang",
+                          "code": "12",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "13. Mùi không khí trong nhà bí bách, ngột ngạt",
+                          "code": "13",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "14. Mùi do côn trùng gây ra",
+                          "code": "14",
+                          "is_other": false,
+                          "is_exclusive": false
+                        },
+                        {
+                          "text": "98. Khác (vui lòng ghi rõ): …",
+                          "code": "98",
                           "is_other": false,
                           "is_exclusive": false
                         }
                       ],
                       "topics": [
                         {
-                          "text": "1. Mùi thức ăn khi nấu nướng",
+                          "text": "<b>Các sản phẩm tẩy rửa</b> (bao gồm nước lau sàn, chất tẩy rửa đa năng, chất tẩy rửa nhà bếp, phòng tắm và bồn cầu)",
                           "code": "1",
                           "is_other": false
                         },
                         {
-                          "text": "2. Mùi dầu mỡ từ món chiên xào",
+                          "text": "<b>Các sản phẩm rửa chén</b> (bao gồm nước rửa chén bằng tay và chất tẩy rửa dùng cho máy rửa chén)",
                           "code": "2",
                           "is_other": false
                         },
                         {
-                          "text": "3. Mùi cá, hải sản",
+                          "text": "<b>Các sản phẩm khử mùi/ làm thơm không khí</b> (bao gồm dạng xịt, dạng đặt cố định và nến thơm)",
                           "code": "3",
-                          "is_other": false
-                        },
-                        {
-                          "text": "4. Mùi rác thải, thức ăn thừa",
-                          "code": "4",
-                          "is_other": false
-                        },
-                        {
-                          "text": "5. Mùi từ nhà vệ sinh",
-                          "code": "5",
-                          "is_other": false
-                        },
-                        {
-                          "text": "6. Mùi từ phòng tắm hoặc cống thoát nước",
-                          "code": "6",
-                          "is_other": false
-                        },
-                        {
-                          "text": "7. Mùi ẩm mốc",
-                          "code": "7",
-                          "is_other": false
-                        },
-                        {
-                          "text": "8. Mùi quần áo, vải vóc bị ẩm",
-                          "code": "8",
-                          "is_other": false
-                        },
-                        {
-                          "text": "9. Mùi mồ hôi, mùi cơ thể hoặc giày dép",
-                          "code": "9",
-                          "is_other": false
-                        },
-                        {
-                          "text": "10. Mùi thú cưng",
-                          "code": "10",
-                          "is_other": false
-                        },
-                        {
-                          "text": "11. Mùi khói thuốc lá",
-                          "code": "11",
-                          "is_other": false
-                        },
-                        {
-                          "text": "12. Mùi nhang hoặc muỗi nhang",
-                          "code": "12",
-                          "is_other": false
-                        },
-                        {
-                          "text": "13. Mùi không khí trong nhà bí bách, ngột ngạt",
-                          "code": "13",
-                          "is_other": false
-                        },
-                        {
-                          "text": "14. Mùi do côn trùng gây ra",
-                          "code": "14",
-                          "is_other": false
-                        },
-                        {
-                          "text": "98. Khác (vui lòng ghi rõ): …",
-                          "code": "98",
                           "is_other": false
                         }
                       ],
@@ -18961,7 +18973,7 @@
                         "flip_table": false
                       },
                       "logic": {
-                        "on_enter": "AnswerVisible(CurrentQuestion(),[1,2,3]);\nif(!Contains(H1,[1,2,3,4,5,6])){AnswerVisible(CurrentQuestion(),[1],false,false);};\nif(!Contains(H1,[7,8])){AnswerVisible(CurrentQuestion(),[2],false,false);};\nif(!Contains(H1,[9,10,11,12])){AnswerVisible(CurrentQuestion(),[3],false,false);};\nFilterTopicByAnswer(\"H7-2\",\"H7-1a\");",
+                        "on_enter": "TopicVisible(CurrentQuestion(),[1,2,3]);\nif(!Contains(H1,[1,2,3,4,5,6])){TopicVisible(CurrentQuestion(),[1],false,false);};\nif(!Contains(H1,[7,8])){TopicVisible(CurrentQuestion(),[2],false,false);};\nif(!Contains(H1,[9,10,11,12])){TopicVisible(CurrentQuestion(),[3],false,false);};\nFilterAnswerByAnswer(\"H7-2\",\"H7-1a\");",
                         "on_next": "",
                         "rules": []
                       },
