@@ -14927,7 +14927,7 @@
                 {
                   "id": "D2HD4",
                   "type": "EMPTY",
-                  "text": "",
+                  "text": "1.\tPVV DỌN SẠCH BÀN, TRẢ MẪU VỀ LẠI KHU VỰC CHUẨN BỊ MẪU\n2.\tPVV NÓI: <blue>“TIẾP THEO EM NHỜ CHỊ TRẢ LỜI MỘT SỐ CÂU HỎI VỀ HÀNH VI & THÓI QUEN SỬ DỤNG CÁC SẢN PHẨM TẨY RỬA/SẢN PHẨM KHỬ MÙI, LÀM THƠM KHÔNG KHÍ. CHỊ VUI LÒNG NGHE KĨ CÂU HỎI VÀ TRẢ LỜI GIÚP EM NHÉ.”</blue>\n",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -18844,7 +18844,7 @@
                     },
                     {
                       "id": "H7-2",
-                      "type": "SINGLE_GRID",
+                      "type": "MULTI_GRID",
                       "text": "Chị thường dùng các Sản phẩm khử mùi/làm thơm không khí để xử lý những loại mùi hôi nào sau đây?",
                       "note": "SHOWTABLET – PVV ĐỂ ĐV CHỌN, SAU ĐÓ RECONFIRM LẠI BẰNG CODE",
                       "media": "",
@@ -18852,19 +18852,22 @@
                       "readonly": false,
                       "answers": [
                         {
-                          "text": "<b>Các sản phẩm tẩy rửa</b>(bao gồm nước lau sàn, chất tẩy rửa đa năng, chất tẩy rửa nhà bếp, phòng tắm và bồn cầu)",
+                          "text": "<b>Các sản phẩm tẩy rửa</b> (bao gồm nước lau sàn, chất tẩy rửa đa năng, chất tẩy rửa nhà bếp, phòng tắm và bồn cầu)",
                           "code": "1",
-                          "is_other": false
+                          "is_other": false,
+                          "is_exclusive": false
                         },
                         {
                           "text": "<b>Các sản phẩm rửa chén</b> (bao gồm nước rửa chén bằng tay và chất tẩy rửa dùng cho máy rửa chén)",
                           "code": "2",
-                          "is_other": false
+                          "is_other": false,
+                          "is_exclusive": false
                         },
                         {
                           "text": "<b>Các sản phẩm khử mùi/ làm thơm không khí</b> (bao gồm dạng xịt, dạng đặt cố định và nến thơm)",
                           "code": "3",
-                          "is_other": false
+                          "is_other": false,
+                          "is_exclusive": false
                         }
                       ],
                       "topics": [
@@ -18941,11 +18944,11 @@
                         {
                           "text": "98. Khác (vui lòng ghi rõ): …",
                           "code": "98",
-                          "is_other": true
+                          "is_other": false
                         }
                       ],
-                      "min": "",
-                      "max": "",
+                      "min": "1",
+                      "max": "999",
                       "unit": "",
                       "display_columns": 1,
                       "no_answer": false,
@@ -18954,12 +18957,11 @@
                       "realcam": false,
                       "options": {
                         "answer_random": false,
-                        "topic_random": true,
-                        "flip_table": false,
-                        "two_state": false
+                        "topic_random": false,
+                        "flip_table": false
                       },
                       "logic": {
-                        "on_enter": "AnswerVisible(CurrentQuestion(),[1,2,3]);\nif(!Contains(H1,[1,2,3,4,5,6])){AnswerVisible(CurrentQuestion(),[1],false,false);};\nif(!Contains(H1,[7,8])){AnswerVisible(CurrentQuestion(),[2],false,false);};\nif(!Contains(H1,[9,10,11,12])){AnswerVisible(CurrentQuestion(),[3],false,false);};",
+                        "on_enter": "AnswerVisible(CurrentQuestion(),[1,2,3]);\nif(!Contains(H1,[1,2,3,4,5,6])){AnswerVisible(CurrentQuestion(),[1],false,false);};\nif(!Contains(H1,[7,8])){AnswerVisible(CurrentQuestion(),[2],false,false);};\nif(!Contains(H1,[9,10,11,12])){AnswerVisible(CurrentQuestion(),[3],false,false);};\nFilterTopicByAnswer(\"H7-2\",\"H7-1a\");",
                         "on_next": "",
                         "rules": []
                       },
