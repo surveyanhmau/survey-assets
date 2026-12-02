@@ -92,9 +92,9 @@
               "form": {}
             },
             {
-              "id": "S1",
+              "id": "S0",
               "type": "SINGLE",
-              "text": "PVV: Ghi nhận tiệm tạp hóa hiện có đang mở cửa để kinh doanh không\nLƯU Ý: \n-\tCHỈ TIẾP CẬN CỬA HÀNG TẠP HÓA TRUYỀN THỐNG.\n-\tKHÔNG TIẾP CẬN MÔ HÌNH TIỆM TẠP HÓA HIỆN ĐẠI (GIỐNG NHƯ CỬA HÀNG TIỆN LỢI – KHÁCH HÀNG TỰ CHỌN SẢN PHẨM RỒI TÍNH TIỀN TẠI QUẦY THU NGÂN CÓ MÁY TÍNH TIỀN, MÁY IN BILL).",
+              "text": "PVV: Ghi nhận quán hiện có đang mở cửa để kinh doanh không (SA)\n\nPVV LƯU Ý:\n-\tCHỈ TIẾP CẬN QUÁN CÀ PHÊ/ QUÁN NƯỚC, QUÁN ĂN, QUÁN NHẬU, NHÀ HÀNG VIỆT NAM,… ĐỘC LẬP\n-\tKHÔNG TIẾP CẬN NHỮNG QUÁN CÀ PHÊ/ QUÁN NƯỚC, QUÁN ĂN, NHÀ HÀNG,… DẠNG CHUỖI (VÍ DỤ NHƯ: COFFEE HOUSE, TRUNG NGUYÊN, HIGHLANDS COFFEE, MILANO, PARMANO,… HOẶC CHUỖI NHÀ HÀNG NHƯ: CHANGKANGKUNG, MỲ CAY SASIN, GÀ RÁN KFC/ TEXAS/LOTTERIA, KING BBQ, HOTPOT STORY, TASAKI BBQ,…\n",
               "note": "",
               "media": "",
               "record": false,
@@ -145,7 +145,14 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[3])",
+                    "action": "Hard",
+                    "message": "PVV NOTE CONTACT SHEET, QUAY LẠI VÀO BUỔI KHÁC",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
@@ -4158,7 +4165,7 @@
             {
               "id": "P1",
               "type": "MEDIA",
-              "text": "PVV chụp hình mặt tiền của cửa hàng.",
+              "text": "PVV chụp hình mặt tiền của quán.",
               "note": "",
               "media": "",
               "record": false,
@@ -4404,7 +4411,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2])))){SetAnswer(CurrentQuestion(),[1])};\nif(!((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2]))))){SetAnswer(CurrentQuestion(),[2])};",
+                "on_enter": "if((!Contains(S0,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2])))){SetAnswer(CurrentQuestion(),[1])};\nif(!((!Contains(S0,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2]))))){SetAnswer(CurrentQuestion(),[2])};",
                 "on_next": "",
                 "rules": []
               },
