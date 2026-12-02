@@ -145,7 +145,14 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[3])",
+                    "action": "Hard",
+                    "message": "PVV NOTE CONTACT SHEET, QUAY LẠI VÀO BUỔI KHÁC",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
