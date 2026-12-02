@@ -17492,7 +17492,7 @@
                     {
                       "id": "H6-1",
                       "type": "MULTI",
-                      "text": "Chị hãy cho biết nhận định nào dưới đây đúng với một nhãn hiệu Chất tẩy rửa bồn cầu lý tưởng mà chị mong đợi? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+                      "text": "Chị hãy cho biết nhận định nào dưới đây đúng với một nhãn hiệu Sản phẩm khử mùi/làm thơm không khí mà chị mong đợi? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
                       "note": "SHOWTABLET – PVV ĐỂ ĐV CHỌN, SAU ĐÓ RECONFIRM LẠI BẰNG CODE",
                       "media": "",
                       "record": false,
@@ -17684,7 +17684,7 @@
                     {
                       "id": "H6-2",
                       "type": "MULTI",
-                      "text": "Bây giờ chị hãy nghĩ về sản phẩm Chất tẩy rửa bồn cầu mà chị dùng thường xuyên nhất.\nChị hãy cho biết nhận định nào dưới đây đúng với nhãn hiệu Chất tẩy rửa bồn cầu đó? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
+                      "text": "Bây giờ chị hãy nghĩ về sản phẩm khử mùi/làm thơm không khí mà chị dùng thường xuyên nhất.\nChị hãy cho biết nhận định nào dưới đây đúng với nhãn hiệu Sản phẩm khử mùi/làm thơm không khí đó? Chị có thể chọn một hoặc nhiều nhận định nếu thấy phù hợp",
                       "note": "SHOWTABLET – PVV ĐỂ ĐV CHỌN, SAU ĐÓ RECONFIRM LẠI BẰNG CODE",
                       "media": "",
                       "record": false,
@@ -17971,7 +17971,7 @@
                       "readonly": false,
                       "answers": [
                         {
-                          "text": "1. Mở nắp sản phẩm / Khi đặt sản phẩm khử mùi trong phòng",
+                          "text": "1. Mở nắp sản phẩm / Khi đặt sản phẩm khử mùi trong phòng/trong xe",
                           "code": "1",
                           "media": "",
                           "is_other": false,
@@ -17995,7 +17995,7 @@
                           "is_header": false
                         },
                         {
-                          "text": "4. Khi quay lại phòng sau khi đặt sản phẩm",
+                          "text": "4. Khi quay lại phòng/xe sau khi đặt sản phẩm",
                           "code": "4",
                           "media": "",
                           "is_other": false,
@@ -18003,7 +18003,7 @@
                           "is_header": false
                         },
                         {
-                          "text": "5. Khi người khác bước vào phòng sau khi đặt sản phẩm khử mùi",
+                          "text": "5. Khi người khác bước vào phòng/xe sau khi đặt sản phẩm khử mùi",
                           "code": "5",
                           "media": "",
                           "is_other": false,
@@ -18041,7 +18041,7 @@
                         "search": false
                       },
                       "logic": {
-                        "on_enter": "if(!Contains(H1,[10])){QuestionHide()};",
+                        "on_enter": "if(!Contains(H1,[10,11])){QuestionHide()};",
                         "on_next": "",
                         "rules": []
                       },
