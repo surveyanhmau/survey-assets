@@ -18845,7 +18845,7 @@
                     {
                       "id": "H7-2",
                       "type": "MULTI_GRID",
-                      "text": "Chị thường dùng các Sản phẩm khử mùi/làm thơm không khí để xử lý những loại mùi hôi nào sau đây?",
+                      "text": "Chị thường dùng các Sản phẩm tẩy rửa/sản phẩm khử mùi/làm thơm không khí để xử lý những loại mùi hôi nào sau đây?",
                       "note": "SHOWTABLET – PVV ĐỂ ĐV CHỌN, SAU ĐÓ RECONFIRM LẠI BẰNG CODE",
                       "media": "",
                       "record": false,
@@ -18970,7 +18970,7 @@
                       "options": {
                         "answer_random": false,
                         "topic_random": false,
-                        "flip_table": false
+                        "flip_table": true
                       },
                       "logic": {
                         "on_enter": "TopicVisible(CurrentQuestion(),[1,2,3]);\nif(!Contains(H1,[1,2,3,4,5,6])){TopicVisible(CurrentQuestion(),[1],false,false);};\nif(!Contains(H1,[7,8])){TopicVisible(CurrentQuestion(),[2],false,false);};\nif(!Contains(H1,[9,10,11,12])){TopicVisible(CurrentQuestion(),[3],false,false);};\nFilterAnswerByAnswer(\"H7-2\",\"H7-1a\");",
