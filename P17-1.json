@@ -94,7 +94,7 @@
             {
               "id": "S1",
               "type": "SINGLE",
-              "text": "PVV: Ghi nhận tiệm tạp hóa hiện có đang mở cửa để kinh doanh không\nLƯU Ý: \n-\tCHỈ TIẾP CẬN CỬA HÀNG TẠP HÓA TRUYỀN THỐNG.\n-\tKHÔNG TIẾP CẬN MÔ HÌNH TIỆM TẠP HÓA HIỆN ĐẠI (GIỐNG NHƯ CỬA HÀNG TIỆN LỢI – KHÁCH HÀNG TỰ CHỌN SẢN PHẨM RỒI TÍNH TIỀN TẠI QUẦY THU NGÂN CÓ MÁY TÍNH TIỀN, MÁY IN BILL).",
+              "text": "PVV: Ghi nhận tiệm tạp hóa hiện có đang mở cửa để kinh doanh không\n\nLƯU Ý: \n-\tCHỈ PHỎNG VẤN CỬA HÀNG TẠP HÓA TRUYỀN THỐNG.\n-\tKHÔNG TIẾP CẬN MÔ HÌNH CỬA HÀNG TIỆN LỢI DẠNG CHUỖI.\n-\tĐỐI VỚI TIỆM TẠP HÓA HIỆN ĐẠI ĐỘC LẬP (KHÔNG PHẢI CHUỖI) CHỈ GHI NHẬN THÔNG TIN CỬA HÀNG VÀ CHỤP HÌNH MẶT TIỀN CỬA HÀNG.",
               "note": "",
               "media": "",
               "record": false,
@@ -161,7 +161,7 @@
             {
               "id": "A0a",
               "type": "SINGLE",
-              "text": "PVV quan sát và ghi nhận quy mô cửa hàng tạp hóa?",
+              "text": "PVV quan sát và ghi nhận LOẠI cửa hàng tạp hóa?",
               "note": "",
               "media": "",
               "record": false,
@@ -187,6 +187,13 @@
                   "media": "",
                   "is_other": false,
                   "is_header": false
+                },
+                {
+                  "text": "5. <b>Tạp hóa hiện đại độc lập</b>",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
                 }
               ],
               "topics": [],
@@ -205,7 +212,14 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[5])",
+                    "action": "Goto",
+                    "message": "",
+                    "goto": "P1"
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
@@ -415,16 +429,24 @@
                   "is_header": false
                 },
                 {
-                  "text": "7. Nhãn hiệu thức ăn/uống khác (ghi rõ:….)",
+                  "text": "7. Sài Gòn",
                   "code": "7",
                   "media": "",
-                  "is_other": true,
+                  "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "8. Tủ mát của cửa hàng",
+                  "text": "8. Nhãn hiệu thức ăn/uống khác (ghi rõ:….)",
                   "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Tủ mát của cửa hàng",
+                  "code": "9",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -435,7 +457,7 @@
                   "code": "98",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": true,
+                  "is_exclusive": false,
                   "is_header": false
                 }
               ],
@@ -548,7 +570,7 @@
                     ]
                   },
                   {
-                    "topic": "Nhãn hiệu thức ăn/uống khác (ghi rõ:….)",
+                    "topic": "Sài Gòn",
                     "before": [],
                     "code": 7,
                     "after": [
@@ -556,9 +578,17 @@
                     ]
                   },
                   {
-                    "topic": "Tủ mát của cửa hàng",
+                    "topic": "Nhãn hiệu thức ăn/uống khác (ghi rõ:….)",
                     "before": [],
                     "code": 8,
+                    "after": [
+                      "cái"
+                    ]
+                  },
+                  {
+                    "topic": "Tủ mát của cửa hàng",
+                    "before": [],
+                    "code": 9,
                     "after": [
                       "cái"
                     ]
@@ -577,7 +607,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "NƯỚC TĂNG LỰC",
+                  "text": "100. NƯỚC TĂNG LỰC",
                   "code": "100",
                   "media": "",
                   "is_other": false,
@@ -649,7 +679,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "CÀ PHÊ UỐNG LIỀN",
+                  "text": "200. CÀ PHÊ UỐNG LIỀN",
                   "code": "200",
                   "media": "",
                   "is_other": false,
@@ -681,15 +711,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "CÀ PHÊ HÒA TAN 3 IN 1",
-                  "code": "300",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": true
-                },
-                {
-                  "text": "12. Cà phê hòa tan Nescafé",
+                  "text": "12. Cà phê uống liền Café Phố",
                   "code": "12",
                   "media": "",
                   "is_other": false,
@@ -697,7 +719,15 @@
                   "is_header": false
                 },
                 {
-                  "text": "13. Cà phê hòa tan G7",
+                  "text": "300. CÀ PHÊ HÒA TAN 3 IN 1",
+                  "code": "300",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": true
+                },
+                {
+                  "text": "13. Cà phê hòa tan Nescafé",
                   "code": "13",
                   "media": "",
                   "is_other": false,
@@ -705,7 +735,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "14. Cà phê hòa tan Vinacafe",
+                  "text": "14. Cà phê hòa tan G7",
                   "code": "14",
                   "media": "",
                   "is_other": false,
@@ -713,7 +743,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "15. Cà phê hòa tan Cà Phê Phố",
+                  "text": "15. Cà phê hòa tan Vinacafe",
                   "code": "15",
                   "media": "",
                   "is_other": false,
@@ -721,15 +751,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "CÀ PHÊ RANG XAY",
-                  "code": "400",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": true
-                },
-                {
-                  "text": "16. Cà phê rang xay Trung Nguyên",
+                  "text": "16. Cà phê hòa tan Cà Phê Phố",
                   "code": "16",
                   "media": "",
                   "is_other": false,
@@ -737,7 +759,15 @@
                   "is_header": false
                 },
                 {
-                  "text": "17. Cà phê rang xay Vinacafe",
+                  "text": "400. CÀ PHÊ RANG XAY",
+                  "code": "400",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": true
+                },
+                {
+                  "text": "17. Cà phê rang xay Trung Nguyên",
                   "code": "17",
                   "media": "",
                   "is_other": false,
@@ -745,7 +775,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "18. Cà phê rang xay Arocka Coffee",
+                  "text": "18. Cà phê rang xay Vinacafe",
                   "code": "18",
                   "media": "",
                   "is_other": false,
@@ -753,7 +783,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "19. Cà phê rang xay Laven Coffee",
+                  "text": "19. Cà phê rang xay Arocka Coffee",
                   "code": "19",
                   "media": "",
                   "is_other": false,
@@ -761,7 +791,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "20. Cà phê rang xay Lyon Coffee",
+                  "text": "20. Cà phê rang xay Laven Coffee",
                   "code": "20",
                   "media": "",
                   "is_other": false,
@@ -769,7 +799,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "21. Cà phê rang xay Trần Quang",
+                  "text": "21. Cà phê rang xay Lyon Coffee",
                   "code": "21",
                   "media": "",
                   "is_other": false,
@@ -777,7 +807,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "22. Cà phê rang xay Mê Trang",
+                  "text": "22. Cà phê rang xay Trần Quang",
                   "code": "22",
                   "media": "",
                   "is_other": false,
@@ -785,7 +815,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "23. Cà phê rang xay K COFFEE",
+                  "text": "23. Cà phê rang xay Mê Trang",
                   "code": "23",
                   "media": "",
                   "is_other": false,
@@ -793,15 +823,23 @@
                   "is_header": false
                 },
                 {
-                  "text": "24. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                  "text": "24. Cà phê rang xay K COFFEE",
                   "code": "24",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "25. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                  "code": "25",
                   "media": "",
                   "is_other": true,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "97. Nhãn hiệu khác (ghi rõ:…….)",
+                  "text": "97. Nhãn hiệu cà phê rang xay khác khác (ghi rõ:…….)",
                   "code": "97",
                   "media": "",
                   "is_other": true,
@@ -850,49 +888,49 @@
               "answers": [
                 {
                   "text": "Poster/ áp phích",
-                  "code": "1",
-                  "is_other": false,
-                  "is_exclusive": false
-                },
-                {
-                  "text": "Banner/băng rôn/ bảng QC",
                   "code": "2",
                   "is_other": false,
                   "is_exclusive": false
                 },
                 {
-                  "text": "Dãy viền kệ",
+                  "text": "Banner/băng rôn/ bảng QC",
                   "code": "3",
                   "is_other": false,
                   "is_exclusive": false
                 },
                 {
-                  "text": "Con lắc quảng cáo / kẹp quảng cáo",
-                  "code": "4",
+                  "text": "Decal dán tủ mát",
+                  "code": "8",
                   "is_other": false,
                   "is_exclusive": false
                 },
                 {
-                  "text": "Decal dán tủ mát",
-                  "code": "5",
+                  "text": "Con lắc/ kẹp quảng cáo",
+                  "code": "15",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Dãy viền kệ",
+                  "code": "16",
                   "is_other": false,
                   "is_exclusive": false
                 },
                 {
                   "text": "Cờ dây quảng cáo",
-                  "code": "6",
+                  "code": "17",
                   "is_other": false,
                   "is_exclusive": false
                 },
                 {
                   "text": "Kệ trưng bày mini",
-                  "code": "7",
+                  "code": "18",
                   "is_other": false,
                   "is_exclusive": false
                 },
                 {
                   "text": "Kệ/ ụ trưng bày cỡ lớn",
-                  "code": "8",
+                  "code": "19",
                   "is_other": false,
                   "is_exclusive": false
                 },
@@ -904,6 +942,11 @@
                 }
               ],
               "topics": [
+                {
+                  "text": "100[h]. NƯỚC TĂNG LỰC",
+                  "code": "100[h]",
+                  "is_other": false
+                },
                 {
                   "text": "1. Number 1",
                   "code": "1",
@@ -945,6 +988,11 @@
                   "is_other": false
                 },
                 {
+                  "text": "200[h]. CÀ PHÊ UỐNG LIỀN",
+                  "code": "200[h]",
+                  "is_other": false
+                },
+                {
                   "text": "9. Cà phê uống liền Birdy",
                   "code": "9",
                   "is_other": false
@@ -960,72 +1008,87 @@
                   "is_other": false
                 },
                 {
-                  "text": "12. Cà phê hòa tan Nescafé",
+                  "text": "12. Cà phê uống liền Café Phố",
                   "code": "12",
                   "is_other": false
                 },
                 {
-                  "text": "13. Cà phê hòa tan G7",
+                  "text": "300[h]. CÀ PHÊ HÒA TAN 3 IN 1",
+                  "code": "300[h]",
+                  "is_other": false
+                },
+                {
+                  "text": "13. Cà phê hòa tan Nescafé",
                   "code": "13",
                   "is_other": false
                 },
                 {
-                  "text": "14. Cà phê hòa tan Vinacafe",
+                  "text": "14. Cà phê hòa tan G7",
                   "code": "14",
                   "is_other": false
                 },
                 {
-                  "text": "15. Cà phê hòa tan Cà Phê Phố",
+                  "text": "15. Cà phê hòa tan Vinacafe",
                   "code": "15",
                   "is_other": false
                 },
                 {
-                  "text": "16. Cà phê rang xay Trung Nguyên",
+                  "text": "16. Cà phê hòa tan Cà Phê Phố",
                   "code": "16",
                   "is_other": false
                 },
                 {
-                  "text": "17. Cà phê rang xay Vinacafe",
+                  "text": "400[h]. CÀ PHÊ RANG XAY",
+                  "code": "400[h]",
+                  "is_other": false
+                },
+                {
+                  "text": "17. Cà phê rang xay Trung Nguyên",
                   "code": "17",
                   "is_other": false
                 },
                 {
-                  "text": "18. Cà phê rang xay Arocka Coffee",
+                  "text": "18. Cà phê rang xay Vinacafe",
                   "code": "18",
                   "is_other": false
                 },
                 {
-                  "text": "19. Cà phê rang xay Laven Coffee",
+                  "text": "19. Cà phê rang xay Arocka Coffee",
                   "code": "19",
                   "is_other": false
                 },
                 {
-                  "text": "20. Cà phê rang xay Lyon Coffee",
+                  "text": "20. Cà phê rang xay Laven Coffee",
                   "code": "20",
                   "is_other": false
                 },
                 {
-                  "text": "21. Cà phê rang xay Trần Quang",
+                  "text": "21. Cà phê rang xay Lyon Coffee",
                   "code": "21",
                   "is_other": false
                 },
                 {
-                  "text": "22. Cà phê rang xay Mê Trang",
+                  "text": "22. Cà phê rang xay Trần Quang",
                   "code": "22",
                   "is_other": false
                 },
                 {
-                  "text": "23. Cà phê rang xay K COFFEE",
+                  "text": "23. Cà phê rang xay Mê Trang",
                   "code": "23",
                   "is_other": false
                 },
                 {
-                  "text": "24. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                  "text": "24. Cà phê rang xay K COFFEE",
                   "code": "24",
                   "is_other": false
                 },
                 {
-                  "text": "97. Nhãn hiệu khác (ghi rõ:…….)",
+                  "text": "25. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                  "code": "25",
+                  "is_other": false
+                },
+                {
+                  "text": "97. Nhãn hiệu cà phê rang xay khác khác (ghi rõ:…….)",
                   "code": "97",
                   "is_other": false
                 }
@@ -1166,7 +1229,15 @@
                   "is_header": false
                 },
                 {
-                  "text": "98. Không có NH nào kể trên",
+                  "text": "12. Cà phê uống liền Café Phố",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Không có nhãn hiệu nào",
                   "code": "98",
                   "media": "",
                   "is_other": false,
@@ -1310,6 +1381,14 @@
                   "is_header": false
                 },
                 {
+                  "text": "12. Cà phê uống liền Café Phố",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
                   "text": "300. CÀ PHÊ HÒA TAN 3 IN 1",
                   "code": "300",
                   "media": "",
@@ -1318,15 +1397,7 @@
                   "is_header": true
                 },
                 {
-                  "text": "12. Cà phê hòa tan Nescafé",
-                  "code": "12",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "13. Cà phê hòa tan G7",
+                  "text": "13. Cà phê hòa tan Nescafé",
                   "code": "13",
                   "media": "",
                   "is_other": false,
@@ -1334,7 +1405,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "14. Cà phê hòa tan Vinacafe",
+                  "text": "14. Cà phê hòa tan G7",
                   "code": "14",
                   "media": "",
                   "is_other": false,
@@ -1342,8 +1413,16 @@
                   "is_header": false
                 },
                 {
-                  "text": "15. Cà phê hòa tan Cà Phê Phố",
+                  "text": "15. Cà phê hòa tan Vinacafe",
                   "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. Cà phê hòa tan Cà Phê Phố",
+                  "code": "16",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1358,15 +1437,7 @@
                   "is_header": true
                 },
                 {
-                  "text": "16. Cà phê rang xay Trung Nguyên",
-                  "code": "16",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "17. Cà phê rang xay Vinacafe",
+                  "text": "17. Cà phê rang xay Trung Nguyên",
                   "code": "17",
                   "media": "",
                   "is_other": false,
@@ -1374,7 +1445,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "18. Cà phê rang xay Arocka Coffee",
+                  "text": "18. Cà phê rang xay Vinacafe",
                   "code": "18",
                   "media": "",
                   "is_other": false,
@@ -1382,7 +1453,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "19. Cà phê rang xay Laven Coffee",
+                  "text": "19. Cà phê rang xay Arocka Coffee",
                   "code": "19",
                   "media": "",
                   "is_other": false,
@@ -1390,7 +1461,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "20. Cà phê rang xay Lyon Coffee",
+                  "text": "20. Cà phê rang xay Laven Coffee",
                   "code": "20",
                   "media": "",
                   "is_other": false,
@@ -1398,7 +1469,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "21. Cà phê rang xay Trần Quang",
+                  "text": "21. Cà phê rang xay Lyon Coffee",
                   "code": "21",
                   "media": "",
                   "is_other": false,
@@ -1406,7 +1477,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "22. Cà phê rang xay Mê Trang",
+                  "text": "22. Cà phê rang xay Trần Quang",
                   "code": "22",
                   "media": "",
                   "is_other": false,
@@ -1414,7 +1485,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "23. Cà phê rang xay K COFFEE",
+                  "text": "23. Cà phê rang xay Mê Trang",
                   "code": "23",
                   "media": "",
                   "is_other": false,
@@ -1422,15 +1493,31 @@
                   "is_header": false
                 },
                 {
-                  "text": "24. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                  "text": "24. Cà phê rang xay K COFFEE",
                   "code": "24",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "25. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                  "code": "25",
                   "media": "",
                   "is_other": true,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "98. Không có NH nào kể trên",
+                  "text": "97. Nhãn hiệu cà phê rang xay khác khác (ghi rõ:…….)",
+                  "code": "97",
+                  "media": "",
+                  "is_other": true,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Không có nhãn hiệu nào",
                   "code": "98",
                   "media": "",
                   "is_other": false,
@@ -1602,15 +1689,15 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Nescafé",
+                        "topic": "Cà phê uống liền Café Phố",
                         "before": [],
                         "code": 12,
                         "after": [
-                          "hộp"
+                          "thùng"
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan G7",
+                        "topic": "Cà phê hòa tan Nescafé",
                         "before": [],
                         "code": 13,
                         "after": [
@@ -1618,7 +1705,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Vinacafe",
+                        "topic": "Cà phê hòa tan G7",
                         "before": [],
                         "code": 14,
                         "after": [
@@ -1626,7 +1713,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Cà Phê Phố",
+                        "topic": "Cà phê hòa tan Vinacafe",
                         "before": [],
                         "code": 15,
                         "after": [
@@ -1634,15 +1721,15 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Trung Nguyên",
+                        "topic": "Cà phê hòa tan Cà Phê Phố",
                         "before": [],
                         "code": 16,
                         "after": [
-                          "gói"
+                          "hộp"
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Vinacafe",
+                        "topic": "Cà phê rang xay Trung Nguyên",
                         "before": [],
                         "code": 17,
                         "after": [
@@ -1650,7 +1737,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Arocka Coffee",
+                        "topic": "Cà phê rang xay Vinacafe",
                         "before": [],
                         "code": 18,
                         "after": [
@@ -1658,7 +1745,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Laven Coffee",
+                        "topic": "Cà phê rang xay Arocka Coffee",
                         "before": [],
                         "code": 19,
                         "after": [
@@ -1666,7 +1753,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Lyon Coffee",
+                        "topic": "Cà phê rang xay Laven Coffee",
                         "before": [],
                         "code": 20,
                         "after": [
@@ -1674,7 +1761,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Trần Quang",
+                        "topic": "Cà phê rang xay Lyon Coffee",
                         "before": [],
                         "code": 21,
                         "after": [
@@ -1682,7 +1769,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Mê Trang",
+                        "topic": "Cà phê rang xay Trần Quang",
                         "before": [],
                         "code": 22,
                         "after": [
@@ -1690,7 +1777,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay K COFFEE",
+                        "topic": "Cà phê rang xay Mê Trang",
                         "before": [],
                         "code": 23,
                         "after": [
@@ -1698,9 +1785,25 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                        "topic": "Cà phê rang xay K COFFEE",
                         "before": [],
                         "code": 24,
+                        "after": [
+                          "gói"
+                        ]
+                      },
+                      {
+                        "topic": "Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                        "before": [],
+                        "code": 25,
+                        "after": [
+                          "gói"
+                        ]
+                      },
+                      {
+                        "topic": "Nhãn hiệu cà phê rang xay khác khác (ghi rõ:…….)",
+                        "before": [],
+                        "code": 97,
                         "after": [
                           "gói"
                         ]
@@ -1836,15 +1939,15 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Nescafé",
+                        "topic": "Cà phê uống liền Café Phố",
                         "before": [],
                         "code": 12,
                         "after": [
-                          "hộp"
+                          "thùng"
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan G7",
+                        "topic": "Cà phê hòa tan Nescafé",
                         "before": [],
                         "code": 13,
                         "after": [
@@ -1852,7 +1955,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Vinacafe",
+                        "topic": "Cà phê hòa tan G7",
                         "before": [],
                         "code": 14,
                         "after": [
@@ -1860,7 +1963,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Cà Phê Phố",
+                        "topic": "Cà phê hòa tan Vinacafe",
                         "before": [],
                         "code": 15,
                         "after": [
@@ -1868,15 +1971,15 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Trung Nguyên",
+                        "topic": "Cà phê hòa tan Cà Phê Phố",
                         "before": [],
                         "code": 16,
                         "after": [
-                          "gói"
+                          "hộp"
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Vinacafe",
+                        "topic": "Cà phê rang xay Trung Nguyên",
                         "before": [],
                         "code": 17,
                         "after": [
@@ -1884,7 +1987,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Arocka Coffee",
+                        "topic": "Cà phê rang xay Vinacafe",
                         "before": [],
                         "code": 18,
                         "after": [
@@ -1892,7 +1995,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Laven Coffee",
+                        "topic": "Cà phê rang xay Arocka Coffee",
                         "before": [],
                         "code": 19,
                         "after": [
@@ -1900,7 +2003,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Lyon Coffee",
+                        "topic": "Cà phê rang xay Laven Coffee",
                         "before": [],
                         "code": 20,
                         "after": [
@@ -1908,7 +2011,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Trần Quang",
+                        "topic": "Cà phê rang xay Lyon Coffee",
                         "before": [],
                         "code": 21,
                         "after": [
@@ -1916,7 +2019,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Mê Trang",
+                        "topic": "Cà phê rang xay Trần Quang",
                         "before": [],
                         "code": 22,
                         "after": [
@@ -1924,7 +2027,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay K COFFEE",
+                        "topic": "Cà phê rang xay Mê Trang",
                         "before": [],
                         "code": 23,
                         "after": [
@@ -1932,9 +2035,25 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                        "topic": "Cà phê rang xay K COFFEE",
                         "before": [],
                         "code": 24,
+                        "after": [
+                          "gói"
+                        ]
+                      },
+                      {
+                        "topic": "Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                        "before": [],
+                        "code": 25,
+                        "after": [
+                          "gói"
+                        ]
+                      },
+                      {
+                        "topic": "Nhãn hiệu cà phê rang xay khác khác (ghi rõ:…….)",
+                        "before": [],
+                        "code": 97,
                         "after": [
                           "gói"
                         ]
@@ -2070,15 +2189,15 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Nescafé",
+                        "topic": "Cà phê uống liền Café Phố",
                         "before": [],
                         "code": 12,
                         "after": [
-                          "đồng/hộp"
+                          "đồng/thùng"
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan G7",
+                        "topic": "Cà phê hòa tan Nescafé",
                         "before": [],
                         "code": 13,
                         "after": [
@@ -2086,7 +2205,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Vinacafe",
+                        "topic": "Cà phê hòa tan G7",
                         "before": [],
                         "code": 14,
                         "after": [
@@ -2094,7 +2213,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê hòa tan Cà Phê Phố",
+                        "topic": "Cà phê hòa tan Vinacafe",
                         "before": [],
                         "code": 15,
                         "after": [
@@ -2102,15 +2221,15 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Trung Nguyên",
+                        "topic": "Cà phê hòa tan Cà Phê Phố",
                         "before": [],
                         "code": 16,
                         "after": [
-                          "đồng/gói"
+                          "đồng/hộp"
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Vinacafe",
+                        "topic": "Cà phê rang xay Trung Nguyên",
                         "before": [],
                         "code": 17,
                         "after": [
@@ -2118,7 +2237,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Arocka Coffee",
+                        "topic": "Cà phê rang xay Vinacafe",
                         "before": [],
                         "code": 18,
                         "after": [
@@ -2126,7 +2245,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Laven Coffee",
+                        "topic": "Cà phê rang xay Arocka Coffee",
                         "before": [],
                         "code": 19,
                         "after": [
@@ -2134,7 +2253,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Lyon Coffee",
+                        "topic": "Cà phê rang xay Laven Coffee",
                         "before": [],
                         "code": 20,
                         "after": [
@@ -2142,7 +2261,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Trần Quang",
+                        "topic": "Cà phê rang xay Lyon Coffee",
                         "before": [],
                         "code": 21,
                         "after": [
@@ -2150,7 +2269,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Mê Trang",
+                        "topic": "Cà phê rang xay Trần Quang",
                         "before": [],
                         "code": 22,
                         "after": [
@@ -2158,7 +2277,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay K COFFEE",
+                        "topic": "Cà phê rang xay Mê Trang",
                         "before": [],
                         "code": 23,
                         "after": [
@@ -2166,9 +2285,25 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                        "topic": "Cà phê rang xay K COFFEE",
                         "before": [],
                         "code": 24,
+                        "after": [
+                          "đồng/gói"
+                        ]
+                      },
+                      {
+                        "topic": "Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                        "before": [],
+                        "code": 25,
+                        "after": [
+                          "đồng/gói"
+                        ]
+                      },
+                      {
+                        "topic": "Nhãn hiệu cà phê rang xay khác khác (ghi rõ:…….)",
+                        "before": [],
+                        "code": 97,
                         "after": [
                           "đồng/gói"
                         ]
@@ -2754,7 +2889,7 @@
               "readonly": false,
               "answers": [],
               "topics": [],
-              "min": "1",
+              "min": "0",
               "max": "100",
               "unit": "%",
               "display_columns": 1,
@@ -3272,8 +3407,8 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "200. CÀ PHÊ UỐNG LIỀN",
-                  "code": "200",
+                  "text": "100. CÀ PHÊ UỐNG LIỀN",
+                  "code": "100",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -3304,15 +3439,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "300. CÀ PHÊ HÒA TAN 3 IN 1",
-                  "code": "300",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": true
-                },
-                {
-                  "text": "12. Cà phê hòa tan Nescafé",
+                  "text": "12. Cà phê uống liền Café Phố",
                   "code": "12",
                   "media": "",
                   "is_other": false,
@@ -3320,7 +3447,15 @@
                   "is_header": false
                 },
                 {
-                  "text": "13. Cà phê hòa tan G7",
+                  "text": "200. CÀ PHÊ HÒA TAN 3 IN 1",
+                  "code": "200",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": true
+                },
+                {
+                  "text": "13. Cà phê hòa tan Nescafé",
                   "code": "13",
                   "media": "",
                   "is_other": false,
@@ -3328,7 +3463,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "14. Cà phê hòa tan Vinacafe",
+                  "text": "14. Cà phê hòa tan G7",
                   "code": "14",
                   "media": "",
                   "is_other": false,
@@ -3336,7 +3471,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "15. Cà phê hòa tan Cà Phê Phố",
+                  "text": "15. Cà phê hòa tan Vinacafe",
                   "code": "15",
                   "media": "",
                   "is_other": false,
@@ -3344,16 +3479,24 @@
                   "is_header": false
                 },
                 {
-                  "text": "400. CÀ PHÊ RANG XAY",
-                  "code": "400",
+                  "text": "16. Cà phê hòa tan Cà Phê Phố",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "300. CÀ PHÊ RANG XAY",
+                  "code": "300",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": true
                 },
                 {
-                  "text": "16. Cà phê rang xay Trung Nguyên",
-                  "code": "16",
+                  "text": "17. Cà phê rang xay Trung Nguyên",
+                  "code": "17",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -3467,6 +3610,14 @@
               "readonly": false,
               "answers": [
                 {
+                  "text": "100. NƯỚC TĂNG LỰC",
+                  "code": "100",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": true
+                },
+                {
                   "text": "1. Nước tăng lực Number 1",
                   "code": "1",
                   "media": "",
@@ -3531,6 +3682,14 @@
                   "is_header": false
                 },
                 {
+                  "text": "200. CÀ PHÊ UỐNG LIỀN",
+                  "code": "200",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": true
+                },
+                {
                   "text": "9. Cà phê uống liền Birdy",
                   "code": "9",
                   "media": "",
@@ -3555,7 +3714,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "12. Cà phê hòa tan 3 trong 1 Nescafé – dạng hộp 20 gói",
+                  "text": "12. Cà phê uống liền Café Phố",
                   "code": "12",
                   "media": "",
                   "is_other": false,
@@ -3563,15 +3722,39 @@
                   "is_header": false
                 },
                 {
-                  "text": "16. Cà phê rang xay Trung Nguyên",
-                  "code": "16",
+                  "text": "300. CÀ PHÊ HÒA TAN 3 IN 1",
+                  "code": "300",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": true
+                },
+                {
+                  "text": "13. Cà phê hòa tan 3 trong 1 Nescafé – dạng hộp 20 gói",
+                  "code": "13",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "98.",
+                  "text": "400. CÀ PHÊ RANG XAY",
+                  "code": "400",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": true
+                },
+                {
+                  "text": "17. Cà phê rang xay Trung Nguyên",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. .",
                   "code": "98",
                   "media": "",
                   "is_other": false,
@@ -3593,7 +3776,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "AnswerVisible(CurrentQuestion(),[98])\nif(Contains(S5a,[1])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5,6,7,8],true,false)};\nif(Contains(S5b,[1])){AnswerVisible(CurrentQuestion(),[9,10,11,12,16],true,false)};",
+                "on_enter": "AnswerVisible(CurrentQuestion(),[98])\nif(Contains(S5a,[1])){AnswerVisible(CurrentQuestion(),[100,1,2,3,4,5,6,7,8],true,false)};\nif(Contains(S5b,[1])){AnswerVisible(CurrentQuestion(),[200,9,10,11,12,300,13,400,17],true,false)};",
                 "on_next": "FilterLoopByAnswer(ChapterB6,B5);",
                 "rules": []
               },
@@ -3692,7 +3875,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "var a=\"thùng\";\nif(LoopIndex()==12){a=\"hộp\"};\nif(LoopIndex()==16){a=\"kg\"};\nSetQuestionText(CurrentQuestion(),[a,LoopName()]);",
+                    "on_enter": "var a=\"thùng\";\nif(LoopIndex()==13){a=\"hộp\"};\nif(LoopIndex()==17){a=\"kg\"};\nSetQuestionText(CurrentQuestion(),[a,LoopName()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -3723,7 +3906,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "var a=\"thùng\";\nvar b=\"\";\nif(LoopIndex()==12){a=\"hộp\";b=\"PVV LƯU Ý: NẾU CỬA HÀNG CÓ BÁN NHIỀU LOẠI NESCAFE 3 TRONG 1 (ĐẬM ĐÀ/ ĐẬM VỪA/ CÀ PHÊ SỮA ĐÁ) THÌ HỎI CHO DẠNG NÀO NHẬP NHIỀU NHẤT.\"};\nif(LoopIndex()==16){a=\"kg\"};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
+                    "on_enter": "var a=\"thùng\";\nvar b=\"\";\nif(LoopIndex()==13){a=\"hộp\";b=\"PVV LƯU Ý: NẾU CỬA HÀNG CÓ BÁN NHIỀU LOẠI NESCAFE 3 TRONG 1 (ĐẬM ĐÀ/ ĐẬM VỪA/ CÀ PHÊ SỮA ĐÁ) THÌ HỎI CHO DẠNG NÀO NHẬP NHIỀU NHẤT.\"};\nif(LoopIndex()==17){a=\"kg\"};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -3852,7 +4035,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(S5a,[2])){QuestionHide()};\nvar a1=0;\nvar a2=0;\nvar a3=0;\nvar a4=0;\nvar a5=0;\nvar a6=0;\nvar a7=0;\nvar a8=0;\nif(Answered(B6a_1)){a1=Answer(B6a_1)};\nif(Answered(B6a_2)){a2=Answer(B6a_2)};\nif(Answered(B6a_3)){a3=Answer(B6a_3)};\nif(Answered(B6a_4)){a4=Answer(B6a_4)};\nif(Answered(B6a_5)){a5=Answer(B6a_5)};\nif(Answered(B6a_6)){a6=Answer(B6a_6)};\nif(Answered(B6a_7)){a7=Answer(B6a_7)};\nif(Answered(B6a_8)){a8=Answer(B6a_8)};\nif(!((a1==999)||(a2==999)||(a3==999)||(a4==999)||(a5==999)||(a6==999)||(a7==999)||(a8==999))){QuestionHide()};",
+                    "on_enter": "if(Contains(S5a,[2])){QuestionHide()};\nif(!((Answer(B6a_1)==999)||(Answer(B6a_2)==999)||(Answer(B6a_3)==999)||(Answer(B6a_4)==999)||(Answer(B6a_5)==999)||(Answer(B6a_6)==999)||(Answer(B6a_7)==999)||(Answer(B6a_8)==999))){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -3884,7 +4067,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(S5b,[2])){QuestionHide()};\nvar a9=0;\nvar a10=0;\nvar a11=0;\nvar a12=0;\nvar a16=0;\nif(Answered(B6a_9)){a9=Answer(B6a_9)};\nif(Answered(B6a_10)){a10=Answer(B6a_10)};\nif(Answered(B6a_11)){a11=Answer(B6a_11)};\nif(Answered(B6a_12)){a12=Answer(B6a_12)};\nif(Answered(B6a_16)){a16=Answer(B6a_16)};\nif(!((a9==999)||(a10==999)||(a11==999)||(a12==999)||(a16==999))){QuestionHide()};",
+                    "on_enter": "if(Contains(S5b,[2])){QuestionHide()};\nif(!((Answer(B6a_9)==999)||(Answer(B6a_10)==999)||(Answer(B6a_11)==999)||(Answer(B6a_12)==999)||(Answer(B6a_13)==999)||(Answer(B6a_17)==999))){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -4061,7 +4244,7 @@
                   "form": {}
                 },
                 {
-                  "id": "B11a",
+                  "id": "B11",
                   "type": "SINGLE",
                   "text": "PVV chụp hình tủ mát/ sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp hình trưng bày sản phẩm nếu có.",
                   "note": "",
@@ -4070,22 +4253,22 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. CÓ THỂ CHỤP",
+                      "text": "0. CÓ THỂ CHỤP",
+                      "code": "0",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "1. KHÔNG CÓ CẢ TỦ MÁT/ SẢN PHẨM TRƯNG BÀY.",
                       "code": "1",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "2. KHÔNG CÓ CẢ TỦ MÁT/ SẢN PHẨM TRƯNG BÀY.",
+                      "text": "2. ĐÁP VIÊN TỪ CHỐI CHO CHỤP HÌNH.",
                       "code": "2",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "3. ĐÁP VIÊN TỪ CHỐI CHO CHỤP HÌNH.",
-                      "code": "3",
                       "media": "",
                       "is_other": false,
                       "is_header": false
@@ -4114,7 +4297,7 @@
                   "form": {}
                 },
                 {
-                  "id": "B11b",
+                  "id": "B11a",
                   "type": "MEDIA",
                   "text": "PVV chụp hình tủ mát/ sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp hình trưng bày sản phẩm nếu có.",
                   "note": "",
@@ -4136,7 +4319,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B11a,[2,3])){QuestionHide()};",
+                    "on_enter": "if(Contains(B11,[2,3])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -4411,7 +4594,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2])))){SetAnswer(CurrentQuestion(),[1])};\nif(!((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2]))))){SetAnswer(CurrentQuestion(),[2])};",
+                "on_enter": "var a=2;\nif((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&(Contains(S5a,[1])||Contains(S5b,[1]))&&(!Contains(A0a,[5]))){a=1};\nSetAnswer(CurrentQuestion(),[a])",
                 "on_next": "",
                 "rules": []
               },
@@ -4455,6 +4638,13 @@
                   "media": "",
                   "is_other": false,
                   "is_header": false
+                },
+                {
+                  "text": "5. <blue>Tạp hóa hiện đại độc lập</blue>",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
                 }
               ],
               "topics": [],
@@ -4471,7 +4661,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(Contains(P5,[1])&&Contains(S8,[1])){SetAnswer(CurrentQuestion(),[1])};\nif(Contains(P5,[1])&&Contains(S8,[2])){SetAnswer(CurrentQuestion(),[Answer(A0a)])};\nif(Contains(P5,[2])&&Contains(A0b,[1])){SetAnswer(CurrentQuestion(),[1])};\nif(Contains(P5,[2])&&Contains(A0b,[2])){SetAnswer(CurrentQuestion(),[Answer(A0a)])};",
+                "on_enter": "if(Contains(P5,[1])&&Contains(S8,[1])){SetAnswer(CurrentQuestion(),[1])};\nif(Contains(P5,[1])&&Contains(S8,[2])){SetAnswer(CurrentQuestion(),[Answer(A0a)])};\nif(Contains(P5,[2])&&Contains(A0b,[1])){SetAnswer(CurrentQuestion(),[1])};\nif(Contains(P5,[2])&&(Contains(A0b,[2])||(Contains(A0a,[5])))){SetAnswer(CurrentQuestion(),[Answer(A0a)])};",
                 "on_next": "",
                 "rules": []
               },
