@@ -854,7 +854,7 @@
             {
               "id": "A2a",
               "type": "MULTI",
-              "text": "PVV quan sát menu/ bảng giá và ghi nhận quán có bán những loại cà phê nào sau đây?",
+              "text": "PVV quan sát menu/ bảng giá/quầy pha chế/… và ghi nhận quán có bán những loại cà phê nào sau đây?",
               "note": "",
               "media": "",
               "record": false,
@@ -885,7 +885,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "99. Không thấy menu và bảng giá",
+                  "text": "99. Không biết/không xác định",
                   "code": "99",
                   "media": "",
                   "is_other": false,
@@ -911,9 +911,9 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(S1,[1])&&(!Contains(CurrentQuestion(),[1,2]))",
+                    "condition": "Contains(S1,[1])&&Contains(A2a,[98])",
                     "action": "Hard",
-                    "message": "CODE 1 ĐƯỢC CHỌN Ở S1 THÌ PHẢI CÓ ÍT NHẤT 1 TRONG 2 CODE 1/2 ĐƯỢC CHỌN Ở A2a",
+                    "message": "CODE 1 ĐƯỢC CHỌN Ở S1 THÌ KHÔNG ĐƯỢC CHỌN CODE 98 Ở A2a",
                     "goto": ""
                   }
                 ]
@@ -1364,7 +1364,7 @@
                 },
                 {
                   "text": "13. Không Độ",
-                  "code": "13",
+                  "code": "36",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1372,7 +1372,7 @@
                 },
                 {
                   "text": "14. TEA+Plus",
-                  "code": "14",
+                  "code": "37",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1380,7 +1380,7 @@
                 },
                 {
                   "text": "15. C2",
-                  "code": "15",
+                  "code": "48",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1579,7 +1579,7 @@
                     },
                     {
                       "text": "13. Không Độ",
-                      "code": "13",
+                      "code": "36",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1587,7 +1587,7 @@
                     },
                     {
                       "text": "14. TEA+Plus",
-                      "code": "14",
+                      "code": "37",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1595,7 +1595,7 @@
                     },
                     {
                       "text": "15. C2",
-                      "code": "15",
+                      "code": "48",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1624,7 +1624,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "FilterAnswerByAnswer(A3b,A3a);\nAnswerVisible(CurrentQuestion(),[98],true,false);\nif(Contains(A3a,[1,2,3,4,5,6,7,8,971])){AnswerVisible(CurrentQuestion(),[100],true,false)};\nif(Contains(A3a,[9,10,11,12,972])){AnswerVisible(CurrentQuestion(),[200],true,false)};\nif(Contains(A3a,[13,14,15])){AnswerVisible(CurrentQuestion(),[300],true,false)};",
+                    "on_enter": "FilterAnswerByAnswer(A3b,A3a);\nAnswerVisible(CurrentQuestion(),[98],true,false);\nif(Contains(A3a,[1,2,3,4,5,6,7,8,971])){AnswerVisible(CurrentQuestion(),[100],true,false)};\nif(Contains(A3a,[9,10,11,12,972])){AnswerVisible(CurrentQuestion(),[200],true,false)};\nif(Contains(A3a,[36,37,48])){AnswerVisible(CurrentQuestion(),[300],true,false)};",
                     "on_next": "",
                     "rules": []
                   },
@@ -1779,7 +1779,7 @@
                     },
                     {
                       "text": "13. Không Độ",
-                      "code": "13",
+                      "code": "36",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1787,7 +1787,7 @@
                     },
                     {
                       "text": "14. TEA+Plus",
-                      "code": "14",
+                      "code": "37",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1795,7 +1795,7 @@
                     },
                     {
                       "text": "15. C2",
-                      "code": "15",
+                      "code": "48",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1824,7 +1824,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(A1a,[98])){QuestionHide()};\nFilterAnswerByAnswer(A3c,A3a);\nAnswerVisible(CurrentQuestion(),[98],true,false);\nif(Contains(A3a,[1,2,3,4,5,6,7,8,971])){AnswerVisible(CurrentQuestion(),[100],true,false)};\nif(Contains(A3a,[9,10,11,12,972])){AnswerVisible(CurrentQuestion(),[200],true,false)};\nif(Contains(A3a,[13,14,15])){AnswerVisible(CurrentQuestion(),[300],true,false)};",
+                    "on_enter": "if(Contains(A1a,[98])){QuestionHide()};\nFilterAnswerByAnswer(A3c,A3a);\nAnswerVisible(CurrentQuestion(),[98],true,false);\nif(Contains(A3a,[1,2,3,4,5,6,7,8,971])){AnswerVisible(CurrentQuestion(),[100],true,false)};\nif(Contains(A3a,[9,10,11,12,972])){AnswerVisible(CurrentQuestion(),[200],true,false)};\nif(Contains(A3a,[36,37,48])){AnswerVisible(CurrentQuestion(),[300],true,false)};",
                     "on_next": "",
                     "rules": []
                   },
@@ -1979,7 +1979,7 @@
                     },
                     {
                       "text": "13. Không Độ",
-                      "code": "13",
+                      "code": "36",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1987,7 +1987,7 @@
                     },
                     {
                       "text": "14. TEA+Plus",
-                      "code": "14",
+                      "code": "37",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -1995,7 +1995,7 @@
                     },
                     {
                       "text": "15. C2",
-                      "code": "15",
+                      "code": "48",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -2024,7 +2024,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(A1c,[98])){QuestionHide()};\nFilterAnswerByAnswer(A3d,A3a);\nAnswerVisible(CurrentQuestion(),[98],true,false);\nif(Contains(A3a,[1,2,3,4,5,6,7,8,971])){AnswerVisible(CurrentQuestion(),[100],true,false)};\nif(Contains(A3a,[9,10,11,12,972])){AnswerVisible(CurrentQuestion(),[200],true,false)};\nif(Contains(A3a,[13,14,15])){AnswerVisible(CurrentQuestion(),[300],true,false)};",
+                    "on_enter": "if(Contains(A1c,[98])){QuestionHide()};\nFilterAnswerByAnswer(A3d,A3a);\nAnswerVisible(CurrentQuestion(),[98],true,false);\nif(Contains(A3a,[1,2,3,4,5,6,7,8,971])){AnswerVisible(CurrentQuestion(),[100],true,false)};\nif(Contains(A3a,[9,10,11,12,972])){AnswerVisible(CurrentQuestion(),[200],true,false)};\nif(Contains(A3a,[36,37,48])){AnswerVisible(CurrentQuestion(),[300],true,false)};",
                     "on_next": "",
                     "rules": []
                   },
@@ -2185,7 +2185,7 @@
                       {
                         "topic": "Không Độ",
                         "before": [],
-                        "code": 13,
+                        "code": 36,
                         "after": [
                           "đồng"
                         ]
@@ -2193,7 +2193,7 @@
                       {
                         "topic": "TEA+Plus",
                         "before": [],
-                        "code": 14,
+                        "code": 37,
                         "after": [
                           "đồng"
                         ]
@@ -2201,7 +2201,7 @@
                       {
                         "topic": "C2",
                         "before": [],
-                        "code": 15,
+                        "code": 48,
                         "after": [
                           "đồng"
                         ]
@@ -2363,7 +2363,7 @@
                       {
                         "topic": "Không Độ",
                         "before": [],
-                        "code": 13,
+                        "code": 36,
                         "after": [
                           "thùng"
                         ]
@@ -2371,7 +2371,7 @@
                       {
                         "topic": "TEA+Plus",
                         "before": [],
-                        "code": 14,
+                        "code": 37,
                         "after": [
                           "thùng"
                         ]
@@ -2379,7 +2379,7 @@
                       {
                         "topic": "C2",
                         "before": [],
-                        "code": 15,
+                        "code": 48,
                         "after": [
                           "thùng"
                         ]
@@ -2526,7 +2526,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "300. TRÀ ĐÓNG CHAI",
+                      "text": "300. CÀ PHÊ RANG XAY",
                       "code": "300",
                       "media": "",
                       "is_other": false,
@@ -2534,47 +2534,7 @@
                       "is_header": true
                     },
                     {
-                      "text": "13. Không Độ",
-                      "code": "13",
-                      "media": "",
-                      "is_other": false,
-                      "is_exclusive": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "14. TEA+Plus",
-                      "code": "14",
-                      "media": "",
-                      "is_other": false,
-                      "is_exclusive": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "15. C2",
-                      "code": "15",
-                      "media": "",
-                      "is_other": false,
-                      "is_exclusive": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "400. CÀ PHÊ RANG XAY",
-                      "code": "400",
-                      "media": "",
-                      "is_other": false,
-                      "is_exclusive": false,
-                      "is_header": true
-                    },
-                    {
-                      "text": "16. Trung Nguyên",
-                      "code": "16",
-                      "media": "",
-                      "is_other": false,
-                      "is_exclusive": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "17. Vinacafe",
+                      "text": "17. Trung Nguyên",
                       "code": "17",
                       "media": "",
                       "is_other": false,
@@ -2582,7 +2542,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "18. Arocka Coffee",
+                      "text": "18. Vinacafe",
                       "code": "18",
                       "media": "",
                       "is_other": false,
@@ -2590,7 +2550,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "19. Laven Coffee",
+                      "text": "19. Arocka Coffee",
                       "code": "19",
                       "media": "",
                       "is_other": false,
@@ -2598,7 +2558,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "20. Lyon Coffee",
+                      "text": "20. Laven Coffee",
                       "code": "20",
                       "media": "",
                       "is_other": false,
@@ -2606,7 +2566,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "21. Trần Quang",
+                      "text": "21. Lyon Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
@@ -2614,7 +2574,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "22. Mê Trang",
+                      "text": "22. Trần Quang",
                       "code": "22",
                       "media": "",
                       "is_other": false,
@@ -2622,8 +2582,48 @@
                       "is_header": false
                     },
                     {
-                      "text": "23. K COFFEE",
+                      "text": "23. Mê Trang",
                       "code": "23",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "24. K COFFEE",
+                      "code": "24",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "400. TRÀ ĐÓNG CHAI",
+                      "code": "400",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": true
+                    },
+                    {
+                      "text": "36. Không Độ",
+                      "code": "36",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "37. TEA+Plus",
+                      "code": "37",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "48. C2",
+                      "code": "48",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -2638,16 +2638,16 @@
                       "is_header": true
                     },
                     {
-                      "text": "24. Coca-Cola",
-                      "code": "24",
+                      "text": "61. Coca-Cola",
+                      "code": "61",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
                     },
                     {
-                      "text": "25. Pepsi",
-                      "code": "25",
+                      "text": "62. Pepsi",
+                      "code": "62",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -2754,12 +2754,6 @@
                       "is_exclusive": false
                     },
                     {
-                      "text": "Tủ lạnh/ tủ mát",
-                      "code": "11",
-                      "is_other": false,
-                      "is_exclusive": false
-                    },
-                    {
                       "text": "Xô đá",
                       "code": "12",
                       "is_other": false,
@@ -2767,7 +2761,7 @@
                     },
                     {
                       "text": "Kệ trưng bày",
-                      "code": "13",
+                      "code": "19",
                       "is_other": false,
                       "is_exclusive": false
                     },
@@ -2840,68 +2834,68 @@
                       "is_other": false
                     },
                     {
-                      "text": "13. Không Độ",
-                      "code": "13",
-                      "is_other": false
-                    },
-                    {
-                      "text": "14. TEA+Plus",
-                      "code": "14",
-                      "is_other": false
-                    },
-                    {
-                      "text": "15. C2",
-                      "code": "15",
-                      "is_other": false
-                    },
-                    {
-                      "text": "16. Trung Nguyên",
-                      "code": "16",
-                      "is_other": false
-                    },
-                    {
-                      "text": "17. Vinacafe",
+                      "text": "17. Trung Nguyên",
                       "code": "17",
                       "is_other": false
                     },
                     {
-                      "text": "18. Arocka Coffee",
+                      "text": "18. Vinacafe",
                       "code": "18",
                       "is_other": false
                     },
                     {
-                      "text": "19. Laven Coffee",
+                      "text": "19. Arocka Coffee",
                       "code": "19",
                       "is_other": false
                     },
                     {
-                      "text": "20. Lyon Coffee",
+                      "text": "20. Laven Coffee",
                       "code": "20",
                       "is_other": false
                     },
                     {
-                      "text": "21. Trần Quang",
+                      "text": "21. Lyon Coffee",
                       "code": "21",
                       "is_other": false
                     },
                     {
-                      "text": "22. Mê Trang",
+                      "text": "22. Trần Quang",
                       "code": "22",
                       "is_other": false
                     },
                     {
-                      "text": "23. K COFFEE",
+                      "text": "23. Mê Trang",
                       "code": "23",
                       "is_other": false
                     },
                     {
-                      "text": "24. Coca-Cola",
+                      "text": "24. K COFFEE",
                       "code": "24",
                       "is_other": false
                     },
                     {
-                      "text": "25. Pepsi",
-                      "code": "25",
+                      "text": "36. Không Độ",
+                      "code": "36",
+                      "is_other": false
+                    },
+                    {
+                      "text": "37. TEA+Plus",
+                      "code": "37",
+                      "is_other": false
+                    },
+                    {
+                      "text": "48. C2",
+                      "code": "48",
+                      "is_other": false
+                    },
+                    {
+                      "text": "61. Coca-Cola",
+                      "code": "61",
+                      "is_other": false
+                    },
+                    {
+                      "text": "62. Pepsi",
+                      "code": "62",
                       "is_other": false
                     }
                   ],
@@ -3941,21 +3935,21 @@
                 },
                 {
                   "text": "13. Không Độ",
-                  "code": "13",
+                  "code": "36",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
                   "text": "14. TEA+Plus",
-                  "code": "14",
+                  "code": "37",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
                   "text": "15. C2",
-                  "code": "15",
+                  "code": "48",
                   "media": "",
                   "is_other": false,
                   "is_header": false
@@ -3969,14 +3963,14 @@
                 },
                 {
                   "text": "24. Coca-Cola",
-                  "code": "24",
+                  "code": "61",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
                   "text": "25. Pepsi",
-                  "code": "25",
+                  "code": "62",
                   "media": "",
                   "is_other": false,
                   "is_header": false
@@ -4036,71 +4030,71 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "16. Trung Nguyên",
-                      "code": "16",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "17. Vinacafe",
+                      "text": "17. Trung Nguyên",
                       "code": "17",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "18. Arocka Coffee",
+                      "text": "18. Vinacafe",
                       "code": "18",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "19. Laven Coffee",
+                      "text": "19. Arocka Coffee",
                       "code": "19",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "20. Lyon Coffee",
+                      "text": "20. Laven Coffee",
                       "code": "20",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "21. Trần Quang",
+                      "text": "21. Lyon Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "22. Mê Trang",
+                      "text": "22. Trần Quang",
                       "code": "22",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "23. K COFFEE",
+                      "text": "23. Mê Trang",
                       "code": "23",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "24. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                      "text": "24. K COFFEE",
                       "code": "24",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "25. Cà phê quán tự rang",
+                      "text": "25. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
                       "code": "25",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    },
+                    {
+                      "text": "26. Cà phê quán tự rang",
+                      "code": "26",
                       "media": "",
                       "is_other": false,
                       "is_header": false
@@ -4145,71 +4139,71 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "16. Trung Nguyên",
-                      "code": "16",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "17. Vinacafe",
+                      "text": "17. Trung Nguyên",
                       "code": "17",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "18. Arocka Coffee",
+                      "text": "18. Vinacafe",
                       "code": "18",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "19. Laven Coffee",
+                      "text": "19. Arocka Coffee",
                       "code": "19",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "20. Lyon Coffee",
+                      "text": "20. Laven Coffee",
                       "code": "20",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "21. Trần Quang",
+                      "text": "21. Lyon Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "22. Mê Trang",
+                      "text": "22. Trần Quang",
                       "code": "22",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "23. K COFFEE",
+                      "text": "23. Mê Trang",
                       "code": "23",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "24. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                      "text": "24. K COFFEE",
                       "code": "24",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "25. Cà phê quán tự rang",
+                      "text": "25. Cà phê của cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
                       "code": "25",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    },
+                    {
+                      "text": "26. Cà phê quán tự rang",
+                      "code": "26",
                       "media": "",
                       "is_other": false,
                       "is_header": false
@@ -4226,7 +4220,7 @@
                       "code": "98",
                       "media": "",
                       "is_other": false,
-                      "is_header": false
+                      "is_header": true
                     }
                   ],
                   "topics": [],
@@ -4291,7 +4285,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B3a,[25])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
+                    "on_enter": "if(Contains(B3a,[26])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -4322,7 +4316,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B3a,[25])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
+                    "on_enter": "if(Contains(B3a,[26])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -4353,7 +4347,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B3a,[25])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
+                    "on_enter": "if(Contains(B3a,[26])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -4448,7 +4442,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B3a,[25])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
+                    "on_enter": "if(Contains(B3a,[26])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -4536,7 +4530,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B3a,[25])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);\nAnswerVisible(CurrentQuestion(),[1,2,3,4,5,6,7,8]);\nif(Contains(B3f,[8])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5,6,7]);}",
+                    "on_enter": "if(Contains(B3a,[26])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);\nAnswerVisible(CurrentQuestion(),[1,2,3,4,5,6,7,8]);\nif(Contains(B3f,[8])){AnswerVisible(CurrentQuestion(),[1,2,3,4,5,6,7]);}",
                     "on_next": "",
                     "rules": []
                   },
@@ -4616,7 +4610,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B3a,[25])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
+                    "on_enter": "if(Contains(B3a,[26])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -5032,7 +5026,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(!((Answer(B5b_1)==999)||(Answer(B5b_2)==999)||(Answer(B5b_3)==999)||(Answer(B5b_4)==999)||(Answer(B5b_5)==999)||(Answer(B5b_6)==999)||(Answer(B5b_7)==999)||(Answer(B5b_8)==999)||(Answer(B5b_9)==999)||(Answer(B5b_10)==999)||(Answer(B5b_11)==999)||(Answer(B5b_12)==999))){QuestionHide()};",
+                    "on_enter": "if(!((((Answer(B5b_1)==999)||(Answer(B5b_2)==999)||(Answer(B5b_3)==999)||(Answer(B5b_4)==999)||(Answer(B5b_5)==999)||(Answer(B5b_6)==999)||(Answer(B5b_7)==999)||(Answer(B5b_8)==999)||(Answer(B5b_9)==999)||(Answer(B5b_10)==999)||(Answer(B5b_11)==999)||(Answer(B5b_12)==999))||Contains(B5a,[98]))&&(!Contains(S5b,[2])))){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -5228,15 +5222,7 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "16. Trung Nguyên",
-                      "code": "16",
-                      "media": "",
-                      "is_other": false,
-                      "is_exclusive": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "17. Vinacafe",
+                      "text": "17. Trung Nguyên",
                       "code": "17",
                       "media": "",
                       "is_other": false,
@@ -5244,7 +5230,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "18. Arocka Coffee",
+                      "text": "18. Vinacafe",
                       "code": "18",
                       "media": "",
                       "is_other": false,
@@ -5252,7 +5238,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "19. Laven Coffee",
+                      "text": "19. Arocka Coffee",
                       "code": "19",
                       "media": "",
                       "is_other": false,
@@ -5260,7 +5246,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "20. Lyon Coffee",
+                      "text": "20. Laven Coffee",
                       "code": "20",
                       "media": "",
                       "is_other": false,
@@ -5268,7 +5254,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "21. Trần Quang",
+                      "text": "21. Lyon Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
@@ -5276,7 +5262,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "22. Mê Trang",
+                      "text": "22. Trần Quang",
                       "code": "22",
                       "media": "",
                       "is_other": false,
@@ -5284,7 +5270,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "23. K COFFEE",
+                      "text": "23. Mê Trang",
                       "code": "23",
                       "media": "",
                       "is_other": false,
@@ -5292,10 +5278,18 @@
                       "is_header": false
                     },
                     {
-                      "text": "24. Cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                      "text": "24. K COFFEE",
                       "code": "24",
                       "media": "",
                       "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "25. Cơ sở/xưởng rang xay (ghi rõ nhãn hiệu nếu có:….…..)",
+                      "code": "25",
+                      "media": "",
+                      "is_other": true,
                       "is_exclusive": false,
                       "is_header": false
                     },
@@ -5339,6 +5333,14 @@
                   "record": false,
                   "readonly": false,
                   "answers": [
+                    {
+                      "text": "100. NƯỚC TĂNG LỰC",
+                      "code": "100",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": true
+                    },
                     {
                       "text": "1. Number 1",
                       "code": "1",
@@ -5404,40 +5406,56 @@
                       "is_header": false
                     },
                     {
-                      "text": "13. Không Độ",
-                      "code": "13",
+                      "text": "200. TRÀ ĐÓNG CHAI",
+                      "code": "200",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": true
+                    },
+                    {
+                      "text": "36. Không Độ",
+                      "code": "36",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
                     },
                     {
-                      "text": "14. TEA+Plus",
-                      "code": "14",
+                      "text": "37. TEA+Plus",
+                      "code": "37",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
                     },
                     {
-                      "text": "15. C2",
-                      "code": "15",
+                      "text": "48. C2",
+                      "code": "48",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
                     },
                     {
-                      "text": "24. Coca-Cola",
-                      "code": "24",
+                      "text": "300. NƯỚC NGỌT CÓ GA",
+                      "code": "300",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": true
+                    },
+                    {
+                      "text": "61. Coca-Cola",
+                      "code": "61",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
                       "is_header": false
                     },
                     {
-                      "text": "25. Pepsi",
-                      "code": "25",
+                      "text": "62. Pepsi",
+                      "code": "62",
                       "media": "",
                       "is_other": false,
                       "is_exclusive": false,
@@ -5475,29 +5493,300 @@
                   "form": {}
                 },
                 {
-                  "id": "B10",
+                  "id": "B10a",
                   "type": "SINGLE",
-                  "text": "Bên cho cửa hàng của Bạn trả chậm khi nhập hàng <blue>nước tăng lực</blue> là ai?",
-                  "note": "",
+                  "text": "Quán của Bạn chủ yếu đặt hàng <blue>cà phê rang xay</blue> như thế nào?",
+                  "note": "SHOW SCREEN",
                   "media": "",
                   "record": false,
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. Bên phân phối",
+                      "text": "1. Nhân viên bán hàng của nhãn hàng chủ động liên hệ để lên đơn và giao hàng",
                       "code": "1",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "2. Nhân viên bán hàng của nhãn hàng/nhà sản xuất",
+                      "text": "2. Tôi chủ động gọi điện/ nhắn tin để đặt hàng",
                       "code": "2",
                       "media": "",
                       "is_other": false,
                       "is_header": false
+                    },
+                    {
+                      "text": "3. Tôi đến tận nơi bán để mua và vận chuyển về",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Tôi đặt hàng qua app",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (ghi rõ: ……)",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
                     }
                   ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(B3g,[8])){SetAnswer(CurrentQuestion(),[3])};\nif(Contains(S5a,[2])||Contains(B3g,[8])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B10b",
+                  "type": "SINGLE",
+                  "text": "Quán của Bạn chủ yếu đặt hàng <blue>đồ uống đóng chai/lon không cồn</blue> như thế nào?",
+                  "note": "SHOW SCREEN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Nhân viên bán hàng của nhãn hàng chủ động liên hệ để lên đơn và giao hàng",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Tôi chủ động gọi điện/ nhắn tin để đặt hàng",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Tôi đến tận nơi bán để mua và vận chuyển về",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Tôi đặt hàng qua app",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (ghi rõ: ……)",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(S5b,[2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B11a",
+                  "type": "SINGLE",
+                  "text": "Quán của Bạn khi nhập hàng <blue>cà phê rang xay</blue> thì phương thức thanh toán chủ yếu là gì?",
+                  "note": "SHOW SCREEN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Trả tiền khi nhận hàng",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Nhập hàng dạng ký gửi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Nhận hàng thanh toán sau (trả chậm/ gối đầu)",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (ghi rõ:………….)",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(S5a,[2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B11b",
+                  "type": "SINGLE",
+                  "text": "Quán của Bạn khi nhập hàng <blue>đồ uống đóng chai/lon không cồn</blue> thì phương thức thanh toán chủ yếu là gì?",
+                  "note": "SHOW SCREEN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Trả tiền khi nhận hàng",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Nhập hàng dạng ký gửi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Nhận hàng thanh toán sau (trả chậm/ gối đầu)",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (ghi rõ:………….)",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(S5b,[2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B12a",
+                  "type": "NUMBER",
+                  "text": "Quán của bạn khi nhập hàng <blue>cà phê rang xay</blue> được trả chậm bao nhiêu ngày?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "Ngày",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!(Contains(B11a,[3]))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B12b",
+                  "type": "NUMBER",
+                  "text": "Số tiền tối đa quán của Bạn được <blue>trả chậm</blue> khi nhập hàng <blue>cà phê rang xay</blue> là bao nhiêu?\nNếu không có/ không biết hạn mức tối đa thì nhập code 999",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
                   "topics": [],
                   "min": "1",
                   "max": "999999999",
@@ -5509,10 +5798,11 @@
                   "realcam": false,
                   "options": {
                     "answer_random": false,
+                    "topic_random": false,
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
+                    "on_enter": "if(!(Contains(B11a,[3]))){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -5521,39 +5811,350 @@
                   "form": {}
                 },
                 {
-                  "id": "B11a",
-                  "type": "SINGLE",
-                  "text": "PVV chụp hình tủ mát/ sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp hình trưng bày sản phẩm nếu có.",
-                  "note": "",
+                  "id": "B12c",
+                  "type": "MULTI",
+                  "text": "Bên cho quán của Bạn trả chậm khi nhập hàng <blue>cà phê rang xay</blue> là ai?",
+                  "note": "SHOW SCREEN",
                   "media": "",
                   "record": false,
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. CÓ THỂ CHỤP",
+                      "text": "1. Bên phân phối",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Nhân viên bán hàng của nhãn hàng/nhà sản xuất",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!(Contains(B11a,[3]))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B13a",
+                  "type": "NUMBER",
+                  "text": "Quán của bạn khi nhập hàng <blue>đồ uống đóng chai/lon không cồn</blue> được trả chậm bao nhiêu ngày?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "Ngày",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!(Contains(B11b,[3]))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B13b",
+                  "type": "NUMBER",
+                  "text": "Số tiền tối đa quán của Bạn được <blue>trả chậm</blue> khi nhập hàng <blue>đồ uống đóng chai/lon không cồn</blue> là bao nhiêu?\nNếu không có/ không biết hạn mức tối đa thì nhập code 999",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!(Contains(B11b,[3]))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B13c",
+                  "type": "MULTI",
+                  "text": "Bên cho quán của Bạn trả chậm khi nhập hàng <blue>đồ uống đóng chai/lon không cồn</blue> là ai?",
+                  "note": "SHOW SCREEN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Bên phân phối",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Nhân viên bán hàng của nhãn hàng/nhà sản xuất",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!(Contains(B11b,[3]))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B14a",
+                  "type": "NUMBER",
+                  "text": "Quán của Bạn có bao nhiêu bàn? ",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "Bàn",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B14b",
+                  "type": "NUMBER",
+                  "text": "Quán của Bạn có bao nhiêu chỗ ngồi?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "Chỗ ngồi",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B14c",
+                  "type": "NUMBER",
+                  "text": "Quán của Bạn có bao nhiêu nhân viên? ",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "Nhân viên",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B15",
+                  "type": "NUMBER_GRID",
+                  "text": "Quán của Bạn thường mở bán từ mấy giờ đến mấy giờ?  \nPVV lưu ý: nhập giờ dạng 24 giờ. Ví dụ 2 giờ chiều thì nhập 14",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "24",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "AnswerChoice(CurrentQuestion(),2)<AnswerChoice(CurrentQuestion(),1)",
+                        "action": "Hard",
+                        "message": "Giờ đóng cửa phải lớn hơn giờ mở bán",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "",
+                      "before": [],
+                      "code": "",
+                      "after": [
+                        ""
+                      ]
+                    },
+                    "rows": [
+                      {
+                        "topic": "Giờ mở bán",
+                        "before": [],
+                        "code": 1,
+                        "after": [
+                          "Giờ"
+                        ]
+                      },
+                      {
+                        "topic": "Giờ đóng cửa",
+                        "before": [],
+                        "code": 2,
+                        "after": [
+                          "Giờ"
+                        ]
+                      }
+                    ]
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "B16a",
+                  "type": "SINGLE",
+                  "text": "Quán của bạn có bán mang đi không?",
+                  "note": "SHOW SCREEN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Có",
                       "code": "1",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "2. KHÔNG CÓ CẢ TỦ MÁT/ SẢN PHẨM TRƯNG BÀY.",
+                      "text": "2. Không",
                       "code": "2",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "3. ĐÁP VIÊN TỪ CHỐI CHO CHỤP HÌNH.",
-                      "code": "3",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     }
                   ],
                   "topics": [],
-                  "min": "1",
-                  "max": "10",
+                  "min": "",
+                  "max": "",
                   "unit": "",
                   "display_columns": 1,
                   "no_answer": false,
@@ -5574,9 +6175,108 @@
                   "form": {}
                 },
                 {
-                  "id": "B11b",
+                  "id": "B16b",
+                  "type": "SINGLE",
+                  "text": "Quán của bạn có bán qua app (Shopeefood/ Grab Food/ Xanh SM Food/…) không?",
+                  "note": "SHOW SCREEN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Có",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B17",
+                  "type": "SINGLE",
+                  "text": "PVV xin chụp hình tủ mát/ sản phẩm trong thùng đá ướp lạnh/sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp thùng đá ướp lạnh, nếu không có cả tủ mát/ thùng đá thì chụp hình trưng bày sản phẩm nếu có.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. CÓ THỂ CHỤP HÌNH",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. KHÔNG CÓ CẢ TỦ MÁT/ THÙNG ĐÁ ƯỚP LẠNH/ SẢN PHẨM TRƯNG BÀY.",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. ĐÁP VIÊN TỪ CHỐI CHO CHỤP HÌNH.",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B17a",
                   "type": "MEDIA",
-                  "text": "PVV chụp hình tủ mát/ sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp hình trưng bày sản phẩm nếu có.",
+                  "text": "PVV xin chụp hình tủ mát/ sản phẩm trong thùng đá ướp lạnh/sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp thùng đá ướp lạnh, nếu không có cả tủ mát/ thùng đá thì chụp hình trưng bày sản phẩm nếu có.",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -5584,19 +6284,176 @@
                   "answers": [],
                   "topics": [],
                   "min": "1",
-                  "max": "5",
+                  "max": "10",
                   "unit": "",
                   "display_columns": 1,
                   "no_answer": false,
                   "integer_only": true,
                   "realtime": false,
-                  "realcam": true,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(B17,[2,3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B18",
+                  "type": "SINGLE",
+                  "text": "PVV xin chụp hình menu/ bảng giá – CHỈ CHỤP HÌNH PHẦN CÀ PHÊ VÀ THỨC UỐNG ĐÓNG CHAI/LON KHÔNG CỒN",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. CÓ THỂ CHỤP HÌNH",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. TỪ CHỐI CHO CHỤP HÌNH MENU/ BẢNG GIÁ",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
                   "options": {
                     "answer_random": false,
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B11a,[2,3])){QuestionHide()};",
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B18a",
+                  "type": "MEDIA",
+                  "text": "PVV xin chụp hình menu/ bảng giá – CHỈ CHỤP HÌNH PHẦN CÀ PHÊ VÀ THỨC UỐNG ĐÓNG CHAI/LON KHÔNG CỒN",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "10",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(B18,[2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B19",
+                  "type": "SINGLE",
+                  "text": "PVV xin chụp hình túi cà phê rang xay.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. CÓ THỂ CHỤP ẢNH",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. TỪ CHỐI CHO CHỤP HÌNH TÚI CÀ PHÊ RANG XAY",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(A2c,[3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "B19a",
+                  "type": "MEDIA",
+                  "text": "PVV xin chụp hình tủ mát/ sản phẩm trong thùng đá ướp lạnh/sản phẩm trưng bày.\nLưu ý: PVV ưu tiên chụp tủ mát, nếu không có tủ mát thì chụp thùng đá ướp lạnh, nếu không có cả tủ mát/ thùng đá thì chụp hình trưng bày sản phẩm nếu có.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "10",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(B19,[2])||Contains(A2c,[3])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
