@@ -62,7 +62,7 @@
             },
             {
               "id": "PVV",
-              "type": "SINGLE",
+              "type": "OPEN",
               "text": "Ghi nhận tên PVV",
               "note": "",
               "media": "",
@@ -214,7 +214,7 @@
             {
               "id": "A0b",
               "type": "SINGLE",
-              "text": "PVV dựa vào quan sát và ghi nhận hàng tạp hóa có bán sỉ các sản phẩm đồ uống không?",
+              "text": "PVV dựa vào quan sát và ghi nhận hàng tạp hóa có <blue>bán sỉ</blue> các <blue>sản phẩm đồ uống</blue> không?",
               "note": "",
               "media": "",
               "record": false,
@@ -267,7 +267,7 @@
             {
               "id": "HD1",
               "type": "EMPTY",
-              "text": "LỜI GIỚI THIỆU \n\nXin chào Bạn [PVV tùy vào đáp viên mà dùng cách xưng hô cho phù hợp], tôi tên là ………………………, là phỏng vấn viên của Alpha Research, công ty chuyên nghiệp về nghiên cứu thị trường tại Việt Nam. Chúng tôi hiện đang tiến hành một cuộc khảo sát tại các điểm bán về sản phẩm nước tăng lực và cà phê. Chúng tôi rất mong Bạn dành chút thời gian cho tôi thực hiện cuộc khảo sát này.",
+              "text": "LỜI GIỚI THIỆU \n\nXin chào Bạn [PVV tùy vào đáp viên mà dùng cách xưng hô cho phù hợp], tôi tên là ………………………, là phỏng vấn viên của Alpha Research, công ty chuyên nghiệp về nghiên cứu thị trường tại Việt Nam. Chúng tôi hiện đang tiến hành một cuộc khảo sát tại các điểm bán về <blue>sản phẩm nước tăng lực và cà phê</blue>. Chúng tôi rất mong Bạn dành chút thời gian cho tôi thực hiện cuộc khảo sát này.",
               "note": "",
               "media": "",
               "record": false,
@@ -570,7 +570,7 @@
             {
               "id": "A2a",
               "type": "MULTI",
-              "text": "PVV ghi nhận các nhãn hiệu có vật dụng quảng cáo tại cửa hàng (lưu ý bao gồm quảng cáo ở phía bên ngoài cửa hàng).",
+              "text": "PVV ghi nhận các nhãn hiệu có <blue>vật dụng quảng cáo</blue> tại cửa hàng (lưu ý bao gồm quảng cáo ở phía bên ngoài cửa hàng).",
               "note": "",
               "media": "",
               "record": false,
@@ -842,7 +842,7 @@
             {
               "id": "A2b",
               "type": "MULTI_GRID",
-              "text": "PVV ghi nhận các nhãn hiệu có vật dụng quảng cáo tại cửa hàng (lưu ý bao gồm quảng cáo ở phía bên ngoài cửa hàng).",
+              "text": "PVV ghi nhận các nhãn hiệu có <blue>vật dụng quảng cáo</blue> tại cửa hàng (lưu ý bao gồm quảng cáo ở phía bên ngoài cửa hàng).",
               "note": "",
               "media": "",
               "record": false,
@@ -2475,7 +2475,7 @@
                   "text": "3. Người khác (ghi rõ:…….)",
                   "code": "3",
                   "media": "",
-                  "is_other": false,
+                  "is_other": true,
                   "is_header": false
                 }
               ],
