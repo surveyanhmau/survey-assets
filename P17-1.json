@@ -493,7 +493,7 @@
               "readonly": false,
               "answers": [],
               "topics": [],
-              "min": "0",
+              "min": "1",
               "max": "999999999",
               "unit": "cái",
               "display_columns": 1,
@@ -799,7 +799,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "21. Cà phê rang xay Lyon Coffee",
+                  "text": "21. Cà phê rang xay Lion Coffee",
                   "code": "21",
                   "media": "",
                   "is_other": false,
@@ -1057,7 +1057,7 @@
                   "is_other": false
                 },
                 {
-                  "text": "21. Cà phê rang xay Lyon Coffee",
+                  "text": "21. Cà phê rang xay Lion Coffee",
                   "code": "21",
                   "is_other": false
                 },
@@ -1463,7 +1463,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "21. Cà phê rang xay Lyon Coffee",
+                  "text": "21. Cà phê rang xay Lion Coffee",
                   "code": "21",
                   "media": "",
                   "is_other": false,
@@ -1566,7 +1566,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "0",
                   "max": "999999999",
                   "unit": "",
                   "display_columns": 1,
@@ -1755,7 +1755,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Lyon Coffee",
+                        "topic": "Cà phê rang xay Lion Coffee",
                         "before": [],
                         "code": 21,
                         "after": [
@@ -1816,7 +1816,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "0",
                   "max": "999999999",
                   "unit": "",
                   "display_columns": 1,
@@ -2012,7 +2012,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Lyon Coffee",
+                        "topic": "Cà phê rang xay Lion Coffee",
                         "before": [],
                         "code": 21,
                         "after": [
@@ -2269,7 +2269,7 @@
                         ]
                       },
                       {
-                        "topic": "Cà phê rang xay Lyon Coffee",
+                        "topic": "Cà phê rang xay Lion Coffee",
                         "before": [],
                         "code": 21,
                         "after": [
@@ -4211,7 +4211,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
+                    "on_enter": "if((!Contains(B7,[3]))||Contains(S5a,[2])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -4242,7 +4242,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
+                    "on_enter": "if((!Contains(B7,[3]))||Contains(S5a,[2])){QuestionHide()};",
                     "on_next": "",
                     "rules": [
                       {
@@ -4295,7 +4295,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
+                    "on_enter": "if((!Contains(B7,[3]))||Contains(S5a,[2])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -4461,7 +4461,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "",
+                "on_enter": "if(!((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&(Contains(S5a,[1])||Contains(S5b,[1]))&&(!Contains(A0a,[5])))){QuestionHide()};",
                 "on_next": "",
                 "rules": []
               },
