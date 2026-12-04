@@ -2594,7 +2594,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "21. Lyon Coffee",
+                      "text": "21. Lion Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
@@ -2876,7 +2876,7 @@
                       "is_other": false
                     },
                     {
-                      "text": "21. Lyon Coffee",
+                      "text": "21. Lion Coffee",
                       "code": "21",
                       "is_other": false
                     },
@@ -6253,9 +6253,9 @@
                     "on_next": "",
                     "rules": [
                       {
-                        "condition": "AnswerChoice(CurrentQuestion(),2)<=AnswerChoice(CurrentQuestion(),1)",
+                        "condition": "AnswerChoice(CurrentQuestion(),2)==AnswerChoice(CurrentQuestion(),1)",
                         "action": "Hard",
-                        "message": "Giờ đóng cửa không được nhỏ hơn hoặc bằng giở mở bán",
+                        "message": "Giờ đóng cửa không được bằng giở mở bán",
                         "goto": ""
                       }
                     ]
@@ -6318,15 +6318,15 @@
                     "on_next": "",
                     "rules": [
                       {
-                        "condition": "AnswerChoice(CurrentQuestion(),2)<=AnswerChoice(CurrentQuestion(),1)",
+                        "condition": "AnswerChoice(CurrentQuestion(),2)==AnswerChoice(CurrentQuestion(),1)",
                         "action": "Hard",
-                        "message": "Giờ đóng cửa ca 1 không được nhỏ hơn hoặc bằng giờ mở cửa ca 1",
+                        "message": "Giờ đóng cửa ca 1 không được bằng giờ mở cửa ca 1",
                         "goto": ""
                       },
                       {
-                        "condition": "AnswerChoice(CurrentQuestion(),4)<=AnswerChoice(CurrentQuestion(),3)",
+                        "condition": "AnswerChoice(CurrentQuestion(),4)==AnswerChoice(CurrentQuestion(),3)",
                         "action": "Hard",
-                        "message": "Giờ đóng cửa ca 2 không được nhỏ hơn hoặc bằng giờ mở cửa ca 2",
+                        "message": "Giờ đóng cửa ca 2 không được  bằng giờ mở cửa ca 2",
                         "goto": ""
                       },
                       {
@@ -6861,6 +6861,17 @@
                       {
                         "text": "Tam Hiệp",
                         "code": "3"
+                      }
+                    ]
+                  },
+                  {
+                    "code": "5",
+                    "text": "Thành phố",
+                    "type": "select",
+                    "options": [
+                      {
+                        "text": "Biên Hòa",
+                        "code": "1"
                       }
                     ]
                   }
