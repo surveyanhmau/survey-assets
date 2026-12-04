@@ -440,7 +440,7 @@
                   "text": "8. Nhãn hiệu thức ăn/uống khác (ghi rõ:….)",
                   "code": "8",
                   "media": "",
-                  "is_other": false,
+                  "is_other": true,
                   "is_exclusive": false,
                   "is_header": false
                 },
@@ -457,7 +457,7 @@
                   "code": "98",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
+                  "is_exclusive": true,
                   "is_header": false
                 }
               ],
@@ -929,16 +929,10 @@
                   "is_exclusive": false
                 },
                 {
-                  "text": "Kệ/ ụ trưng bày cỡ lớn",
+                  "text": "Kệ/ tủ trưng bày cỡ lớn",
                   "code": "19",
                   "is_other": false,
                   "is_exclusive": false
-                },
-                {
-                  "text": "Không có",
-                  "code": "98",
-                  "is_other": false,
-                  "is_exclusive": true
                 }
               ],
               "topics": [
@@ -1585,7 +1579,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "FilterTopicByAnswer(A3b,CurrentQuestion());",
+                    "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3b);",
                     "on_next": "",
                     "rules": []
                   },
@@ -1835,7 +1829,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "FilterTopicByAnswer(A3b,CurrentQuestion());",
+                    "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3b);",
                     "on_next": "",
                     "rules": []
                   },
@@ -2085,7 +2079,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "FilterTopicByAnswer(A3b,CurrentQuestion());",
+                    "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3b);",
                     "on_next": "",
                     "rules": []
                   },
