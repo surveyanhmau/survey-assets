@@ -485,7 +485,7 @@
             },
             {
               "id": "A1b",
-              "type": "NUMBER_GRID",
+              "type": "NUMBER",
               "text": "PVV quan sát & ghi nhận tổng số lượng tủ mát có trong cửa hàng.",
               "note": "",
               "media": "",
@@ -493,9 +493,9 @@
               "readonly": false,
               "answers": [],
               "topics": [],
-              "min": "1",
-              "max": "99",
-              "unit": "",
+              "min": "0",
+              "max": "999999999",
+              "unit": "cái",
               "display_columns": 1,
               "no_answer": false,
               "integer_only": true,
@@ -506,7 +506,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "FilterTopicByAnswer(A1b,A1a);\nif(Contains(A1a,[98])){QuestionHide()};",
+                "on_enter": "if(Contains(A1a,[98])){QuestionHide()};",
                 "on_next": "",
                 "rules": []
               },
@@ -2857,7 +2857,7 @@
             {
               "id": "S8",
               "type": "SINGLE",
-              "text": "Cửa hàng của Bạn có bán/ bỏ mối các <blue>sản phẩm đồ uống</blue> (bao gồm các đồ uống có cồn) cho các tiệm/ cửa hàng/ cửa hàng khác không?",
+              "text": "Cửa hàng của Bạn có bán/ bỏ mối các <blue>sản phẩm đồ uống</blue> (bao gồm các đồ uống có cồn) cho các tiệm/ cửa hàng khác không?",
               "note": "",
               "media": "",
               "record": false,
@@ -3317,7 +3317,7 @@
             {
               "id": "B3a",
               "type": "MULTI",
-              "text": "hững <blue>nhãn hàng nước tăng lực</blue> nào có <blue>nhân viên bán hàng</blue> ghé cửa hàng của Bạn trong 1 tháng qua?",
+              "text": "Những <blue>nhãn hàng nước tăng lực</blue> nào có <blue>nhân viên bán hàng</blue> ghé cửa hàng của Bạn trong 1 tháng qua?",
               "note": "SHOW SCREEN",
               "media": "",
               "record": false,
@@ -3564,7 +3564,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Nhân viên bán hàng của nhãn hàng chủ động liên hệ để lên đơn và giao hàng",
+                  "text": "1. Nhân viên bán hàng chủ động liên hệ để lên đơn và giao hàng",
                   "code": "1",
                   "media": "",
                   "is_other": false,
