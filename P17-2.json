@@ -2055,7 +2055,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "FilterTopicByAnswer(A3a,CurrentQuestion());",
+                    "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3a);",
                     "on_next": "",
                     "rules": []
                   },
@@ -2233,7 +2233,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "FilterTopicByAnswer(A3a,CurrentQuestion());",
+                    "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3a);",
                     "on_next": "",
                     "rules": []
                   },
