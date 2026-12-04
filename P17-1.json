@@ -2772,7 +2772,7 @@
               "no_answer": false,
               "integer_only": true,
               "realtime": false,
-              "realcam": false,
+              "realcam": true,
               "options": {
                 "answer_random": false,
                 "topic_random": false,
@@ -4021,7 +4021,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "0",
+                  "min": "1",
                   "max": "999999999",
                   "unit": "Đồng",
                   "display_columns": 1,
@@ -4053,7 +4053,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "0",
+                  "min": "1",
                   "max": "999999999",
                   "unit": "Đồng",
                   "display_columns": 1,
@@ -4313,7 +4313,7 @@
                   "no_answer": false,
                   "integer_only": true,
                   "realtime": false,
-                  "realcam": false,
+                  "realcam": true,
                   "options": {
                     "answer_random": false,
                     "search": false
@@ -4362,7 +4362,7 @@
               "no_answer": false,
               "integer_only": true,
               "realtime": false,
-              "realcam": false,
+              "realcam": true,
               "options": {
                 "answer_random": false,
                 "topic_random": false,
