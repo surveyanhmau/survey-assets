@@ -1,5 +1,5 @@
 {
-  "functions": "",
+  "functions": "function CheckA3d()\n{\nvar a=0;\nfor(var i=1;i<99;i=i+1){\nif(AnswerChoice(A3d,i)<AnswerChoice(A3c,i)){a=1};\n}\nreturn a;\n}",
   "chapters": [
     {
       "id": "Full",
@@ -1831,7 +1831,14 @@
                   "logic": {
                     "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3b);",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "CheckA3d()==1",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {
