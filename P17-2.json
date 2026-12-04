@@ -527,7 +527,7 @@
             },
             {
               "id": "A1b",
-              "type": "NUMBER_GRID",
+              "type": "NUMBER",
               "text": "PVV quan sát & ghi nhận tổng số lượng tủ mát có trong quán.",
               "note": "",
               "media": "",
@@ -536,8 +536,8 @@
               "answers": [],
               "topics": [],
               "min": "1",
-              "max": "99",
-              "unit": "",
+              "max": "999999999",
+              "unit": "cái",
               "display_columns": 1,
               "no_answer": false,
               "integer_only": true,
@@ -548,7 +548,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "FilterTopicByAnswer(A1b,A1a);\nif(Contains(A1a,[98])){QuestionHide()};",
+                "on_enter": "if(Contains(A1a,[98])){QuestionHide()};",
                 "on_next": "",
                 "rules": []
               },
@@ -753,7 +753,7 @@
             },
             {
               "id": "A1d",
-              "type": "NUMBER_GRID",
+              "type": "NUMBER",
               "text": "PVV quan sát & ghi nhận tổng số lượng thùng đá có trong quán.",
               "note": "",
               "media": "",
@@ -762,8 +762,8 @@
               "answers": [],
               "topics": [],
               "min": "1",
-              "max": "999",
-              "unit": "",
+              "max": "999999999",
+              "unit": "cái",
               "display_columns": 1,
               "no_answer": false,
               "integer_only": true,
@@ -774,7 +774,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "FilterTopicByAnswer(A1d,A1c);\nif(Contains(A1c,[98])){QuestionHide()};",
+                "on_enter": "if(Contains(A1c,[98])){QuestionHide()};",
                 "on_next": "",
                 "rules": []
               },
@@ -1185,14 +1185,14 @@
             {
               "id": "A2c",
               "type": "MULTI",
-              "text": "PVV có thấy trong quán có túi/ gói cà phê rang xay (kể cả dạng hạt và dạng cà phê bột đã xay) không?",
+              "text": "PVV có thấy trong quán có túi/ gói/ hộp/… cà phê rang xay (kể cả dạng hạt và dạng cà phê bột đã xay) không?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Có túi/ gói cà phê rang xay không nhãn hiệu",
+                  "text": "1. Có túi/ gói/ hộp/… cà phê rang xay không nhãn hiệu",
                   "code": "1",
                   "media": "",
                   "is_other": false,
@@ -3148,8 +3148,8 @@
                   },
                   {
                     "condition": "Contains(A3a,[1,2,3,4,5,6,7,8,97,36,37,48,98])&&(!Contains(S5a,[1]))",
-                    "action": "Hard",
-                    "message": "VUI LÒNG HỎI LẠI ĐÁP VIÊN",
+                    "action": "Soft",
+                    "message": "Vui lòng hỏi lại đáp viên",
                     "goto": ""
                   }
                 ]
@@ -3551,7 +3551,14 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "Answer(CurrentQuestion())<10",
+                    "action": "Soft",
+                    "message": "PVV check lại với đáp viên",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
@@ -3801,7 +3808,14 @@
               "logic": {
                 "on_enter": "if(Contains(S5a,[2])){QuestionHide()};",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "Answer(CurrentQuestion())<10",
+                    "action": "Soft",
+                    "message": "PVV check lại với đáp viên",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
@@ -4092,7 +4106,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "21. Lyon Coffee",
+                      "text": "21. Lion Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
@@ -4201,7 +4215,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "21. Lyon Coffee",
+                      "text": "21. Lion Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
@@ -5309,7 +5323,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "21. Lyon Coffee",
+                      "text": "21. Lion Coffee",
                       "code": "21",
                       "media": "",
                       "is_other": false,
@@ -5557,7 +5571,7 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. Nhân viên bán hàng của nhãn hàng chủ động liên hệ để lên đơn và giao hàng",
+                      "text": "1. Nhân viên bán hàng chủ động liên hệ để lên đơn và giao hàng",
                       "code": "1",
                       "media": "",
                       "is_other": false,
@@ -5624,7 +5638,7 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. Nhân viên bán hàng của nhãn hàng chủ động liên hệ để lên đơn và giao hàng",
+                      "text": "1. Nhân viên bán hàng chủ động liên hệ để lên đơn và giao hàng",
                       "code": "1",
                       "media": "",
                       "is_other": false,
@@ -6140,14 +6154,29 @@
                   "form": {}
                 },
                 {
-                  "id": "B15",
-                  "type": "NUMBER_GRID",
-                  "text": "Quán của Bạn thường mở bán từ mấy giờ đến mấy giờ?  \nPVV lưu ý: nhập giờ dạng 24 giờ. Ví dụ 2 giờ chiều thì nhập 14",
+                  "id": "B15a",
+                  "type": "SINGLE",
+                  "text": "Quán của bạn bán xuyên suốt từ lúc mở bán đến khi đóng cửa hay có đóng cửa nghĩ giữa buổi?",
                   "note": "",
                   "media": "",
                   "record": false,
                   "readonly": false,
-                  "answers": [],
+                  "answers": [
+                    {
+                      "text": "1. Bán xuyên suốt từ lúc mở bán đến khi đóng cửa",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có đóng cửa nghĩ giữa buổi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
                   "topics": [],
                   "min": "1",
                   "max": "24",
@@ -6158,20 +6187,13 @@
                   "realtime": false,
                   "realcam": false,
                   "options": {
-                    "topic_random": false,
+                    "answer_random": false,
                     "search": false
                   },
                   "logic": {
                     "on_enter": "",
                     "on_next": "",
-                    "rules": [
-                      {
-                        "condition": "AnswerChoice(CurrentQuestion(),2)<AnswerChoice(CurrentQuestion(),1)",
-                        "action": "Hard",
-                        "message": "Giờ đóng cửa phải lớn hơn giờ mở bán",
-                        "goto": ""
-                      }
-                    ]
+                    "rules": []
                   },
                   "conjoint": {},
                   "number_grid": {
@@ -6198,6 +6220,164 @@
                         "code": 2,
                         "after": [
                           "Giờ"
+                        ]
+                      }
+                    ]
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "B15b",
+                  "type": "NUMBER_GRID",
+                  "text": "Quán của Bạn thường mở bán từ mấy giờ đến mấy giờ?\nPVV lưu ý: nhập giờ dạng 24 giờ. Ví dụ 2 chiều thì nhập 14",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "24",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(B15a,[1])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "AnswerChoice(CurrentQuestion(),2)<=AnswerChoice(CurrentQuestion(),1)",
+                        "action": "Hard",
+                        "message": "Giờ đóng cửa không được nhỏ hơn hoặc bằng giở mở bán",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "",
+                      "before": [],
+                      "code": "",
+                      "after": [
+                        ""
+                      ]
+                    },
+                    "rows": [
+                      {
+                        "topic": "Giờ mở bán",
+                        "before": [],
+                        "code": 1,
+                        "after": [
+                          "giờ"
+                        ]
+                      },
+                      {
+                        "topic": "Giờ đóng cửa",
+                        "before": [],
+                        "code": 2,
+                        "after": [
+                          "giờ"
+                        ]
+                      }
+                    ]
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "B15c",
+                  "type": "NUMBER_GRID",
+                  "text": "Quán của Bạn thường mở bán …. [PVV hỏi cho từng ca] từ mấy giờ đến mấy giờ?\nPVV lưu ý: nhập giờ dạng 24 giờ. Ví dụ 2pm chiều thì nhập 14h ",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "24",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(B15a,[2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "AnswerChoice(CurrentQuestion(),2)<=AnswerChoice(CurrentQuestion(),1)",
+                        "action": "Hard",
+                        "message": "Giờ đóng cửa ca 1 không được nhỏ hơn hoặc bằng giờ mở cửa ca 1",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "AnswerChoice(CurrentQuestion(),4)<=AnswerChoice(CurrentQuestion(),3)",
+                        "action": "Hard",
+                        "message": "Giờ đóng cửa ca 2 không được nhỏ hơn hoặc bằng giờ mở cửa ca 2",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "AnswerChoice(CurrentQuestion(),3)<=AnswerChoice(CurrentQuestion(),2)",
+                        "action": "Hard",
+                        "message": "Giờ mở cửa ca 2 không được nhỏ hơn hoặc bằng giờ đóng cửa ca 1",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "",
+                      "before": [],
+                      "code": "",
+                      "after": [
+                        ""
+                      ]
+                    },
+                    "rows": [
+                      {
+                        "topic": "Giờ mở bán ca 1",
+                        "before": [],
+                        "code": 1,
+                        "after": [
+                          "giờ"
+                        ]
+                      },
+                      {
+                        "topic": "Giờ đóng cửa ca 1",
+                        "before": [],
+                        "code": 2,
+                        "after": [
+                          "giờ"
+                        ]
+                      },
+                      {
+                        "topic": "Giờ mở bán ca 2",
+                        "before": [],
+                        "code": 3,
+                        "after": [
+                          "giờ"
+                        ]
+                      },
+                      {
+                        "topic": "Giờ đóng cửa ca 2",
+                        "before": [],
+                        "code": 4,
+                        "after": [
+                          "giờ"
                         ]
                       }
                     ]
