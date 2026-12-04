@@ -1,5 +1,5 @@
 {
-  "functions": "",
+  "functions": "function CheckA3e(){\nvar a=0;\nfor(var i=1;i<999;i=i+1){\nif(Contains(A3a,[i])&&(!((AnswerChoice(A3e,i)==999)||(AnswerChoice(A3e,i)>5000)))){a=1;};\n}\nreturn a;\n}",
   "chapters": [
     {
       "id": "Full",
@@ -94,7 +94,7 @@
             {
               "id": "S0",
               "type": "SINGLE",
-              "text": "PVV: Ghi nhận quán hiện có đang mở cửa để kinh doanh không (SA)\n\nPVV LƯU Ý:\n-\tCHỈ TIẾP CẬN QUÁN CÀ PHÊ/ QUÁN NƯỚC, QUÁN ĂN, QUÁN NHẬU, NHÀ HÀNG VIỆT NAM,… ĐỘC LẬP\n-\tKHÔNG TIẾP CẬN NHỮNG QUÁN CÀ PHÊ/ QUÁN NƯỚC, QUÁN ĂN, NHÀ HÀNG,… DẠNG CHUỖI (VÍ DỤ NHƯ: COFFEE HOUSE, TRUNG NGUYÊN, HIGHLANDS COFFEE, MILANO, PARMANO,… HOẶC CHUỖI NHÀ HÀNG NHƯ: CHANGKANGKUNG, MỲ CAY SASIN, GÀ RÁN KFC/ TEXAS/LOTTERIA, KING BBQ, HOTPOT STORY, TASAKI BBQ,…\n",
+              "text": "PVV: Ghi nhận quán hiện có đang mở cửa để kinh doanh không (SA)\n\nPVV LƯU Ý:\n-\tCHỈ TIẾP CẬN QUÁN CÀ PHÊ/ QUÁN NƯỚC, QUÁN ĂN, QUÁN NHẬU, NHÀ HÀNG VIỆT NAM,… ĐỘC LẬP\n-\tKHÔNG TIẾP CẬN NHỮNG QUÁN CÀ PHÊ/ QUÁN NƯỚC, QUÁN ĂN, NHÀ HÀNG,… DẠNG CHUỖI (VÍ DỤ NHƯ: COFFEE HOUSE, TRUNG NGUYÊN, HIGHLANDS COFFEE, MILANO, PARMANO,… HOẶC CHUỖI NHÀ HÀNG NHƯ: CHANGKANGKUNG, MỲ CAY SASIN, GÀ RÁN KFC/ TEXAS/LOTTERIA, KING BBQ, HOTPOT STORY, TASAKI BBQ,…\n-\tCHỈ TIẾP CẬN NHÀ HÀNG/QUÁN ĂN VIỆT NAM, KHÔNG TIẾP CẬN NHÀ HÀNG/QUÁN ĂN CHUYÊN BÁN ĐỒ ĂN THEO ẨM THỰC NƯỚC NGOÀI (NHẬT, HÀN, TRUNG, MÓN TÂY, ẤN ĐỘ...)\n-\tCHỈ TIẾP CẬN CÁC LOẠI QUÁN ĂN BÁN ĐỒ ĂN MẶN CÓ BÀN NGỒI ĂN UỐNG TẠI CHỖ, KHÔNG BAO GỒM CÁC QUÁN BÁN ĐỒ NGỌT(CHÈ, TRÀ SỮA, TRÁI CÂY DẦM, SINH TỐ, ...) HAY CHỈ BÁN ĐỒ ĂN MANG ĐI (VD: BÁNH MÌ, XÔI,...)",
               "note": "",
               "media": "",
               "record": false,
@@ -168,6 +168,13 @@
               "readonly": false,
               "answers": [
                 {
+                  "text": "1. QUÁN CÀ PHÊ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": true
+                },
+                {
                   "text": "11. Quán cà phê cóc/cà phê vỉa hè",
                   "code": "11",
                   "media": "",
@@ -194,6 +201,13 @@
                   "media": "",
                   "is_other": false,
                   "is_header": false
+                },
+                {
+                  "text": "2. QUÁN ĂN/QUÁN NHẬU",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": true
                 },
                 {
                   "text": "21. Quán cơm/bún/phở/mì/hủ tíu/…",
@@ -1113,7 +1127,7 @@
                   "is_other": false
                 }
               ],
-              "min": "1",
+              "min": "999",
               "max": "999999999",
               "unit": "",
               "display_columns": 1,
@@ -1128,7 +1142,14 @@
               "logic": {
                 "on_enter": "if(Contains(A2a,[98,99])){QuestionHide()};",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "(!((AnswerChoice(CurrentQuestion(),1)==999)||(AnswerChoice(CurrentQuestion(),1)>5000)))||(!((AnswerChoice(CurrentQuestion(),2)==999)||(AnswerChoice(CurrentQuestion(),2)>5000)))",
+                    "action": "Hard",
+                    "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {
@@ -2042,7 +2063,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "",
                   "display_columns": 1,
@@ -2057,7 +2078,14 @@
                   "logic": {
                     "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3a);",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "CheckA3e()==1",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {
@@ -2220,7 +2248,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "0",
                   "max": "999999999",
                   "unit": "",
                   "display_columns": 1,
@@ -2764,12 +2792,6 @@
                       "code": "19",
                       "is_other": false,
                       "is_exclusive": false
-                    },
-                    {
-                      "text": "Không có",
-                      "code": "98",
-                      "is_other": false,
-                      "is_exclusive": true
                     }
                   ],
                   "topics": [
@@ -3123,6 +3145,12 @@
                     "action": "Hard",
                     "message": "S1=1 THÌ KHÔNG ĐƯỢC CHỌN CODE 2 Ở S5a",
                     "goto": ""
+                  },
+                  {
+                    "condition": "Contains(A3a,[1,2,3,4,5,6,7,8,97,36,37,48,98])&&(!Contains(S5a,[1]))",
+                    "action": "Hard",
+                    "message": "VUI LÒNG HỎI LẠI ĐÁP VIÊN",
+                    "goto": ""
                   }
                 ]
               },
@@ -3176,6 +3204,12 @@
                     "action": "Goto",
                     "message": "",
                     "goto": "P1"
+                  },
+                  {
+                    "condition": "Contains(A3b,[1,2,3,4,5,6,7,8,97,36,37,48,98])&&(!Contains(S5b,[1]))",
+                    "action": "Hard",
+                    "message": "",
+                    "goto": ""
                   }
                 ]
               },
@@ -4334,7 +4368,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "Đồng",
                   "display_columns": 1,
@@ -4349,7 +4383,14 @@
                   "logic": {
                     "on_enter": "if(Contains(B3a,[26])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[AnswerText(B3a)]);",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000\n",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -4771,7 +4812,7 @@
                   },
                   "logic": {
                     "on_enter": "",
-                    "on_next": "FilterLoopByAnswer(ChapterB5bcde,B5a);",
+                    "on_next": "FilterLoopByAnswer(ChapterB5bcd,B5a);",
                     "rules": []
                   },
                   "conjoint": {},
@@ -4884,7 +4925,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "Đồng/thùng",
                   "display_columns": 1,
@@ -4899,7 +4940,14 @@
                   "logic": {
                     "on_enter": "SetQuestionText(CurrentQuestion(),[LoopName()]);",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -5012,7 +5060,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "Đồng",
                   "display_columns": 1,
@@ -5028,7 +5076,14 @@
                   "logic": {
                     "on_enter": "if(!((((Answer(B5b_1)==999)||(Answer(B5b_2)==999)||(Answer(B5b_3)==999)||(Answer(B5b_4)==999)||(Answer(B5b_5)==999)||(Answer(B5b_6)==999)||(Answer(B5b_7)==999)||(Answer(B5b_8)==999)||(Answer(B5b_9)==999)||(Answer(B5b_10)==999)||(Answer(B5b_11)==999)||(Answer(B5b_12)==999))||Contains(B5a,[98]))&&(!Contains(S5b,[2])))){QuestionHide()};",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -5788,7 +5843,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "đồng",
                   "display_columns": 1,
@@ -5804,7 +5859,14 @@
                   "logic": {
                     "on_enter": "if(!(Contains(B11a,[3]))){QuestionHide()};",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -5900,7 +5962,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "đồng",
                   "display_columns": 1,
@@ -5916,7 +5978,14 @@
                   "logic": {
                     "on_enter": "if(!(Contains(B11b,[3]))){QuestionHide()};",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -6026,7 +6095,14 @@
                   "logic": {
                     "on_enter": "",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "Answer(B14b)<Answer(B14a)",
+                        "action": "Hard",
+                        "message": "Số chỗ ngồi phải lớn hơn hoặc bằng số bàn",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -6560,7 +6636,21 @@
                   {
                     "code": "4",
                     "text": "Phường",
-                    "type": "text"
+                    "type": "select",
+                    "options": [
+                      {
+                        "text": "Trấn Biên",
+                        "code": "1"
+                      },
+                      {
+                        "text": "Long Bình",
+                        "code": "2"
+                      },
+                      {
+                        "text": "Tam Hiệp",
+                        "code": "3"
+                      }
+                    ]
                   }
                 ]
               }
@@ -6729,66 +6819,6 @@
               },
               "logic": {
                 "on_enter": "if((!Contains(S0,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2])))){SetAnswer(CurrentQuestion(),[1])};\nif(!((!Contains(S0,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&((!Contains(S5a,[2]))||(!Contains(S5b,[2]))))){SetAnswer(CurrentQuestion(),[2])};",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "P6",
-              "type": "SINGLE",
-              "text": "STORE TYPE",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": true,
-              "answers": [
-                {
-                  "text": "1. <blue>Tạp hóa bán lẻ kết hợp bán sỉ</blue>",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. <blue>Tạp hóa lớn</blue>\\n[Cửa hàng tạp hóa bán lẻ có diện tích bán hàng từ 40m² trở lên]",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. <blue>Tạp hóa trung bình</blue>\\n[Cửa hàng tạp hóa bán lẻ diện tích khoảng 20–40m²]",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. <blue>Tạp hóa nhỏ</blue>\\n[Cửa hàng tạp hóa bán lẻ diện tích khoảng dưới 20m²]",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(Contains(P5,[1])&&Contains(S8,[1])){SetAnswer(CurrentQuestion(),[1])};\nif(Contains(P5,[1])&&Contains(S8,[2])){SetAnswer(CurrentQuestion(),[Answer(A0a)])};\nif(Contains(P5,[2])&&Contains(A0b,[1])){SetAnswer(CurrentQuestion(),[1])};\nif(Contains(P5,[2])&&Contains(A0b,[2])){SetAnswer(CurrentQuestion(),[Answer(A0a)])};",
                 "on_next": "",
                 "rules": []
               },
