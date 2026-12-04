@@ -1,5 +1,5 @@
 {
-  "functions": "function CheckA3d()\n{\nvar a=0;\nfor(var i=1;i<99;i=i+1){\nif(AnswerChoice(A3d,i)<AnswerChoice(A3c,i)){a=1};\n}\nreturn a;\n}",
+  "functions": "function CheckA3d()\n{\nvar a=0;\nfor(var i=1;i<99;i=i+1){\nif(AnswerChoice(A3d,i)<AnswerChoice(A3c,i)){a=1};\n}\nreturn a;\n}\nfunction CheckA3e(){\nvar a=0;\nfor(var i=1;i<999;i=i+1){\nif(Contains(A3a,[i])&&(!((AnswerChoice(A3e,i)==999)||(AnswerChoice(A3e,i)>5000)))){a=1;};\n}\nreturn a;\n}",
   "chapters": [
     {
       "id": "Full",
@@ -2073,7 +2073,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "",
                   "display_columns": 1,
@@ -2088,7 +2088,14 @@
                   "logic": {
                     "on_enter": "FilterTopicByAnswer(CurrentQuestion(),A3b);",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "CheckA3e()==1",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {
@@ -3616,7 +3623,7 @@
             },
             {
               "id": "B5",
-              "type": "GPS",
+              "type": "MULTI",
               "text": "Cửa hàng của Bạn có đang bán các sản phẩm nào sau đây?\nPVV CHỈ VÀO TỪ CODE VÀ HỎI.",
               "note": "SHOW SCREEN",
               "media": "",
@@ -3887,9 +3894,9 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "0",
                   "max": "9999999",
-                  "unit": "",
+                  "unit": "Thùng",
                   "display_columns": 1,
                   "no_answer": false,
                   "integer_only": true,
@@ -3918,7 +3925,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "9999999",
                   "unit": "Đồng",
                   "display_columns": 1,
@@ -3933,7 +3940,14 @@
                   "logic": {
                     "on_enter": "var a=\"thùng\";\nvar b=\"\";\nif(LoopIndex()==13){a=\"hộp\";b=\"PVV LƯU Ý: NẾU CỬA HÀNG CÓ BÁN NHIỀU LOẠI NESCAFE 3 TRONG 1 (ĐẬM ĐÀ/ ĐẬM VỪA/ CÀ PHÊ SỮA ĐÁ) THÌ HỎI CHO DẠNG NÀO NHẬP NHIỀU NHẤT.\"};\nif(LoopIndex()==17){a=\"kg\"};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -4062,7 +4076,14 @@
                   "logic": {
                     "on_enter": "if(Contains(S5a,[2])){QuestionHide()};\nif(!((Answer(B6a_1)==999)||(Answer(B6a_2)==999)||(Answer(B6a_3)==999)||(Answer(B6a_4)==999)||(Answer(B6a_5)==999)||(Answer(B6a_6)==999)||(Answer(B6a_7)==999)||(Answer(B6a_8)==999))){QuestionHide()};",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))\n",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000\n",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -4094,7 +4115,14 @@
                   "logic": {
                     "on_enter": "if(Contains(S5b,[2])){QuestionHide()};\nif(!((Answer(B6a_9)==999)||(Answer(B6a_10)==999)||(Answer(B6a_11)==999)||(Answer(B6a_12)==999)||(Answer(B6a_13)==999)||(Answer(B6a_17)==999))){QuestionHide()};",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -4170,7 +4198,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "0",
                   "max": "999999999",
                   "unit": "Ngày",
                   "display_columns": 1,
@@ -4201,7 +4229,7 @@
                   "readonly": false,
                   "answers": [],
                   "topics": [],
-                  "min": "1",
+                  "min": "999",
                   "max": "999999999",
                   "unit": "đồng",
                   "display_columns": 1,
@@ -4216,7 +4244,14 @@
                   "logic": {
                     "on_enter": "if(!Contains(B7,[3])){QuestionHide()};",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "!((Answer(CurrentQuestion())==999)||(Answer(CurrentQuestion())>5000))",
+                        "action": "Hard",
+                        "message": "Chi được ghi nhận 999 hoặc lớn hơn 5000\n",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
