@@ -4379,7 +4379,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(Contains(B11,[2,3])){QuestionHide()};",
+                    "on_enter": "if(Contains(B11,[1,2])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -4518,7 +4518,21 @@
                   {
                     "code": "4",
                     "text": "Phường",
-                    "type": "text"
+                    "type": "select",
+                    "options": [
+                      {
+                        "text": "Trấn Biên",
+                        "code": "1"
+                      },
+                      {
+                        "text": "Long Bình",
+                        "code": "2"
+                      },
+                      {
+                        "text": "Tam Hiệp",
+                        "code": "3"
+                      }
+                    ]
                   }
                 ]
               }
