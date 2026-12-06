@@ -345,6 +345,22 @@
               "is_other": false,
               "is_exclusive": false,
               "is_header": false
+            },
+            {
+              "text": "4. Agribank",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "5. SCB",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
             }
           ],
           "topics": [],
@@ -764,6 +780,22 @@
               "is_other": false,
               "is_exclusive": false,
               "is_header": false
+            },
+            {
+              "text": "4. Agribank",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "5. SCB",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
             }
           ],
           "topics": [],
@@ -780,13 +812,13 @@
             "search": false
           },
           "logic": {
-            "on_enter": "var a1=0;\nvar a2=0;\nvar a3=0;\nif(Contains(Q4,[1])&&Contains(Q5,[2])&&Contains(Q6,[1,2])){a1=1};\nif(Contains(Q4,[2])&&Contains(Q5,[3])){a2=2};\nif(Contains(Q4,[3])&&Contains(Q5,[3])){a3=3};\nSetAnswer(CurrentQuestion(),[a1,a2,a3]);",
+            "on_enter": "var a1=0;\nvar a2=0;\nvar a3=0;\nvar a4=0;\nvar a5=0;\nif(Contains(Q4,[1])&&Contains(Q5,[2])&&Contains(Q6,[1,2])){a1=1};\nif(Contains(Q4,[2])&&Contains(Q5,[3])){a2=2};\nif(Contains(Q4,[3])&&Contains(Q5,[3])){a3=3};\nif(Contains(Q4,[4])){a4=4};\nif(Contains(Q4,[5])){a5=5};\nSetAnswer(CurrentQuestion(),[a1,a2,a3,a4,a5]);",
             "on_next": "",
             "rules": [
               {
-                "condition": "!Contains(CurrentQuestion(),[1,2,3])",
+                "condition": "!Contains(CurrentQuestion(),[1,4,5])",
                 "action": "Hard",
-                "message": "ĐV KHÔNG THỎA BẤT KÌ QUOTA NÀO",
+                "message": "HIỆN TẠI CHỈ CÒN QUOTA\n1: UOB\n4: AGRIBANK\n5: SCB",
                 "goto": ""
               }
             ]
