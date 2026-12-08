@@ -838,9 +838,1214 @@
           "form": {}
         },
         {
-          "id": "Q1",
+          "id": "SN",
           "type": "SINGLE_GRID",
-          "text": "",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Chuẩn chủ quan</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Các đối tác và khách hàng của doanh nghiệp chúng tôi mong đợi chúng tôi áp dụng các tiêu chuẩn ESG.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Ban lãnh đạo và đồng nghiệp trong doanh nghiệp của chúng tôi ủng hộ việc thực hiện ESG.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Tôi cảm thấy có áp lực từ cơ quan quản lý và xã hội trong việc thực hiện ESG.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Doanh nghiệp của chúng tôi cần thực hiện ESG để duy trì lợi thế cạnh tranh trong ngành.",
+              "code": "4",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "PBC",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Nhận thức về kiểm soát hành vi</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Tôi tin rằng doanh nghiệp của chúng tôi có đủ nguồn lực để thực hiện ESG một cách hiệu quả.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Việc triển khai ESG trong doanh nghiệp của chúng tôi có thể thực hiện thuận lợi nếu có hướng dẫn và hỗ trợ phù hợp.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Doanh nghiệp của chúng tôi có đủ nhân lực và chuyên môn để áp dụng ESG trong hoạt động kinh doanh.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Tôi tin rằng doanh nghiệp của mình có thể vượt qua các trở ngại khi thực hiện ESG.",
+              "code": "4",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "BMI",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Đổi mới mô hình kinh doanh bền vững</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Doanh nghiệp của chúng tôi đang thay đổi mô hình kinh doanh để tích hợp các yếu tố ESG.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Mô hình kinh doanh của doanh nghiệp chúng tôi hiện hướng tới tạo ra giá trị bền vững về môi trường và xã hội.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Doanh nghiệp của chúng tôi đang tìm kiếm các cơ hội thị trường mới dựa trên nguyên tắc ESG.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Việc thay đổi mô hình kinh doanh tại doanh nghiệp của chúng tôi nhằm đáp ứng các yêu cầu về ESG.",
+              "code": "4",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "FIN",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Tài chính và thực hiện ESG</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Doanh nghiệp của chúng tôi có nguồn vốn chuyên biệt dành cho việc thực hiện ESG.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Doanh nghiệp của chúng tôi có ngân sách hằng năm rõ ràng dành cho các sáng kiến ESG.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Khả năng tài chính của doanh nghiệp đủ mạnh để duy trì thực hiện ESG trong dài hạn.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Doanh nghiệp có phương án tài chính dự phòng để đảm bảo tính liên tục của các hoạt động ESG.",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5. Chính sách tài chính nội bộ của doanh nghiệp hỗ trợ hiệu quả cho việc thực hiện ESG.",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "TECH-PU",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Nhận thức về công nghệ ESG</blue>\n<blue>Tính hữu ích cảm nhận</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Việc triển khai ESG giúp nâng cao hiệu quả hoạt động của doanh nghiệp.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Thực hiện ESG giúp doanh nghiệp thích ứng tốt hơn với yêu cầu của thị trường.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. ESG giúp nâng cao chất lượng quản trị và điều hành trong doanh nghiệp.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Tôi cho rằng việc thực hiện ESG là hữu ích đối với sự phát triển của doanh nghiệp.",
+              "code": "4",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "TECH-PEOU",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Nhận thức về công nghệ ESG</blue>\n<blue>Tính dễ triển khai cảm nhận</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. ESG có thể được áp dụng trong doanh nghiệp một cách rõ ràng và dễ hiểu.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Doanh nghiệp của chúng tôi có thể học cách triển khai ESG mà không gặp quá nhiều khó khăn.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Các nội dung ESG có thể được cụ thể hóa thành hoạt động thực tiễn trong doanh nghiệp.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Việc triển khai ESG không đòi hỏi nỗ lực vượt quá khả năng của doanh nghiệp chúng tôi.",
+              "code": "4",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "INNO-PI",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Đổi mới sản phẩm, dịch vụ và quy trình công nghệ</blue>\n<blue>Đổi mới quy trình/vận hành công nghệ</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Doanh nghiệp của chúng tôi đã triển khai công nghệ mới nhằm giảm thiểu tác động tiêu cực đến môi trường.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Doanh nghiệp của chúng tôi đang sử dụng quy trình vận hành thân thiện với môi trường để tiết kiệm năng lượng và giảm phát thải.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Quy trình hoạt động của doanh nghiệp chúng tôi đã được cải tiến để đáp ứng các tiêu chuẩn bền vững.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Doanh nghiệp của chúng tôi ứng dụng công nghệ mới để sử dụng tài nguyên hiệu quả hơn.",
+              "code": "4",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "INNO-PSI",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Đổi mới sản phẩm, dịch vụ và quy trình công nghệ</blue>\n<blue>Đổi mới sản phẩm/dịch vụ</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Doanh nghiệp của chúng tôi phát triển sản phẩm hoặc dịch vụ có tích hợp các tiêu chí ESG.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Doanh nghiệp của chúng tôi điều chỉnh dịch vụ để giảm tác động tiêu cực đến môi trường và xã hội.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Doanh nghiệp của chúng tôi xem ESG là định hướng quan trọng trong phát triển sản phẩm hoặc dịch vụ mới.",
+              "code": "3",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "CP",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Áp lực cưỡng chế từ chính phủ</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Việc thực hiện ESG tại doanh nghiệp của chúng tôi chịu tác động từ các quy định của Chính phủ và cơ quan quản lý.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Các yêu cầu pháp lý và chính sách nhà nước thúc đẩy doanh nghiệp của chúng tôi thực hiện ESG.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Doanh nghiệp của chúng tôi thực hiện ESG nhằm tránh rủi ro pháp lý và tài chính.",
+              "code": "3",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "MP",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Áp lực bắt chước từ doanh nghiệp tiên phong</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Doanh nghiệp của chúng tôi có tham khảo và học hỏi thực hành ESG từ các doanh nghiệp tiên phong trong ngành.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Việc các doanh nghiệp dẫn đầu áp dụng ESG ảnh hưởng đến quyết định thực hiện ESG của doanh nghiệp chúng tôi.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Doanh nghiệp của chúng tôi xem thực hiện ESG là cách để nâng cao năng lực cạnh tranh trên thị trường.",
+              "code": "3",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "SCP",
+          "type": "SINGLE_GRID",
+          "text": "Đối với các phát biểu ở phần sau, xin Anh/Chị lựa chọn một mức độ phù hợp nhất theo thang đo 5 mức độ: 1 = Hoàn toàn không đồng ý; 2 = Không đồng ý; 3 = Trung lập; 4 = Đồng ý; 5 = Hoàn toàn đồng ý\n<blue>Áp lực từ cổ đông và khách hàng</blue>",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1 - Hoàn toàn không đồng ý",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2 - Không đồng ý",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3 - Trung lập",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4 - Đồng ý",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "5 - Hoàn toàn đồng ý",
+              "code": "5",
+              "is_other": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "1. Cổ đông kỳ vọng doanh nghiệp của chúng tôi thực hiện ESG một cách rõ ràng.",
+              "code": "1",
+              "is_other": false
+            },
+            {
+              "text": "2. Khách hàng mong muốn doanh nghiệp của chúng tôi có cam kết về ESG.",
+              "code": "2",
+              "is_other": false
+            },
+            {
+              "text": "3. Áp lực từ cổ đông và khách hàng thúc đẩy doanh nghiệp của chúng tôi quan tâm hơn đến ESG.",
+              "code": "3",
+              "is_other": false
+            },
+            {
+              "text": "4. Doanh nghiệp của chúng tôi cần thực hiện ESG để duy trì niềm tin từ cổ đông và khách hàng.",
+              "code": "4",
+              "is_other": false
+            }
+          ],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "topic_random": false,
+            "flip_table": false,
+            "two_state": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "D1",
+          "type": "SINGLE",
+          "text": "Giới tính",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Nam",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Nữ",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Khác",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Không muốn trả lời",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "D2",
+          "type": "SINGLE",
+          "text": "Độ tuổi",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Dưới 25",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2. 25–34",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3. 35–44",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4. 45–54",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Từ 55 trở lên",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "D3",
+          "type": "SINGLE",
+          "text": "Trình độ học vấn",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Trung cấp/Cao đẳng",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Đại học",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Sau đại học",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Khác:",
+              "code": "4",
+              "media": "",
+              "is_other": true,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "D4",
+          "type": "SINGLE",
+          "text": "Số năm kinh nghiệm làm việc",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Dưới 1 năm",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Từ 1 đến dưới 3 năm",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Từ 3 đến dưới 5 năm",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Từ 5 đến dưới 10 năm",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Từ 10 năm trở lên",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "D5",
+          "type": "SINGLE",
+          "text": "Bộ phận công tác hiện tại",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Ban giám đốc/Lãnh đạo",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Vận hành",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Tài chính – Kế toán",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Nhân sự",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Công nghệ thông tin",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "6. Kinh doanh/Marketing",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "7. Khác:",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "End",
+          "type": "EMPTY",
+          "text": "LỜI CẢM ƠN\n\nXin chân thành cảm ơn Anh/Chị đã dành thời gian tham gia khảo sát. Những ý kiến quý báu của Anh/Chị có ý nghĩa rất quan trọng đối với nghiên cứu này.",
           "note": "",
           "media": "",
           "record": false,
@@ -858,8 +2063,7 @@
           "options": {
             "answer_random": false,
             "topic_random": false,
-            "flip_table": false,
-            "two_state": false
+            "search": false
           },
           "logic": {
             "on_enter": "",
