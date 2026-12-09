@@ -6916,7 +6916,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(!(Contains(S0,[2,4,5])||Contains(S2,[2])||(Contains(S5a,[2])&&Contains(S5b,[2]))||(Contains(S5c,[3])&&Contains(S5d,[2])))){QuestionHide()};",
+                "on_enter": "if(!((!Contains(S0,[2,4,5]))&&(!Contains(S2,[2]))&&(Contains(S5a,[1])||Contains(S5b,[1]))&&(Contains(S5c,[1,2])))){QuestionHide()};",
                 "on_next": "",
                 "rules": []
               },
