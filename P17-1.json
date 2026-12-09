@@ -127,6 +127,13 @@
                   "media": "",
                   "is_other": false,
                   "is_header": false
+                },
+                {
+                  "text": "5. Ghi bảng nghỉ vài ngày hoặc nghỉ sửa chửa quán",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
                 }
               ],
               "topics": [],
@@ -267,7 +274,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(S1,[2,4])",
+                    "condition": "Contains(S1,[2,4,5])",
                     "action": "Goto",
                     "message": "",
                     "goto": "P1"
@@ -344,6 +351,38 @@
               "realcam": false,
               "options": {
                 "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "HD11",
+              "type": "EMPTY",
+              "text": "“PVV LƯU Ý, SAU ĐÂY LÀ PHẦN QUAN SÁT VÀ GHI NHẬN”",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
                 "search": false
               },
               "logic": {
@@ -2963,6 +3002,38 @@
               "conjoint": {},
               "number_grid": {},
               "form": {}
+            },
+            {
+              "id": "HD22",
+              "type": "EMPTY",
+              "text": "“PVV LƯU Ý, SAU ĐÂY LÀ PHẦN PHỎNG VẤN NGƯỜI PHỤ TRÁCH NHẬP HÀNG”",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
             }
           ],
           "children": []
@@ -4461,7 +4532,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(!((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&(Contains(S5a,[1])||Contains(S5b,[1]))&&(!Contains(A0a,[5])))){QuestionHide()};",
+                "on_enter": "if(!((!Contains(S1,[2,4,5]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&(Contains(S5a,[1])||Contains(S5b,[1]))&&(!Contains(A0a,[5])))){QuestionHide()};",
                 "on_next": "",
                 "rules": []
               },
@@ -4711,7 +4782,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "var a=2;\nif((!Contains(S1,[2,4]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&(Contains(S5a,[1])||Contains(S5b,[1]))&&(!Contains(A0a,[5]))){a=1};\nSetAnswer(CurrentQuestion(),[a])",
+                "on_enter": "var a=2;\nif((!Contains(S1,[2,4,5]))&&((!Contains(S2,[2]))&&(!Contains(S5d,[2])))&&(Contains(S5a,[1])||Contains(S5b,[1]))&&(!Contains(A0a,[5]))){a=1};\nSetAnswer(CurrentQuestion(),[a])",
                 "on_next": "",
                 "rules": []
               },
