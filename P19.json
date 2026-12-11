@@ -13,93 +13,7 @@
         "loop_random": false,
         "iterations": []
       },
-      "questions": [
-        {
-          "id": "GiaiDoan",
-          "type": "SINGLE",
-          "text": "PVV lựa chọn giai đoạn phỏng vấn",
-          "note": "",
-          "media": "",
-          "record": false,
-          "readonly": false,
-          "answers": [
-            {
-              "text": "1. Giai đoạn Recruit",
-              "code": "1",
-              "media": "",
-              "is_other": false,
-              "is_header": false
-            },
-            {
-              "text": "2. Giai đoạn Main (Tại CLT)",
-              "code": "2",
-              "media": "",
-              "is_other": false,
-              "is_header": false
-            }
-          ],
-          "topics": [],
-          "min": "",
-          "max": "",
-          "unit": "",
-          "display_columns": 1,
-          "no_answer": false,
-          "integer_only": true,
-          "realtime": false,
-          "realcam": false,
-          "options": {
-            "answer_random": false,
-            "search": false
-          },
-          "logic": {
-            "on_enter": "",
-            "on_next": "",
-            "rules": []
-          },
-          "conjoint": {},
-          "number_grid": {},
-          "form": {}
-        },
-        {
-          "id": "IDRecruit",
-          "type": "NUMBER",
-          "text": "<no>{0}</no>",
-          "note": "",
-          "media": "",
-          "record": false,
-          "readonly": false,
-          "answers": [],
-          "topics": [],
-          "min": "0",
-          "max": "999999999",
-          "unit": "",
-          "display_columns": 1,
-          "no_answer": false,
-          "integer_only": true,
-          "realtime": false,
-          "realcam": false,
-          "options": {
-            "answer_random": false,
-            "topic_random": false,
-            "search": false
-          },
-          "logic": {
-            "on_enter": "if(Contains(GiaiDoan,[1])){SetQuestionText(CurrentQuestion(),[\"PVV ghi nhận ID Recruit đáp viên\"])};\nif(Contains(GiaiDoan,[2])){SetQuestionText(CurrentQuestion(),[\"PVV chọn ID đáp viên để bắt đầu phỏng vấn tại CLT\"]);Recall(IDRecruit,\"TTDV#1\");};",
-            "on_next": "",
-            "rules": [
-              {
-                "condition": "Contains(GiaiDoan,[2])",
-                "action": "Goto",
-                "message": "",
-                "goto": "PVVMain"
-              }
-            ]
-          },
-          "conjoint": {},
-          "number_grid": {},
-          "form": {}
-        }
-      ],
+      "questions": [],
       "children": [
         {
           "id": "Recruit",
@@ -1388,12 +1302,6 @@
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
-                  },
-                  {
-                    "condition": "Contains(CurrentQuestion(),[1])",
-                    "action": "Goto",
-                    "message": "",
-                    "goto": "End"
                   }
                 ]
               },
@@ -1506,7 +1414,7 @@
             {
               "id": "End",
               "type": "EMPTY",
-              "text": "<no>{0}</no>",
+              "text": "PVV KẾT THÚC PHỎNG VẤN VÀ TẶNG QUÀ CHO ĐÁP VIÊN!",
               "note": "",
               "media": "",
               "record": false,
@@ -1526,7 +1434,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(Contains(GiaiDoan,[1])){SetQuestionText(CurrentQuestion(),[\"CẢM ƠN VÀ HẸN ĐÁP VIÊN THEO KẾ HOẠCH\"])};\nif(Contains(GiaiDoan,[2])){SetQuestionText(CurrentQuestion(),[\"PVV KẾT THÚC PHỎNG VẤN VÀ TẶNG QUÀ CHO ĐÁP VIÊN!\"])};\n",
+                "on_enter": "",
                 "on_next": "",
                 "rules": []
               },
