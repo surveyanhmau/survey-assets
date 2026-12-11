@@ -333,8 +333,15 @@
                   "is_header": false
                 },
                 {
-                  "text": "2. Không",
+                  "text": "2. Không tham gia, có thể quan sát cửa hàng",
                   "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Từ chối tham gia và quan sát cửa hàng",
+                  "code": "3",
                   "media": "",
                   "is_other": false,
                   "is_header": false
@@ -356,7 +363,14 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[3])",
+                    "action": "Goto",
+                    "message": "",
+                    "goto": "P1"
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
@@ -4487,7 +4501,7 @@
               "answers": [],
               "topics": [],
               "min": "1",
-              "max": "1",
+              "max": "3",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
