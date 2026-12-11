@@ -145,6 +145,12 @@
                     "action": "Hard",
                     "message": "Vui lòng ghi nhận chính xác SĐT",
                     "goto": ""
+                  },
+                  {
+                    "condition": "CheckDuplicate(\"TTDV#3\",AnswerChoice(TTDV,3))==1",
+                    "action": "Hard",
+                    "message": "Trùng số điện thoại với bài đã làm",
+                    "goto": ""
                   }
                 ]
               },
@@ -1468,7 +1474,14 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "CheckDuplicate(\"IDMain\",Answer(IDMain))==1",
+                    "action": "Hard",
+                    "message": "Trùng IDMain với bài đã làm",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
