@@ -4943,12 +4943,12 @@
                   "questions": [
                     {
                       "id": "R100",
-                      "type": "SINGLE",
-                      "text": "Ghi nhận cặp sản phẩm đang so sánh ở Lượt <no>{0}</no>:\nMẫu Main {1} vs. Mẫu Đối thủ 1 (Ghi mã mù: {2})",
+                      "type": "OPEN",
+                      "text": "Ghi nhận cặp sản phẩm đang so sánh ở Lượt <no>{0}</no>:\nMẫu Main {1} vs. Mẫu Đối thủ 1 \n(Ghi mã mù: )",
                       "note": "",
                       "media": "",
                       "record": false,
-                      "readonly": false,
+                      "readonly": true,
                       "answers": [],
                       "topics": [],
                       "min": "",
@@ -4964,7 +4964,7 @@
                         "search": false
                       },
                       "logic": {
-                        "on_enter": "var a=\"\";\nif(LoopOrder()==1){a=\"1\"};\nif(LoopOrder()==2){a=\"2 (Sau khi đã thanh vị)\"};\nSetQuestionText(CurrentQuestion(),[a,Answer(Q201a),LoopName()]);",
+                        "on_enter": "var a=\"\";\nif(LoopOrder()==1){a=\"1\"};\nif(LoopOrder()==2){a=\"2 (Sau khi đã thanh vị)\"};\nSetQuestionText(CurrentQuestion(),[a,Answer(Q201a)]);\nSetAnswer(CurrentQuestion(),LoopName());",
                         "on_next": "",
                         "rules": []
                       },
