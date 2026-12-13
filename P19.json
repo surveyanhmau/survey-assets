@@ -2324,7 +2324,7 @@
               },
               "logic": {
                 "on_enter": "",
-                "on_next": "LoopVisible(Chapter1,MangSP1());\nLoopRandom(Chapter1,MangSP1());",
+                "on_next": "LoopVisible(Chapter1,MangSP1());\nLoopRandom(Chapter1,MangSP1());\nLoopVisible(Chapter3,MangSP2());\nLoopRandom(Chapter3,MangSP2());",
                 "rules": [
                   {
                     "condition": "CheckDuplicate(\"IDMain\",Answer(IDMain))==1",
@@ -4719,7 +4719,7 @@
                   "note": "",
                   "media": "",
                   "record": false,
-                  "readonly": false,
+                  "readonly": true,
                   "answers": [],
                   "topics": [],
                   "min": "",
@@ -4736,7 +4736,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "QuestionHide();",
                     "on_next": "",
                     "rules": []
                   },
@@ -4914,7 +4914,418 @@
                   "form": {}
                 }
               ],
-              "children": []
+              "children": [
+                {
+                  "id": "Chapter3",
+                  "name": "Chapter3",
+                  "record": false,
+                  "hide_back": false,
+                  "random_question": false,
+                  "on_enter": "",
+                  "loop": {
+                    "enabled_loop": true,
+                    "loop_random": false,
+                    "iterations": [
+                      {
+                        "name": "606",
+                        "index": 1
+                      },
+                      {
+                        "name": "725",
+                        "index": 2
+                      },
+                      {
+                        "name": "886",
+                        "index": 3
+                      }
+                    ]
+                  },
+                  "questions": [
+                    {
+                      "id": "R100",
+                      "type": "SINGLE",
+                      "text": "Ghi nhận cặp sản phẩm đang so sánh ở Lượt <no>{0}</no>:\nMẫu Main {1} vs. Mẫu Đối thủ 1 (Ghi mã mù: {2})",
+                      "note": "",
+                      "media": "",
+                      "record": false,
+                      "readonly": false,
+                      "answers": [],
+                      "topics": [],
+                      "min": "",
+                      "max": "",
+                      "unit": "",
+                      "display_columns": 1,
+                      "no_answer": false,
+                      "integer_only": true,
+                      "realtime": false,
+                      "realcam": false,
+                      "options": {
+                        "answer_random": false,
+                        "search": false
+                      },
+                      "logic": {
+                        "on_enter": "var a=\"\";\nif(LoopOrder()==1){a=\"1\"};\nif(LoopOrder()==2){a=\"2 (Sau khi đã thanh vị)\"};\nSetQuestionText(CurrentQuestion(),[a,Answer(Q201a),LoopName()]);",
+                        "on_next": "",
+                        "rules": []
+                      },
+                      "conjoint": {},
+                      "number_grid": {},
+                      "form": {}
+                    },
+                    {
+                      "id": "R101",
+                      "type": "SINGLE",
+                      "text": "Sau khi quan sát và dùng thử 2 sản phẩm này, Anh/Chị THÍCH mẫu nào hơn?",
+                      "note": "",
+                      "media": "",
+                      "record": false,
+                      "readonly": false,
+                      "answers": [
+                        {
+                          "text": "1. Thích MẪU Main hơn (Mã: {0})",
+                          "code": "1",
+                          "media": "",
+                          "is_other": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "2. Thích MẪU ĐỐI THỦ {0} hơn (Mã: {1})",
+                          "code": "2",
+                          "media": "",
+                          "is_other": false,
+                          "is_header": false
+                        }
+                      ],
+                      "topics": [],
+                      "min": "",
+                      "max": "",
+                      "unit": "",
+                      "display_columns": 1,
+                      "no_answer": false,
+                      "integer_only": true,
+                      "realtime": false,
+                      "realcam": false,
+                      "options": {
+                        "answer_random": false,
+                        "search": false
+                      },
+                      "logic": {
+                        "on_enter": "SetAnswerText(CurrentQuestion(),1,[Answer(Q201a)]);\nSetAnswerText(CurrentQuestion(),2,[LoopOrder(),LoopName()]);",
+                        "on_next": "",
+                        "rules": []
+                      },
+                      "conjoint": {},
+                      "number_grid": {},
+                      "form": {}
+                    },
+                    {
+                      "id": "R102",
+                      "type": "OPEN",
+                      "text": "Vì sao Anh/Chị thích mẫu vừa chọn hơn mẫu còn lại?\n(Probe 1 lần “Còn gì nữa không?”)",
+                      "note": "",
+                      "media": "",
+                      "record": false,
+                      "readonly": false,
+                      "answers": [],
+                      "topics": [],
+                      "min": "",
+                      "max": "",
+                      "unit": "",
+                      "display_columns": 1,
+                      "no_answer": false,
+                      "integer_only": true,
+                      "realtime": false,
+                      "realcam": false,
+                      "options": {
+                        "answer_random": false,
+                        "topic_random": false,
+                        "search": false
+                      },
+                      "logic": {
+                        "on_enter": "",
+                        "on_next": "",
+                        "rules": []
+                      },
+                      "conjoint": {},
+                      "number_grid": {},
+                      "form": {}
+                    },
+                    {
+                      "id": "R103a",
+                      "type": "MULTI",
+                      "text": "Cụ thể, MẪU ANH/CHỊ VỪA CHỌN THÍCH HƠN {0} vượt trội / tốt hơn mẫu còn lại ở những yếu tố nào dưới đây?\n(Có thể chọn nhiều yếu tố)",
+                      "note": "SHOWCARD",
+                      "media": "",
+                      "record": false,
+                      "readonly": false,
+                      "answers": [
+                        {
+                          "text": "1. Kích thước tổng thể bên ngoài (to/vừa vặn đẹp mắt hơn)",
+                          "code": "1",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "2. Màu sắc chưa chế biến (tươi ngon, hấp dẫn hơn)",
+                          "code": "2",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "3. Màu sắc sản phẩm sau khi chế biến (vàng/nâu đẹp mắt hơn)",
+                          "code": "3",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "4. Mùi thơm của sản phẩm (thơm tự nhiên, hấp dẫn hơn)",
+                          "code": "4",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "5. Hương vị xông khói (thơm chuẩn vị hơn)",
+                          "code": "5",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "6. Độ giòn vỏ (giòn sần sật, đã miệng hơn)",
+                          "code": "6",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "7. Độ mặn tổng thể (vừa ăn, hài hòa hơn)",
+                          "code": "7",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "8. Độ ngọt thịt (đậm vị ngọt thịt tự nhiên hơn)",
+                          "code": "8",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "9. Độ nồng của gia vị (thơm ngon, vừa miệng hơn)",
+                          "code": "9",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "10. Vị béo ngậy của nhân (béo ngậy vừa phải, không ngấy/không khô)",
+                          "code": "10",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "11. Kết cấu nhân bên trong (săn chắc, đàn hồi tốt hơn)",
+                          "code": "11",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "12. Hậu vị (dễ chịu, đọng vị ngon sau khi ăn hơn)",
+                          "code": "12",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "97. Điểm khác (Ghi rõ: _______________________________________)",
+                          "code": "97",
+                          "media": "",
+                          "is_other": true,
+                          "is_exclusive": false,
+                          "is_header": false
+                        }
+                      ],
+                      "topics": [],
+                      "min": "1",
+                      "max": "999",
+                      "unit": "",
+                      "display_columns": 1,
+                      "no_answer": false,
+                      "integer_only": true,
+                      "realtime": false,
+                      "realcam": false,
+                      "options": {
+                        "answer_random": false,
+                        "search": false
+                      },
+                      "logic": {
+                        "on_enter": "if(Contains(R101,[2])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[Answer(Q201a)]);",
+                        "on_next": "",
+                        "rules": []
+                      },
+                      "conjoint": {},
+                      "number_grid": {},
+                      "form": {}
+                    },
+                    {
+                      "id": "R103b",
+                      "type": "MULTI",
+                      "text": "Cụ thể, MẪU ANH/CHỊ VỪA CHỌN THÍCH HƠN {0} vượt trội / tốt hơn mẫu còn lại ở những yếu tố nào dưới đây?\n(Có thể chọn nhiều yếu tố)",
+                      "note": "SHOWCARD",
+                      "media": "",
+                      "record": false,
+                      "readonly": false,
+                      "answers": [
+                        {
+                          "text": "1. Kích thước tổng thể bên ngoài (to/vừa vặn đẹp mắt hơn)",
+                          "code": "1",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "2. Màu sắc chưa chế biến (tươi ngon, hấp dẫn hơn)",
+                          "code": "2",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "3. Màu sắc sản phẩm sau khi chế biến (vàng/nâu đẹp mắt hơn)",
+                          "code": "3",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "4. Mùi thơm của sản phẩm (thơm tự nhiên, hấp dẫn hơn)",
+                          "code": "4",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "5. Hương vị xông khói (thơm chuẩn vị hơn)",
+                          "code": "5",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "6. Độ giòn vỏ (giòn sần sật, đã miệng hơn)",
+                          "code": "6",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "7. Độ mặn tổng thể (vừa ăn, hài hòa hơn)",
+                          "code": "7",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "8. Độ ngọt thịt (đậm vị ngọt thịt tự nhiên hơn)",
+                          "code": "8",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "9. Độ nồng của gia vị (thơm ngon, vừa miệng hơn)",
+                          "code": "9",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "10. Vị béo ngậy của nhân (béo ngậy vừa phải, không ngấy/không khô)",
+                          "code": "10",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "11. Kết cấu nhân bên trong (săn chắc, đàn hồi tốt hơn)",
+                          "code": "11",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "12. Hậu vị (dễ chịu, đọng vị ngon sau khi ăn hơn)",
+                          "code": "12",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "97. Điểm khác (Ghi rõ: _______________________________________)",
+                          "code": "97",
+                          "media": "",
+                          "is_other": true,
+                          "is_exclusive": false,
+                          "is_header": false
+                        }
+                      ],
+                      "topics": [],
+                      "min": "1",
+                      "max": "999",
+                      "unit": "",
+                      "display_columns": 1,
+                      "no_answer": false,
+                      "integer_only": true,
+                      "realtime": false,
+                      "realcam": false,
+                      "options": {
+                        "answer_random": false,
+                        "search": false
+                      },
+                      "logic": {
+                        "on_enter": "if(Contains(R101,[1])){QuestionHide()};\nSetQuestionText(CurrentQuestion(),[LoopName()]);",
+                        "on_next": "",
+                        "rules": []
+                      },
+                      "conjoint": {},
+                      "number_grid": {},
+                      "form": {}
+                    }
+                  ],
+                  "children": []
+                }
+              ]
             }
           ]
         },
@@ -4934,7 +5345,7 @@
             {
               "id": "End",
               "type": "EMPTY",
-              "text": "PVV KẾT THÚC PHỎNG VẤN VÀ TẶNG QUÀ CHO ĐÁP VIÊN!",
+              "text": "PVV KẾT THÚC PHỎNG VẤN, CẢM ƠN VÀ TẶNG QUÀ CHO ĐÁP VIÊN!",
               "note": "",
               "media": "",
               "record": false,
