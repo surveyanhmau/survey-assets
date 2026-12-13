@@ -4698,7 +4698,7 @@
                   },
                   "logic": {
                     "on_enter": "var sp1=MangSP1()[0];\nvar sp2=MangSP1()[1];\nif(sp1==1){SetAnswerText(Q201,1,[\"305\"])};\nif(sp1==2){SetAnswerText(Q201,1,[\"432\"])};\nif(sp1==3){SetAnswerText(Q201,1,[\"476\"])};\nif(sp1==4){SetAnswerText(Q201,1,[\"490\"])};\nif(sp2==1){SetAnswerText(Q201,2,[\"305\"])};\nif(sp2==2){SetAnswerText(Q201,2,[\"432\"])};\nif(sp2==3){SetAnswerText(Q201,2,[\"476\"])};\nif(sp2==4){SetAnswerText(Q201,2,[\"490\"])};",
-                    "on_next": "",
+                    "on_next": "var sp1=MangSP1()[0];\nvar sp2=MangSP1()[1];\nvar a=\"\";\nvar b=\"\";\nif(sp1==1){a=\"305\"};\nif(sp1==2){a=\"432\"};\nif(sp1==3){a=\"476\"};\nif(sp1==4){a=\"490\"};\nif(sp2==1){b=\"305\"};\nif(sp2==2){b=\"432\"};\nif(sp2==3){b=\"476\"};\nif(sp2==4){b=\"490\"};\nif(Contains(Q201,[1])){SetAnswer(Q201a,a)};\nif(Contains(Q201,[2])){SetAnswer(Q201a,b)};",
                     "rules": [
                       {
                         "condition": "((Answer(\"Q104_\"+MangSP1()[0])<Answer(\"Q104_\"+MangSP1()[1]))&&Contains(CurrentQuestion(),[1]))||((Answer(\"Q104_\"+MangSP1()[0])>Answer(\"Q104_\"+MangSP1()[1]))&&Contains(CurrentQuestion(),[2]))",
@@ -4707,6 +4707,207 @@
                         "goto": ""
                       }
                     ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q201a",
+                  "type": "OPEN",
+                  "text": "Mã sản phẩm được thích hơn",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q202",
+                  "type": "OPEN",
+                  "text": "Vì sao Anh/Chị thích mẫu xúc xích đó hơn mẫu còn lại? (Khai thác so sánh trực tiếp về mùi, vị, độ giòn vỏ, kết cấu nhân…)",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q203",
+                  "type": "SINGLE_GRID",
+                  "text": "So sánh trực tiếp trên từng yếu tố dưới đây giữa 2 mẫu Main, Anh/Chị đánh giá MẪU NÀO TỐT HƠN / HỢP KHẨU VỊ HƠN?",
+                  "note": "SHOWCARD ",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Mẫu 1 tốt hơn",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Mẫu 2 tốt hơn",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Ngang nhau",
+                      "code": "3",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Kích thước tổng thể bên ngoài",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Màu sắc chưa chế biến",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Màu sắc sản phẩm sau khi chế biến",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Mùi thơm của sản phẩm & Mùi xông khói",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Độ giòn vỏ",
+                      "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. Độ mặn tổng thể",
+                      "code": "6",
+                      "is_other": false
+                    },
+                    {
+                      "text": "7. Độ ngọt thịt",
+                      "code": "7",
+                      "is_other": false
+                    },
+                    {
+                      "text": "8. Độ nồng của gia vị",
+                      "code": "8",
+                      "is_other": false
+                    },
+                    {
+                      "text": "9. Vị béo ngậy của nhân",
+                      "code": "9",
+                      "is_other": false
+                    },
+                    {
+                      "text": "10. Kết cấu nhân bên trong",
+                      "code": "10",
+                      "is_other": false
+                    },
+                    {
+                      "text": "11. Hậu vị",
+                      "code": "11",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD6",
+                  "type": "EMPTY",
+                  "text": "HƯỚNG DẪN THAO TÁC CHO PVV (SO SÁNH ĐỐI CHỨNG – 2 LƯỢT):\n• Mục đích: Đối chiếu lần lượt từng mẫu Main (hoặc ghép cặp theo Rotation) với 02 mẫu đối thủ (Đối thủ 1 & Đối thủ 2).\n• Trước mỗi lượt so sánh, mời đáp viên ăn 1 miếng củ đậu/bánh lạt và uống nước lọc thanh vị.\n• Đặt mẫu xúc xích chưa chế biến (để xem kích thước, màu sống) và đĩa mẫu đã chế biến (để ngửi mùi & ăn thử 1–2 miếng) của cặp so sánh lên bàn.\n• Thực hiện LƯỢT 1 (với Mẫu Đối thủ 1: R100 – R103), sau đó thu dọn, thanh vị và thực hiện LƯỢT 2 (với Mẫu Đối thủ 2: R200 – R203).\n• Hiển thị mẫu main ở câu Q201\n",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
                   },
                   "conjoint": {},
                   "number_grid": {},
