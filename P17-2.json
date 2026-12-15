@@ -3523,7 +3523,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "if(Contains(S1a,[14])){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -3554,7 +3554,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "if(Contains(S1a,[14])){QuestionHide()};",
                     "on_next": "",
                     "rules": [
                       {
