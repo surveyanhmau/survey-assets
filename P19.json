@@ -794,7 +794,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "2. Xúc xích cao cấp / xúc xích tươi / xúc xích Đức (đóng gói bán tại siêu thị/cửa hàng thực phẩm)",
+                  "text": "2. Xúc xích  / xúc xích xông khói / xúc xích xông khói (đóng gói bán tại siêu thị/cửa hàng thực phẩm)",
                   "code": "2",
                   "media": "",
                   "is_other": false,
@@ -873,7 +873,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Đi ăn tại nhà hàng món Âu (Steakhouse, nhà hàng Ý, Đức, Pháp…) và có gọi món liên quan đến xúc xích",
+                  "text": "1. Tự chuẩn bị bữa sáng nhanh tại nhà (bánh mì ốp la, mì gói, xôi, bánh cuốn…)",
                   "code": "1",
                   "media": "",
                   "is_other": false,
@@ -881,7 +881,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "2. Tổ chức tiệc nướng (BBQ) tại nhà cùng gia đình / bạn bè",
+                  "text": "2. Nấu các món chiên, rán, xào hoặc thả lẩu/nướng đơn giản cho bữa cơm gia đình",
                   "code": "2",
                   "media": "",
                   "is_other": false,
@@ -889,7 +889,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "3. Đi ăn tại nhà hàng lẩu / nướng Hàn Quốc, Nhật Bản",
+                  "text": "3. Chuẩn bị đồ ăn vặt / bữa xế chiều tại nhà cho bản thân hoặc gia đình (trẻ nhỏ)",
                   "code": "3",
                   "media": "",
                   "is_other": false,
@@ -897,7 +897,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "4. Đi ăn tại các chuỗi thức ăn nhanh (Fast food: KFC, Lotteria, McDonald's…)",
+                  "text": "4. Mua đồ ăn sáng chế biến sẵn mang đi (bánh mì kẹp, xôi, hamburger, hotdog vỉa hè/cửa hàng tiện lợi)",
                   "code": "4",
                   "media": "",
                   "is_other": false,
@@ -931,7 +931,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "(!Contains(CurrentQuestion(),[1]))||(!Contains(CurrentQuestion(),[2]))",
+                    "condition": "Contains(CurrentQuestion(),[99])",
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
@@ -945,7 +945,7 @@
             {
               "id": "S12",
               "type": "SINGLE",
-              "text": "Trong 3 tháng qua, trung bình tần suất Anh/Chị sử dụng các sản phẩm xúc xích cao cấp / xúc xích tươi là như thế nào?",
+              "text": "Trong 3 tháng qua, trung bình tần suất Anh/Chị sử dụng các sản phẩm xúc xích  / xúc xích xông khói là như thế nào?",
               "note": "SHOWCARD",
               "media": "",
               "record": false,
@@ -1026,14 +1026,14 @@
             {
               "id": "S13",
               "type": "MULTI",
-              "text": "Vui lòng cho biết Anh/Chị có MUA nhãn hiệu xúc xích cao cấp / xúc xích tươi nào dưới đây trong vòng 1 tháng qua?",
+              "text": "Vui lòng cho biết Anh/Chị có MUA nhãn hiệu xúc xích  / xúc xích xông khói nào dưới đây trong vòng 1 tháng qua?",
               "note": "SHOWPHOTO",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Xúc xích tươi Le Gourmet",
+                  "text": "1. Việt Mỹ Le Gourmet",
                   "code": "1",
                   "media": "",
                   "is_other": false,
@@ -1041,7 +1041,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "2. CP (Dòng xúc xích tươi / cao cấp)",
+                  "text": "2. Xúc xích Vealz C.P",
                   "code": "2",
                   "media": "",
                   "is_other": false,
@@ -1049,7 +1049,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "3. Đức Việt (Dòng xúc xích tươi / cao cấp)",
+                  "text": "3. Xúc xích Romas Đức Việt",
                   "code": "3",
                   "media": "",
                   "is_other": false,
@@ -1057,32 +1057,8 @@
                   "is_header": false
                 },
                 {
-                  "text": "4. G Kitchen (Dòng xúc xích tươi / cao cấp)",
+                  "text": "4. O'LALA Xúc xích xông khói",
                   "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Vissan (Dòng xúc xích tươi)",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Ông Già IKA",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Nipon / Cầu Tre",
-                  "code": "7",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1115,7 +1091,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "!Contains(CurrentQuestion(),[1,2,3])",
+                    "condition": "!Contains(CurrentQuestion(),[1,2,3,4])",
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
@@ -1129,57 +1105,36 @@
             {
               "id": "S14",
               "type": "SINGLE",
-              "text": "Trong đó, đâu là nhãn hiệu xúc xích cao cấp Anh/Chị sử dụng THƯỜNG XUYÊN NHẤT trong 1 tháng qua?",
+              "text": "Trong đó, đâu là nhãn hiệu xúc xích  Anh/Chị sử dụng THƯỜNG XUYÊN NHẤT trong 1 tháng qua?",
               "note": "SHOWPHOTO",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Xúc xích tươi Le Gourmet",
+                  "text": "1. Việt Mỹ Le Gourmet",
                   "code": "1",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "2. CP (Dòng xúc xích tươi / cao cấp)",
+                  "text": "2. Xúc xích Vealz C.P",
                   "code": "2",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "3. Đức Việt (Dòng xúc xích tươi / cao cấp)",
+                  "text": "3. Xúc xích Romas Đức Việt",
                   "code": "3",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "4. G Kitchen (Dòng xúc xích tươi / cao cấp)",
+                  "text": "4. O'LALA Xúc xích xông khói",
                   "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Vissan (Dòng xúc xích tươi)",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Ông Già IKA",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Nipon / Cầu Tre",
-                  "code": "7",
                   "media": "",
                   "is_other": false,
                   "is_header": false
@@ -1188,7 +1143,7 @@
                   "text": "97. Nhãn hiệu nhập khẩu khác (Ghi rõ: …………………)",
                   "code": "97",
                   "media": "",
-                  "is_other": false,
+                  "is_other": true,
                   "is_header": false
                 }
               ],
@@ -1210,7 +1165,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "!Contains(CurrentQuestion(),[1,2,3])",
+                    "condition": "!Contains(CurrentQuestion(),[1,2,3,4])",
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
@@ -1224,7 +1179,7 @@
             {
               "id": "S15",
               "type": "SINGLE",
-              "text": "Nhận định nào sau đây miêu tả đúng nhất vai trò của Anh/Chị trong việc đưa ra quyết định lựa chọn nhãn hiệu xúc xích cao cấp đang sử dụng?",
+              "text": "Nhận định nào sau đây miêu tả đúng nhất vai trò của Anh/Chị trong việc đưa ra quyết định lựa chọn nhãn hiệu xúc xích  đang sử dụng?",
               "note": "SHOWCARD",
               "media": "",
               "record": false,
@@ -1291,7 +1246,7 @@
             {
               "id": "HD1",
               "type": "EMPTY",
-              "text": "PVV nói:\nAnh/Chị đã đạt đủ tiêu chuẩn tham gia nghiên cứu của chúng tôi. Trước khi đặt lịch hẹn tham gia buổi dùng thử sản phẩm, em xin phép hỏi thêm Anh/Chị một vài câu hỏi ngắn về thói quen sử dụng và mua sắm xúc xích cao cấp của gia đình mình nhé.",
+              "text": "PVV nói:\nAnh/Chị đã đạt đủ tiêu chuẩn tham gia nghiên cứu của chúng tôi. Trước khi đặt lịch hẹn tham gia buổi dùng thử sản phẩm, em xin phép hỏi thêm Anh/Chị một vài câu hỏi ngắn về thói quen sử dụng và mua sắm xúc xích  của gia đình mình nhé.",
               "note": "",
               "media": "",
               "record": false,
@@ -1323,14 +1278,14 @@
             {
               "id": "U1a",
               "type": "MULTI",
-              "text": "Động lực / Lý do nào khiến Anh/Chị lựa chọn sử dụng các sản phẩm XÚC XÍCH CAO CẤP / XÚC XÍCH TƯƠI?",
+              "text": "Động lực / Lý do nào khiến Anh/Chị lựa chọn sử dụng các sản phẩm XÚC XÍCH  / XÚC XÍCH XÔNG KHÓI?",
               "note": "SHOWCARD ",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Hương vị thơm ngon, đậm đà vị thịt tự nhiên hơn xúc xích thường",
+                  "text": "1. Tiện lợi, chế biến nhanh gọn (chỉ cần chiên/nướng/luộc vài phút là ăn được)",
                   "code": "1",
                   "media": "",
                   "is_other": false,
@@ -1338,7 +1293,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "2. Tỷ lệ thịt cao, ít pha bột, giàu dinh dưỡng",
+                  "text": "2. Tiết kiệm thời gian chuẩn bị bữa sáng hoặc bữa ăn khi bận rộn",
                   "code": "2",
                   "media": "",
                   "is_other": false,
@@ -1346,7 +1301,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "3. Chất lượng đảm bảo, an toàn vệ sinh thực phẩm, ít chất bảo quản",
+                  "text": "3. Hương vị thơm ngon, đậm đà, mùi xông khói kích thích vị giác",
                   "code": "3",
                   "media": "",
                   "is_other": false,
@@ -1354,7 +1309,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "4. Vỏ giòn sần sật, cảm giác ăn ngon miệng hơn",
+                  "text": "4. Dễ kết hợp với nhiều món ăn hàng ngày (mì gói, bánh mì, cơm chiên, xôi, lẩu…)",
                   "code": "4",
                   "media": "",
                   "is_other": false,
@@ -1362,7 +1317,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "5. Tiện lợi, chế biến nhanh gọn cho bữa sáng hoặc bữa ăn bận rộn",
+                  "text": "5. Các thành viên trong gia đình (đặc biệt là trẻ nhỏ) rất thích ăn",
                   "code": "5",
                   "media": "",
                   "is_other": false,
@@ -1370,7 +1325,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "6. Phù hợp để tổ chức tiệc nướng (BBQ), tụ họp gia đình / bạn bè",
+                  "text": "6. Là món ăn vặt / bữa xế chiều ngon miệng, tiện dùng tại nhà",
                   "code": "6",
                   "media": "",
                   "is_other": false,
@@ -1378,7 +1333,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "7. Đổi món, làm phong phú thực đơn món Âu tại nhà",
+                  "text": "7. Phù hợp làm đồ nhắm (nhậu) hoặc món ăn thêm trong các buổi tụ họp bạn bè, gia đình",
                   "code": "7",
                   "media": "",
                   "is_other": false,
@@ -1386,7 +1341,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "8. Các thành viên trong gia đình (đặc biệt là trẻ nhỏ/người thân) yêu thích",
+                  "text": "8. Giá cả hợp lý, phù hợp với chi tiêu hàng ngày của gia đình",
                   "code": "8",
                   "media": "",
                   "is_other": false,
@@ -1394,8 +1349,16 @@
                   "is_header": false
                 },
                 {
-                  "text": "9. Thương hiệu uy tín, đáng tin cậy",
+                  "text": "9. Dễ mua, luôn có sẵn tại siêu thị, cửa hàng tiện lợi, tạp hóa gần nhà",
                   "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Bảo quản được lâu trong tủ lạnh/tủ đông để dự trữ sẵn khi cần",
+                  "code": "10",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1435,71 +1398,78 @@
             {
               "id": "U1b",
               "type": "SINGLE",
-              "text": "Trong đó, đâu là động lực QUAN TRỌNG NHẤT? ",
+              "text": "Trong đó, đâu là động lực QUAN TRỌNG NHẤT?",
               "note": "SHOWCARD ",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Hương vị thơm ngon, đậm đà vị thịt tự nhiên hơn xúc xích thường",
+                  "text": "1. Tiện lợi, chế biến nhanh gọn (chỉ cần chiên/nướng/luộc vài phút là ăn được)",
                   "code": "1",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "2. Tỷ lệ thịt cao, ít pha bột, giàu dinh dưỡng",
+                  "text": "2. Tiết kiệm thời gian chuẩn bị bữa sáng hoặc bữa ăn khi bận rộn",
                   "code": "2",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "3. Chất lượng đảm bảo, an toàn vệ sinh thực phẩm, ít chất bảo quản",
+                  "text": "3. Hương vị thơm ngon, đậm đà, mùi xông khói kích thích vị giác",
                   "code": "3",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "4. Vỏ giòn sần sật, cảm giác ăn ngon miệng hơn",
+                  "text": "4. Dễ kết hợp với nhiều món ăn hàng ngày (mì gói, bánh mì, cơm chiên, xôi, lẩu…)",
                   "code": "4",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "5. Tiện lợi, chế biến nhanh gọn cho bữa sáng hoặc bữa ăn bận rộn",
+                  "text": "5. Các thành viên trong gia đình (đặc biệt là trẻ nhỏ) rất thích ăn",
                   "code": "5",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "6. Phù hợp để tổ chức tiệc nướng (BBQ), tụ họp gia đình / bạn bè",
+                  "text": "6. Là món ăn vặt / bữa xế chiều ngon miệng, tiện dùng tại nhà",
                   "code": "6",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "7. Đổi món, làm phong phú thực đơn món Âu tại nhà",
+                  "text": "7. Phù hợp làm đồ nhắm (nhậu) hoặc món ăn thêm trong các buổi tụ họp bạn bè, gia đình",
                   "code": "7",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "8. Các thành viên trong gia đình (đặc biệt là trẻ nhỏ/người thân) yêu thích",
+                  "text": "8. Giá cả hợp lý, phù hợp với chi tiêu hàng ngày của gia đình",
                   "code": "8",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "9. Thương hiệu uy tín, đáng tin cậy",
+                  "text": "9. Dễ mua, luôn có sẵn tại siêu thị, cửa hàng tiện lợi, tạp hóa gần nhà",
                   "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Bảo quản được lâu trong tủ lạnh/tủ đông để dự trữ sẵn khi cần",
+                  "code": "10",
                   "media": "",
                   "is_other": false,
                   "is_header": false
@@ -1537,7 +1507,7 @@
             {
               "id": "U2a",
               "type": "MULTI",
-              "text": "Anh/Chị thường chế biến và sử dụng xúc xích cao cấp / xúc xích tươi theo những cách nào và vào dịp nào?",
+              "text": "Anh/Chị thường chế biến và sử dụng xúc xích  / xúc xích xông khói theo những cách nào và vào dịp nào?",
               "note": "SHOWCARD ",
               "media": "",
               "record": false,
@@ -1706,7 +1676,7 @@
             {
               "id": "U3",
               "type": "MULTI",
-              "text": "Thông thường, những ai trong gia đình Anh/Chị cùng ăn các sản phẩm xúc xích cao cấp / xúc xích tươi?",
+              "text": "Thông thường, những ai trong gia đình Anh/Chị cùng ăn các sản phẩm xúc xích  / xúc xích xông khói?",
               "note": "SHOWCARD ",
               "media": "",
               "record": false,
@@ -1809,7 +1779,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "3. Tỷ lệ thịt cao, cảm nhận rõ chất lượng thịt tươi",
+                  "text": "3. Tỷ lệ thịt cao, cảm nhận rõ chất lượng thịt xông khói",
                   "code": "3",
                   "media": "",
                   "is_other": false,
@@ -1914,7 +1884,7 @@
             {
               "id": "U5",
               "type": "MULTI",
-              "text": "Khi chọn mua một sản phẩm XÚC XÍCH CAO CẤP mới hoặc nhãn hiệu khác, 3 yếu tố nào quan trọng nhất đối với Anh/Chị?\n(Chọn tối đa 3 yếu tố)",
+              "text": "Khi chọn mua một sản phẩm XÚC XÍCH  mới hoặc nhãn hiệu khác, 3 yếu tố nào quan trọng nhất đối với Anh/Chị?\n(Chọn tối đa 3 yếu tố)",
               "note": "SHOWCARD ",
               "media": "",
               "record": false,
@@ -2018,7 +1988,7 @@
             {
               "id": "U6a",
               "type": "MULTI",
-              "text": "Anh/Chị thường mua các sản phẩm xúc xích cao cấp / xúc xích tươi ở những kênh / địa điểm nào?",
+              "text": "Anh/Chị thường mua các sản phẩm xúc xích  / xúc xích xông khói ở những kênh / địa điểm nào?",
               "note": "SHOWCARD ",
               "media": "",
               "record": false,
@@ -2202,7 +2172,7 @@
             {
               "id": "S16",
               "type": "SINGLE",
-              "text": "Hiện công ty chúng tôi đang tiến hành cuộc khảo sát đánh giá và dùng thử sản phẩm xúc xích cao cấp tại địa điểm tập trung vào Tháng 11/2026 (khung giờ Sáng 7h30–11h30 hoặc Chiều 13h30–17h00). Xin cho biết Anh/Chị có sẵn lòng tham gia cuộc khảo sát này vào ngày ____/11/2026 tại ___________________________ với chúng tôi không?",
+              "text": "Hiện công ty chúng tôi đang tiến hành cuộc khảo sát đánh giá và dùng thử sản phẩm xúc xích  tại địa điểm tập trung vào Tháng 12/2026 (khung giờ Sáng 7h30–11h30 hoặc Chiều 13h30–17h00). Xin cho biết Anh/Chị có sẵn lòng tham gia cuộc khảo sát này vào ngày ____/12/2026 tại ___________________________ với chúng tôi không?",
               "note": "",
               "media": "",
               "record": false,
@@ -2373,7 +2343,7 @@
             {
               "id": "HD3",
               "type": "EMPTY",
-              "text": "HƯỚNG DẪN THAO TÁC CHO PVV (ÁP DỤNG CHO 2 MẪU Main):\n1. Thanh vị: Mời đáp viên ăn 1 miếng củ đầu/bánh lạt và uống 1 ngụm nước lọc trước khi thử mẫu (ăn trước, uống nước sau).\n2. Giai đoạn Trước chế biến (Q101 – Q103): Đặt 01 đĩa mẫu xúc xích nguyên cây CHƯA CHẾ BIẾN lên bàn theo thứ tự Rotation để đáp viên quan sát kích thước & màu sắc bên ngoài, sau đó cất đi.\n3. Giai đoạn Sau chế biến (Q104 – Q126): Mang ra 01 đĩa mẫu xúc xích ĐÃ CHẾ BIẾN (nướng/áp chảo chuẩn nhiệt độ). Mời đáp viên quan sát màu sắc, ngửi mùi thơm và ăn thử 1–2 miếng vừa đủ cảm nhận.\n4. Trên bàn phỏng vấn chỉ để DUY NHẤT 01 mẫu thử tại một thời điểm.",
+              "text": "HƯỚNG DẪN THAO TÁC CHO PVV (ÁP DỤNG CHO 2 MẪU):\n1. Thanh vị: Mời đáp viên ăn 1 miếng củ đậu/bánh lạt và uống 1 ngụm nước lọc trước khi thử mẫu (ăn trước, uống nước sau).\n2. Giai đoạn Trước chế biến: Đặt 01 đĩa mẫu xúc xích nguyên cây CHƯA CHẾ BIẾN lên bàn theo thứ tự Rotation để đáp viên quan sát kích thước & màu sắc bên ngoài, sau đó cất đi.\n3. Giai đoạn Sau chế biến: Mang ra 01 đĩa mẫu xúc xích ĐÃ CHẾ BIẾN (nướng/áp chảo chuẩn nhiệt độ). Mời đáp viên quan sát màu sắc, ngửi mùi thơm và ăn thử 1–2 miếng vừa đủ cảm nhận.\n4. Trên bàn phỏng vấn chỉ để DUY NHẤT 01 mẫu thử tại một thời điểm.",
               "note": "",
               "media": "",
               "record": false,
@@ -2437,7 +2407,7 @@
                 {
                   "id": "HD4",
                   "type": "EMPTY",
-                  "text": "HƯỚNG DẪN CHUYỂN MẪU THỬ (MẪU THỨ 2 Main):\n• PVV thu dọn sạch đĩa mẫu thử thứ 1 khuất khỏi tầm mắt đáp viên.\n• Mời đáp viên ăn 1 miếng táo/bánh mì lạt và uống nước lọc thanh vị.\n• LẶP LẠI TOÀN BỘ TỪ Q100 ĐẾN Q126 CHO MẪU THỬ THỨ 2 Main THEO ROTATION.",
+                  "text": "HƯỚNG DẪN CHUYỂN MẪU THỬ (MẪU THỨ 2):\n• PVV thu dọn sạch đĩa mẫu thử thứ 1 khuất khỏi tầm mắt đáp viên.\n• Mời đáp viên ăn 1 miếng táo/bánh mì lạt và uống nước lọc thanh vị.\n• LẶP LẠI TOÀN BỘ TỪ Q100 ĐẾN Q126 CHO MẪU THỬ THỨ 2  THEO ROTATION.",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -2568,7 +2538,7 @@
                 {
                   "id": "Q102",
                   "type": "SINGLE",
-                  "text": "Về MÀU SẮC CỦA SẢN PHẨM KHI CHƯA CHẾ BIẾN, Anh/Chị đánh giá như thế nào?",
+                  "text": "Về HÌNH THỨC & MÀU SẮC CỦA XÚC XÍCH KHI CHƯA CHẾ BIẾN, Anh/Chị đánh giá như thế nào?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -2635,7 +2605,7 @@
                 {
                   "id": "Q103",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về HÌNH THỨC & MÀU SẮC BÊN NGOÀI KHI CHƯA CHẾ BIẾN của sản phẩm xúc xích này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về HÌNH THỨC & MÀU SẮC BÊN NGOÀI KHI CHƯA CHẾ BIẾN của xúc xích này?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -2851,7 +2821,7 @@
                         "condition": "Contains(Q104,[1,2,3,4])",
                         "action": "Goto",
                         "message": "",
-                        "goto": "Q106"
+                        "goto": "HD41"
                       }
                     ]
                   },
@@ -2918,9 +2888,73 @@
                   "form": {}
                 },
                 {
+                  "id": "HD41",
+                  "type": "EMPTY",
+                  "text": "Lưu ý cho PVV ngồi bàn: cần check lại logic giữa câu Q105a,b với thang điểm đánh giá độ yêu thích cho từng thuộc tính\nVD: Q105a đáp viên trả lời mùi thịt thơm tôi thích nhưng Q109 chọn code 1-3\nQ105b: đáp viên trả lời hậu vị nhạt không thích nhưng Q125 chọn code 5-7",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD42",
+                  "type": "EMPTY",
+                  "text": "ĐÁNH GIÁ CHI TIẾT CÁC THUỘC TÍNH CẢM QUAN SAU CHẾ BIẾN",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
                   "id": "Q106",
                   "type": "SINGLE",
-                  "text": "Về MÀU SẮC SẢN PHẨM SAU KHI CHẾ BIẾN, Anh/Chị đánh giá như thế nào?",
+                  "text": "Về HÌNH THỨC & MÀU SẮC SẢN PHẨM XÚC XÍCH SAU KHI CHẾ BIẾN, Anh/Chị đánh giá như thế nào?",
                   "note": "SHOWCARD",
                   "media": "",
                   "record": false,
@@ -2994,7 +3028,7 @@
                 {
                   "id": "Q107",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về MÀU SẮC SẢN PHẨM SAU KHI CHẾ BIẾN?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về HÌNH THỨC & MÀU SẮC SẢN PHẨM XÚC XÍCH SAU KHI CHẾ BIẾN?",
                   "note": "SHOWCARD",
                   "media": "",
                   "record": false,
@@ -3082,7 +3116,7 @@
                 {
                   "id": "Q108",
                   "type": "SINGLE",
-                  "text": "Về MÙI THƠM CỦA SẢN PHẨM (mùi thịt, mùi gia vị tổng thể), Anh/Chị đánh giá như thế nào?",
+                  "text": "Về MÙI THƠM CỦA XÚC XÍCH (mùi thịt, mùi gia vị tổng thể), Anh/Chị đánh giá như thế nào?",
                   "note": "SHOWCARD",
                   "media": "",
                   "record": false,
@@ -3156,7 +3190,7 @@
                 {
                   "id": "Q109",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về MÙI THƠM CỦA SẢN PHẨM này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về MÙI THƠM CỦA XÚC XÍCH (mùi thịt, mùi gia vị tổng thể )này?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -3318,7 +3352,7 @@
                 {
                   "id": "Q111",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về MÙI XÔNG KHÓI của sản phẩm này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về MÙI XÔNG KHÓI của xúc xích này?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -3406,7 +3440,7 @@
                 {
                   "id": "Q112",
                   "type": "SINGLE",
-                  "text": "Về ĐỘ GIÒN CỦA VỎ xúc xích khi cắn, Anh/Chị đánh giá như thế nào?",
+                  "text": "Về ĐỘ GIÒN CỦA VỎ XÚC XÍCH KHI ĂN, Anh/Chị đánh giá như thế nào?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -3480,7 +3514,7 @@
                 {
                   "id": "Q113",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ GIÒN CỦA VỎ xúc xích này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ GIÒN CỦA VỎ XÚC XÍCH KHI ĂN?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -3642,7 +3676,7 @@
                 {
                   "id": "Q115",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ MẶN TỔNG THỂ của sản phẩm này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ MẶN TỔNG THỂ của xúc xích này?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -3804,7 +3838,7 @@
                 {
                   "id": "Q117",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ NGỌT THỊT của sản phẩm này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ NGỌT THỊT tự nhiên của xúc xích này?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -3966,7 +4000,7 @@
                 {
                   "id": "Q119",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ NỒNG CỦA GIA VỊ trong sản phẩm này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về ĐỘ NỒNG CỦA GIA VỊ (tiêu, tỏi, thảo mộc…) trong xúc xích  này?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -4216,7 +4250,7 @@
                 {
                   "id": "Q122",
                   "type": "SINGLE",
-                  "text": "Về KẾT CẤU NHÂN BÊN TRONG của xúc xích khi nhai, Anh/Chị đánh giá như thế nào?",
+                  "text": "Về KẾT CẤU NHÂN BÊN TRONG của xúc xích khi ăn, Anh/Chị đánh giá như thế nào?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -4378,7 +4412,7 @@
                 {
                   "id": "Q124",
                   "type": "SINGLE",
-                  "text": "Về HẬU VỊ (vị đọng lại sau khi nuốt) của xúc xích, Anh/Chị đánh giá như thế nào?",
+                  "text": "Về HẬU VỊ (vị đọng lại sau khi ăn) của xúc xích, Anh/Chị đánh giá như thế nào?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -4452,7 +4486,7 @@
                 {
                   "id": "Q125",
                   "type": "SINGLE",
-                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về HẬU VỊ của sản phẩm xúc xích này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về HẬU VỊ (vị đọng lại sau khi ăn) của xúc xich này?",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -4779,7 +4813,7 @@
                 {
                   "id": "Q203",
                   "type": "SINGLE_GRID",
-                  "text": "So sánh trực tiếp trên từng yếu tố dưới đây giữa 2 mẫu Main, Anh/Chị đánh giá MẪU NÀO TỐT HƠN / HỢP KHẨU VỊ HƠN?",
+                  "text": "So sánh trực tiếp trên từng yếu tố dưới đây giữa 2 mẫu Main, Anh/Chị đánh giá MẪU NÀO TỐT HƠN / HỢP KHẨU VỊ HƠN?\n\nDành cho Pvv ngồi bàn: cần lưu ý câu Q203 và Q202, Q203 code được chọn phải có trong câu trả lời Q202\nVD: đáp viên trả lời ở Q202 có ý độ giòn vỏ thì Q203 ý này phải có, nếu đáp viên không trả lời thì phải hỏi lại đáp viên ý này, nếu đáp viên vẫn nói không có thì báo lại",
                   "note": "SHOWCARD ",
                   "media": "",
                   "record": false,
@@ -4884,7 +4918,7 @@
                 {
                   "id": "HD6",
                   "type": "EMPTY",
-                  "text": "HƯỚNG DẪN THAO TÁC CHO PVV (SO SÁNH ĐỐI CHỨNG – 2 LƯỢT):\n• Mục đích: Đối chiếu lần lượt từng mẫu Main (hoặc ghép cặp theo Rotation) với 02 mẫu đối thủ (Đối thủ 1 & Đối thủ 2).\n• Trước mỗi lượt so sánh, mời đáp viên ăn 1 miếng củ đậu/bánh lạt và uống nước lọc thanh vị.\n• Đặt mẫu xúc xích chưa chế biến (để xem kích thước, màu sống) và đĩa mẫu đã chế biến (để ngửi mùi & ăn thử 1–2 miếng) của cặp so sánh lên bàn.\n• Thực hiện LƯỢT 1 (với Mẫu Đối thủ 1: R100 – R103), sau đó thu dọn, thanh vị và thực hiện LƯỢT 2 (với Mẫu Đối thủ 2: R200 – R203).\n• Hiển thị mẫu main ở câu Q201\n",
+                  "text": "HƯỚNG DẪN THAO TÁC CHO PVV (SO SÁNH ĐỐI CHỨNG – 2 LƯỢT):\n• Mục đích: Đối chiếu mẫu sản phẩm yêu thích nhất với 02 mẫu thử  (mẫu thử 1 & mẫu thử 2).\n• Trước mỗi lượt so sánh, mời đáp viên ăn 1 miếng củ đậu/bánh lạt và uống nước lọc thanh vị.\n• Đặt mẫu xúc xích chưa chế biến (để xem kích thước, màu sống) và đĩa mẫu đã chế biến (để ngửi mùi & ăn thử 1–2 miếng) của cặp so sánh lên bàn.\n• Thực hiện LƯỢT 1 (với Mẫu Đối thủ 1: R100 – R103), sau đó thu dọn, thanh vị và thực hiện LƯỢT 2 (với Mẫu Đối thủ 2: R200 – R203).\n• Hiển thị mẫu sản phẩm chính ở câu Q201",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4944,7 +4978,7 @@
                     {
                       "id": "R100",
                       "type": "OPEN",
-                      "text": "Ghi nhận cặp sản phẩm đang so sánh ở Lượt <no>{0}</no>:\nMẫu Main {1} vs. Mẫu Đối thủ <no>{2}</no>\n(Ghi mã mù: )",
+                      "text": "Ghi nhận cặp sản phẩm đang so sánh ở Lượt <no>{0}</no>:\nMẫu Mã {1} vs. Mẫu Mã {2}\n(Ghi mã mù: )",
                       "note": "",
                       "media": "",
                       "record": false,
@@ -4964,7 +4998,7 @@
                         "search": false
                       },
                       "logic": {
-                        "on_enter": "var a=\"\";\nif(LoopOrder()==1){a=\"1\"};\nif(LoopOrder()==2){a=\"2 (Sau khi đã thanh vị)\"};\nSetQuestionText(CurrentQuestion(),[a,Answer(Q201a),LoopOrder()]);\nSetAnswer(CurrentQuestion(),LoopName());",
+                        "on_enter": "var a=\"\";\nif(LoopOrder()==1){a=\"1\"};\nif(LoopOrder()==2){a=\"2 (Sau khi đã thanh vị)\"};\nSetQuestionText(CurrentQuestion(),[a,Answer(Q201a),LoopName()]);\nSetAnswer(CurrentQuestion(),LoopName());",
                         "on_next": "",
                         "rules": []
                       },
@@ -4982,14 +5016,14 @@
                       "readonly": false,
                       "answers": [
                         {
-                          "text": "1. Thích MẪU Main hơn (Mã: {0})",
+                          "text": "1. Thích MẪU (Mã: {0}) hơn",
                           "code": "1",
                           "media": "",
                           "is_other": false,
                           "is_header": false
                         },
                         {
-                          "text": "2. Thích MẪU ĐỐI THỦ {0} hơn (Mã: {1})",
+                          "text": "2. Thích MẪU (Mã: {0}) hơn",
                           "code": "2",
                           "media": "",
                           "is_other": false,
@@ -5010,7 +5044,7 @@
                         "search": false
                       },
                       "logic": {
-                        "on_enter": "SetAnswerText(CurrentQuestion(),1,[Answer(Q201a)]);\nSetAnswerText(CurrentQuestion(),2,[LoopOrder(),LoopName()]);",
+                        "on_enter": "SetAnswerText(CurrentQuestion(),1,[Answer(Q201a)]);\nSetAnswerText(CurrentQuestion(),2,[LoopName()]);",
                         "on_next": "",
                         "rules": []
                       },
@@ -5053,7 +5087,7 @@
                     {
                       "id": "R103a",
                       "type": "MULTI",
-                      "text": "Cụ thể, MẪU ANH/CHỊ VỪA CHỌN THÍCH HƠN {0} vượt trội / tốt hơn mẫu còn lại ở những yếu tố nào dưới đây?\n(Có thể chọn nhiều yếu tố)",
+                      "text": "Cụ thể, MẪU {0} ANH/CHỊ VỪA CHỌN vượt trội / tốt hơn mẫu còn lại ở những yếu tố nào dưới đây?\n(Có thể chọn nhiều yếu tố)",
                       "note": "SHOWCARD",
                       "media": "",
                       "record": false,
@@ -5189,7 +5223,7 @@
                     {
                       "id": "R103b",
                       "type": "MULTI",
-                      "text": "Cụ thể, MẪU ANH/CHỊ VỪA CHỌN THÍCH HƠN {0} vượt trội / tốt hơn mẫu còn lại ở những yếu tố nào dưới đây?\n(Có thể chọn nhiều yếu tố)",
+                      "text": "Cụ thể, MẪU {0} ANH/CHỊ VỪA CHỌN vượt trội / tốt hơn mẫu còn lại ở những yếu tố nào dưới đây?\n(Có thể chọn nhiều yếu tố)",
                       "note": "SHOWCARD",
                       "media": "",
                       "record": false,
