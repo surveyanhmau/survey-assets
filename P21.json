@@ -4905,7 +4905,7 @@
                   "options": {
                     "answer_random": false,
                     "topic_random": false,
-                    "flip_table": false,
+                    "flip_table": true,
                     "two_state": false
                   },
                   "logic": {
@@ -4975,7 +4975,7 @@
                   "options": {
                     "answer_random": false,
                     "topic_random": false,
-                    "flip_table": false,
+                    "flip_table": true,
                     "two_state": false
                   },
                   "logic": {
@@ -5114,7 +5114,7 @@
                           "text": "97. Khác (ghi rõ:…)",
                           "code": "97",
                           "media": "",
-                          "is_other": false,
+                          "is_other": true,
                           "is_header": false
                         }
                       ],
