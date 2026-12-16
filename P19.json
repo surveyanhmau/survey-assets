@@ -2684,6 +2684,38 @@
                   "form": {}
                 },
                 {
+                  "id": "HD42",
+                  "type": "EMPTY",
+                  "text": "ĐÁNH GIÁ CHI TIẾT CÁC THUỘC TÍNH CẢM QUAN SAU CHẾ BIẾN",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
                   "id": "Q104",
                   "type": "SINGLE",
                   "text": "Câu nào nói lên đúng nhất mức độ THÍCH / KHÔNG THÍCH của Anh/Chị về TỔNG THỂ sản phẩm xúc xích sau khi chế biến này?",
@@ -2891,38 +2923,6 @@
                   "id": "HD41",
                   "type": "EMPTY",
                   "text": "Lưu ý cho PVV ngồi bàn: cần check lại logic giữa câu Q105a,b với thang điểm đánh giá độ yêu thích cho từng thuộc tính\nVD: Q105a đáp viên trả lời mùi thịt thơm tôi thích nhưng Q109 chọn code 1-3\nQ105b: đáp viên trả lời hậu vị nhạt không thích nhưng Q125 chọn code 5-7",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "HD42",
-                  "type": "EMPTY",
-                  "text": "ĐÁNH GIÁ CHI TIẾT CÁC THUỘC TÍNH CẢM QUAN SAU CHẾ BIẾN",
                   "note": "",
                   "media": "",
                   "record": false,
