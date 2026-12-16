@@ -2677,16 +2677,23 @@
                   "logic": {
                     "on_enter": "",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "(Contains(Q102,[1,5])&&Contains(Q103,[6,7]))||(Contains(Q102,[3])&&Contains(Q103,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
                   "form": {}
                 },
                 {
-                  "id": "HD42",
+                  "id": "HD40",
                   "type": "EMPTY",
-                  "text": "ĐÁNH GIÁ CHI TIẾT CÁC THUỘC TÍNH CẢM QUAN SAU CHẾ BIẾN",
+                  "text": "ĐÁNH GIÁ TỔNG THỂ & KHAI THÁC Ý KIẾN MỞ SAU KHI CHẾ BIẾN",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -3106,6 +3113,12 @@
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q106,[1,5])&&Contains(Q107,[6,7]))||(Contains(Q106,[3])&&Contains(Q107,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
                       }
                     ]
                   },
@@ -3265,6 +3278,12 @@
                     "rules": [
                       {
                         "condition": "(Contains(Q104,[7])&&Contains(Q109,[1,2]))||(Contains(Q104,[1])&&Contains(Q109,[6,7]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q108,[1,5])&&Contains(Q109,[6,7]))||(Contains(Q108,[3])&&Contains(Q109,[1,2]))",
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
@@ -3430,6 +3449,12 @@
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q110,[1,5])&&Contains(Q111,[6,7]))||(Contains(Q110,[3])&&Contains(Q111,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
                       }
                     ]
                   },
@@ -3589,6 +3614,12 @@
                     "rules": [
                       {
                         "condition": "(Contains(Q104,[7])&&Contains(Q113,[1,2]))||(Contains(Q104,[1])&&Contains(Q113,[6,7]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q112,[1,5])&&Contains(Q113,[6,7]))||(Contains(Q112,[3])&&Contains(Q113,[1,2]))",
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
@@ -3754,6 +3785,12 @@
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q114,[1,5])&&Contains(Q115,[6,7]))||(Contains(Q114,[3])&&Contains(Q115,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
                       }
                     ]
                   },
@@ -3913,6 +3950,12 @@
                     "rules": [
                       {
                         "condition": "(Contains(Q104,[7])&&Contains(Q117,[1,2]))||(Contains(Q104,[1])&&Contains(Q117,[6,7]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q116,[1,5])&&Contains(Q117,[6,7]))||(Contains(Q116,[3])&&Contains(Q117,[1,2]))",
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
@@ -4078,6 +4121,12 @@
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q118,[1,5])&&Contains(Q119,[6,7]))||(Contains(Q118,[3])&&Contains(Q119,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
                       }
                     ]
                   },
@@ -4237,6 +4286,12 @@
                     "rules": [
                       {
                         "condition": "(Contains(Q104,[7])&&Contains(Q121,[1,2]))||(Contains(Q104,[1])&&Contains(Q121,[6,7]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q120,[1,5])&&Contains(Q121,[6,7]))||(Contains(Q120,[3])&&Contains(Q121,[1,2]))",
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
@@ -4402,6 +4457,12 @@
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q122,[1,5])&&Contains(Q123,[6,7]))||(Contains(Q122,[3])&&Contains(Q123,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
                       }
                     ]
                   },
@@ -4564,6 +4625,12 @@
                         "action": "Hard",
                         "message": "SAI LOGIC",
                         "goto": ""
+                      },
+                      {
+                        "condition": "(Contains(Q124,[1,5])&&Contains(Q125,[6,7]))||(Contains(Q124,[3])&&Contains(Q125,[1,2]))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
                       }
                     ]
                   },
@@ -4664,7 +4731,7 @@
                 {
                   "id": "HD5",
                   "type": "EMPTY",
-                  "text": "HƯỚNG DẪN CHO PVV:\n• Đặt đồng thời cả 2 đĩa mẫu thử Main đã chế biến lên bàn theo đúng thứ tự thử của đáp viên (Mẫu 1 bên trái, Mẫu 2 bên phải).\n• Mời đáp viên thanh vị và thử lại từng mẫu nếu cần trước khi trả lời câu hỏi so sánh bắt buộc.",
+                  "text": "HƯỚNG DẪN CHO PVV:\n• Đặt đồng thời cả 2 đĩa mẫu thử sản phầ chính đã chế biến lên bàn theo đúng thứ tự thử của đáp viên (Mẫu 1 bên trái, Mẫu 2 bên phải).\n• Mời đáp viên thanh vị và thử lại từng mẫu nếu cần trước khi trả lời câu hỏi so sánh bắt buộc.",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4696,7 +4763,7 @@
                 {
                   "id": "Q201",
                   "type": "SINGLE",
-                  "text": "Trong 2 sản phẩm xúc xích Main Anh/Chị vừa dùng thử, Anh/Chị THÍCH sản phẩm nào hơn?",
+                  "text": "Trong 2 sản phẩm xúc xích Anh/Chị vừa dùng thử, Anh/Chị THÍCH sản phẩm nào hơn?",
                   "note": "",
                   "media": "",
                   "record": false,
