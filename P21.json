@@ -741,7 +741,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "3. Đang gặp các vấn đề về tiêu hóa, tiết niệu",
+                  "text": "3. Đang gặp các vấn đề về tiêu hóa, tiết niệu (khó tiêu, đầy hơi, táo bón, tiêu chảy, hội chứng trào ngược dạ dày thực quản,…)",
                   "code": "3",
                   "media": "",
                   "is_other": false,
@@ -749,7 +749,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "4. (khó tiêu, đầy hơi, táo bón, tiêu chảy, hội chứng trào ngược dạ dày thực quản,…)",
+                  "text": "4. Vấn đề về vị giác (nêm, nếm mùi vị thực phẩm)",
                   "code": "4",
                   "media": "",
                   "is_other": false,
@@ -757,16 +757,8 @@
                   "is_header": false
                 },
                 {
-                  "text": "5. Vấn đề về vị giác (nêm, nếm mùi vị thực phẩm)",
+                  "text": "5. Vấn đề về khứu giác (ngửi mùi vị thực phẩm)",
                   "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Vấn đề về khứu giác (ngửi mùi vị thực phẩm)",
-                  "code": "6",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2403,7 +2395,7 @@
                 {
                   "id": "HDP2",
                   "type": "EMPTY",
-                  "text": "Hướng dẫn:\n•\tPVV đặt lại 3 mẫu thử lên bàn, với thứ tự thử tương ứng với sản phẩm từ trái qua phải của đáp viên.  \n•\tPVV mời đáp viên ăn củ sắn và uống nước thanh vị rồi thử lại sản phẩm test đầu tiên, sau đó tiếp tục ăn củ sắn và uống nước thanh vị rồi thử sản phẩm test thứ hai.\n\nRotation các sản phẩm thử của đáp viên:\no\tSản phẩm thử 1: {0}\no\tSản phẩm thử 2: {1}\no\tSản phẩm thử 3: {2}",
+                  "text": "Hướng dẫn:\n•\tPVV đặt lại 3 mẫu thử lên bàn, với thứ tự thử tương ứng với sản phẩm từ trái qua phải của đáp viên.  \n•\tPVV mời đáp viên ăn củ sắn và uống nước thanh vị rồi thử lại sản phẩm test đầu tiên, sau đó tiếp tục ăn củ sắn và uống nước thanh vị rồi thử sản phẩm test thứ hai, sau đó tiếp tục ăn củ sắn và uống nước thanh vị rồi thử sản phẩm test thứ ba.\n\nRotation các sản phẩm thử của đáp viên:\no\tSản phẩm thử 1: {0}\no\tSản phẩm thử 2: {1}\no\tSản phẩm thử 3: {2}",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4411,7 +4403,7 @@
                   },
                   "logic": {
                     "on_enter": "",
-                    "on_next": "",
+                    "on_next": "FilterLoopByAnswer(Chapter7,Q605);",
                     "rules": []
                   },
                   "conjoint": {},
@@ -4580,7 +4572,7 @@
                 },
                 {
                   "id": "Q608",
-                  "type": "SINGLE",
+                  "type": "SINGLE_GRID",
                   "text": "Theo chị, nghệ sĩ nào dưới đây phù hợp nhất với thương hiệu sữa hạt cao cấp?",
                   "note": "SHOWPHOTO",
                   "media": "",
@@ -4588,32 +4580,14 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. Ca sĩ Mỹ Linh",
+                      "text": "Phù hợp",
                       "code": "1",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
+                      "is_other": false
                     },
                     {
-                      "text": "2. Nghệ sĩ Vân Dung",
+                      "text": "Không phù hợp",
                       "code": "2",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "3. Diễn viên Hồng Diễm",
-                      "code": "3",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "4. Hoa Hậu Thùy Lâm",
-                      "code": "4",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
+                      "is_other": false
                     }
                   ],
                   "topics": [
@@ -4648,11 +4622,13 @@
                   "realcam": false,
                   "options": {
                     "answer_random": false,
-                    "search": false
+                    "topic_random": false,
+                    "flip_table": false,
+                    "two_state": false
                   },
                   "logic": {
-                    "on_enter": "",
-                    "on_next": "LoopVisible(Chapter7,[Answer(Q608)]);",
+                    "on_enter": "FilterTopicByAnswer(Q608,Q605);\nif(Contains(Q605,[98])){QuestionHide()};",
+                    "on_next": "",
                     "rules": []
                   },
                   "conjoint": {},
@@ -4667,7 +4643,7 @@
                   "record": false,
                   "hide_back": false,
                   "random_question": false,
-                  "on_enter": "",
+                  "on_enter": "if(Contains(Q605,[98])){ChapterHide()};",
                   "loop": {
                     "enabled_loop": true,
                     "loop_random": false,
@@ -4693,7 +4669,7 @@
                   "questions": [
                     {
                       "id": "Q609",
-                      "type": "MULTI",
+                      "type": "SINGLE",
                       "text": "Khi nhắc đến nghệ sĩ này, chị thấy những tính cách nào dưới đây phù hợp với nghệ sĩ đó?\n{0}",
                       "note": "SHOWCARD & SHOWPHOTO",
                       "media": "",
@@ -4705,7 +4681,6 @@
                           "code": "1",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -4713,7 +4688,6 @@
                           "code": "2",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -4721,7 +4695,6 @@
                           "code": "3",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -4729,7 +4702,6 @@
                           "code": "4",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -4737,7 +4709,6 @@
                           "code": "5",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -4745,13 +4716,12 @@
                           "code": "97",
                           "media": "",
                           "is_other": true,
-                          "is_exclusive": false,
                           "is_header": false
                         }
                       ],
                       "topics": [],
-                      "min": "1",
-                      "max": "999",
+                      "min": "",
+                      "max": "",
                       "unit": "",
                       "display_columns": 1,
                       "no_answer": false,
@@ -4870,7 +4840,7 @@
                   },
                   "logic": {
                     "on_enter": "",
-                    "on_next": "",
+                    "on_next": "FilterLoopByAnswer(Chapter9,Q610);",
                     "rules": []
                   },
                   "conjoint": {},
@@ -5019,7 +4989,7 @@
                 },
                 {
                   "id": "Q613",
-                  "type": "SINGLE",
+                  "type": "SINGLE_GRID",
                   "text": "Theo chị, nghệ sĩ nào dưới đây phù hợp nhất với thương hiệu sữa hạt cao cấp?",
                   "note": "SHOWPHOTO",
                   "media": "",
@@ -5027,21 +4997,28 @@
                   "readonly": false,
                   "answers": [
                     {
+                      "text": "Phù hợp",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Không phù hợp",
+                      "code": "2",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
                       "text": "1. Nghệ sĩ Ngân Quỳnh",
                       "code": "1",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
+                      "is_other": false
                     },
                     {
                       "text": "2. NSƯT Lê Thiện",
                       "code": "2",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
+                      "is_other": false
                     }
                   ],
-                  "topics": [],
                   "min": "",
                   "max": "",
                   "unit": "",
@@ -5052,11 +5029,13 @@
                   "realcam": false,
                   "options": {
                     "answer_random": false,
-                    "search": false
+                    "topic_random": false,
+                    "flip_table": false,
+                    "two_state": false
                   },
                   "logic": {
-                    "on_enter": "",
-                    "on_next": "LoopVisible(Chapter9,[Answer(Q613)]);",
+                    "on_enter": "FilterTopicByAnswer(Q613,Q610);\nif(Contains(Q610,[98])){QuestionHide()};",
+                    "on_next": "",
                     "rules": []
                   },
                   "conjoint": {},
@@ -5071,7 +5050,7 @@
                   "record": false,
                   "hide_back": false,
                   "random_question": false,
-                  "on_enter": "",
+                  "on_enter": "if(Contains(Q610,[98])){ChapterHide()};",
                   "loop": {
                     "enabled_loop": true,
                     "loop_random": false,
@@ -5089,7 +5068,7 @@
                   "questions": [
                     {
                       "id": "Q614",
-                      "type": "MULTI",
+                      "type": "SINGLE",
                       "text": "Khi nhắc đến nghệ sĩ này, chị thấy những tính cách nào dưới đây phù hợp với nghệ sĩ đó?\n{0}",
                       "note": "SHOWCARD & SHOWPHOTO",
                       "media": "",
@@ -5101,7 +5080,6 @@
                           "code": "1",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -5109,7 +5087,6 @@
                           "code": "2",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -5117,7 +5094,6 @@
                           "code": "3",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -5125,7 +5101,6 @@
                           "code": "4",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
@@ -5133,21 +5108,19 @@
                           "code": "5",
                           "media": "",
                           "is_other": false,
-                          "is_exclusive": false,
                           "is_header": false
                         },
                         {
                           "text": "97. Khác (ghi rõ:…)",
                           "code": "97",
                           "media": "",
-                          "is_other": true,
-                          "is_exclusive": false,
+                          "is_other": false,
                           "is_header": false
                         }
                       ],
                       "topics": [],
-                      "min": "1",
-                      "max": "999",
+                      "min": "",
+                      "max": "",
                       "unit": "",
                       "display_columns": 1,
                       "no_answer": false,
