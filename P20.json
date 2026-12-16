@@ -534,7 +534,7 @@
             {
               "id": "S6a",
               "type": "MULTI",
-              "text": "Trong <blue>1 THÁNG qua</blue> Bạn có mua những sản phẩm <blue>thức ăn đóng gói có nhãn hiệu cho mèo</blue> nào sau đây?",
+              "text": "Trong <blue>1 THÁNG qua</blue> Bạn có cho mèo tây nhà bạn ĂN những sản phẩm <blue>thức ăn đóng gói có nhãn hiệu cho mèo</blue> nào sau đây?",
               "note": "SHOW TABLET",
               "media": "",
               "record": false,
@@ -613,7 +613,7 @@
             {
               "id": "S6b",
               "type": "MULTI",
-              "text": "Trong <blue>1 TUẦN qua</blue> Bạn có mua những sản phẩm <blue>thức ăn đóng gói có nhãn hiệu cho mèo</blue> nào sau đây?",
+              "text": "Vậy trong <blue>1 TUẦN qua</blue> Bạn có cho mèo tây nhà bạn ĂN những sản phẩm <blue>thức ăn đóng gói có nhãn hiệu cho mèo</blue> nào sau đây?",
               "note": "SHOW TABLET",
               "media": "",
               "record": false,
@@ -1119,7 +1119,7 @@
               },
               "logic": {
                 "on_enter": "",
-                "on_next": "LoopVisible(Concept,MangSP());\nLoopRandom(Concept,MangSP());",
+                "on_next": "LoopVisible(ChapConcept,MangSP());\nLoopRandom(ChapConcept,MangSP());",
                 "rules": []
               },
               "conjoint": {},
@@ -1129,8 +1129,8 @@
           ],
           "children": [
             {
-              "id": "Concept",
-              "name": "Concept",
+              "id": "ChapConcept",
+              "name": "ChapConcept",
               "record": false,
               "hide_back": false,
               "random_question": false,
@@ -1179,13 +1179,13 @@
               },
               "questions": [
                 {
-                  "id": "Concept1",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 1.jpg>",
+                  "id": "Concept",
+                  "type": "OPEN",
+                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỌC CONCEPT CHO ĐÁP VIÊN NGHE XONG RỒI MỚI BẮT ĐẦU HỎI\n<img <no>{3}</no>.jpg>",
                   "note": "",
                   "media": "",
                   "record": false,
-                  "readonly": false,
+                  "readonly": true,
                   "answers": [],
                   "topics": [],
                   "min": "",
@@ -1202,263 +1202,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(LoopIndex()!=1){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept2",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 2.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=2){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept3",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 3.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=3){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept4",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 4.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=4){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept5",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 5.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=5){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept6",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 6.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=6){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept7",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 7.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=7){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept8",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 8.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=8){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Concept9",
-                  "type": "EMPTY",
-                  "text": "CONCEPT THỨ <no>{0}</no>: {1}\nPVV SHOW MÀN HÌNH NÓI: \n<no>{2}</no>\nPVV ĐỂ ĐÁP VIÊN ĐỌC XONG RỒI MỚI BẮT ĐẦU HỎI\n<img 9.jpg>",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": false,
-                  "answers": [],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "topic_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "if(LoopIndex()!=9){QuestionHide()};\nvar a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b]);",
+                    "on_enter": "var a=\"\";\nvar b=\"\";\nif(LoopOrder()==1){a=\"NHẤT\";b=\"ĐÂY LÀ Ý TƯỞNG SẢN PHẨM THỨC ĂN CHO MÈO ĐẦU TIÊN. BẠN VUI LÒNG ĐỌC KỸ SAU ĐÓ TÔI SẼ HỎI BẠN MỘT SỐ CÂU HỎI VỀ NÓ.\";};\nif(LoopOrder()==2){a=\"HAI\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==3){a=\"BA\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==4){a=\"BỐN\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==5){a=\"NĂM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==6){a=\"SÁU\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==7){a=\"BẢY\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nif(LoopOrder()==8){a=\"TÁM\";b=\"BÂY GIỜ MỜI BẠN XEM VÀ ĐÁNH GIÁ Ý TƯỞNG SẢN PHẨM TIẾP THEO.\";};\nSetQuestionText(CurrentQuestion(),[a,LoopName(),b,LoopIndex()]);\nSetAnswer(CurrentQuestion(),LoopName());",
                     "on_next": "",
                     "rules": []
                   },
@@ -1469,7 +1213,7 @@
                 {
                   "id": "Q1",
                   "type": "SINGLE",
-                  "text": "Sau khi xem bảng mô tả thì <blue>ý định mua</blue> của bạn đối với ý tưởng sản phẩm này như thế nào ?",
+                  "text": "Sau khi xem bảng mô tả thì <blue>ý định mua</blue> của bạn đối với ý tưởng sản phẩm này như thế nào?\n<img <no>{0}</no>.jpg>",
                   "note": "SHOW TABLET",
                   "media": "",
                   "record": false,
@@ -1525,7 +1269,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopIndex()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -1536,7 +1280,7 @@
                 {
                   "id": "Q2",
                   "type": "SINGLE",
-                  "text": "Bạn đánh giá <blue>mức độ phù hợp</blue> của ý tưởng sản phẩm này đối với mèo của bạn như thế nào?",
+                  "text": "Bạn đánh giá <blue>mức độ phù hợp</blue> của ý tưởng sản phẩm này đối với mèo của bạn như thế nào?\n<img <no>{0}</no>.jpg>",
                   "note": "SHOW TABLET",
                   "media": "",
                   "record": false,
@@ -1592,9 +1336,16 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopIndex()]);",
                     "on_next": "",
-                    "rules": []
+                    "rules": [
+                      {
+                        "condition": "(Contains(Q1,[1])&&Contains(Q2,[4,5]))||(Contains(Q1,[5])&&Contains(Q2,[1,2]))",
+                        "action": "Hard",
+                        "message": "Vui lòng kiểm tra lại câu trả lời tại Q1 và Q2",
+                        "goto": ""
+                      }
+                    ]
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -1603,7 +1354,7 @@
                 {
                   "id": "Q3",
                   "type": "SINGLE",
-                  "text": "Bạn đánh giá <blue>mức độ độc đáo/ khác biệt</blue> của ý tưởng sản phẩm này như thế nào?",
+                  "text": "Bạn đánh giá <blue>mức độ độc đáo/ khác biệt</blue> của ý tưởng sản phẩm này như thế nào?\n<img <no>{0}</no>.jpg>",
                   "note": "SHOW TABLET",
                   "media": "",
                   "record": false,
@@ -1659,7 +1410,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopIndex()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -1670,7 +1421,7 @@
                 {
                   "id": "Q4",
                   "type": "SINGLE",
-                  "text": "Bạn đánh giá <blue>mức độ đáng tin</blue> của ý tưởng sản phẩm này như thế nào ?",
+                  "text": "Bạn đánh giá <blue>mức độ đáng tin</blue> của ý tưởng sản phẩm này như thế nào?\n<img <no>{0}</no>.jpg>",
                   "note": "SHOW TABLET",
                   "media": "",
                   "record": false,
@@ -1726,7 +1477,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopIndex()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -1737,7 +1488,7 @@
                 {
                   "id": "Q5",
                   "type": "SINGLE",
-                  "text": "Bạn đánh giá <blue>mức giá</blue> của sản phẩm được mô tả như thế nào ?",
+                  "text": "Bạn đánh giá <blue>mức giá</blue> của sản phẩm được mô tả như thế nào?\n<img <no>{0}</no>.jpg>",
                   "note": "SHOW TABLET",
                   "media": "",
                   "record": false,
@@ -1793,7 +1544,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "",
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[LoopIndex()]);",
                     "on_next": "",
                     "rules": []
                   },
@@ -1819,6 +1570,52 @@
             "iterations": []
           },
           "questions": [
+            {
+              "id": "Q6",
+              "type": "SINGLE",
+              "text": "Trong thành phần thức ăn cho mèo có <blue>Trái cây</blue> hoặc <blue>Rau củ</blue> để bổ sung chất xơ, chất kháng viêm, chất chống oxy hóa hỗ trợ da lông. Vậy bạn thích thành phần là <blue>Trái cây hay Rau củ</blue> hơn?",
+              "note": "SHOW TABLET",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Trái cây",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Rau củ",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
             {
               "id": "D1",
               "type": "SINGLE",
@@ -1857,7 +1654,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "5. Không đi học",
+                  "text": "5.",
                   "code": "5",
                   "media": "",
                   "is_other": false,
