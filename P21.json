@@ -88,7 +88,7 @@
             "on_next": "",
             "rules": [
               {
-                "condition": "CheckDuplicate(\"IDRecruit\",Answer(IDRecruit))==1",
+                "condition": "(CheckDuplicate(\"IDRecruit\",Answer(IDRecruit))==1)&&Contains(GiaiDoan,[1])",
                 "action": "Hard",
                 "message": "ID đã được sử dụng",
                 "goto": ""
