@@ -5155,7 +5155,7 @@
                   "questions": [
                     {
                       "id": "Q614",
-                      "type": "EMPTY",
+                      "type": "MULTI",
                       "text": "Khi nhắc đến nghệ sĩ này, chị thấy những tính cách nào dưới đây phù hợp với nghệ sĩ đó?\n{0}",
                       "note": "SHOWCARD & SHOWPHOTO",
                       "media": "",
@@ -5213,7 +5213,7 @@
                       ],
                       "topics": [],
                       "min": "1",
-                      "max": "10",
+                      "max": "999",
                       "unit": "",
                       "display_columns": 1,
                       "no_answer": false,
