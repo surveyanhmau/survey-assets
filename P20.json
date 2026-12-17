@@ -4,7 +4,7 @@
     {
       "id": "Full",
       "name": "Full",
-      "record": false,
+      "record": true,
       "hide_back": false,
       "random_question": false,
       "on_enter": "",
@@ -1850,6 +1850,38 @@
             "iterations": []
           },
           "questions": [
+            {
+              "id": "HinhSuKien",
+              "type": "MEDIA",
+              "text": "Chụp hình địa điểm phỏng vấn",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "1",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
             {
               "id": "GPS-End",
               "type": "GPS",
