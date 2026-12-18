@@ -382,7 +382,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(CurrentQuestion(),[4,97])",
+                    "condition": "Contains(CurrentQuestion(),[97])",
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
