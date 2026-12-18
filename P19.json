@@ -456,7 +456,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(CurrentQuestion(),[3,4,5])",
+                    "condition": "Contains(CurrentQuestion(),[4,5])",
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
