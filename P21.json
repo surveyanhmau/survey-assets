@@ -2416,7 +2416,7 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "var a1=\"\";\nvar a2=\"\";\nvar a3=\"\";\nif((Answer(IDMain)%3)==0){a1=\"L1D\";a2=\"L2R\";a3=\"V1H\";};\nif((Answer(IDMain)%3)==1){a1=\"L2R\";a2=\"V1H\";a3=\"L1D\";};\nif((Answer(IDMain)%3)==2){a1=\"V1H\";a2=\"L1D\";a3=\"L2R\";};\nSetQuestionText(CurrentQuestion(),[a1,a2,a3]);",
+                    "on_enter": "var a1=\"\";\nvar a2=\"\";\nvar a3=\"L2R\";\nif((Answer(IDMain)%2)==1){a1=\"L1D\";a2=\"V1H\";};\nif((Answer(IDMain)%2)==0){a1=\"V1H\";a2=\"L1D\";};\nSetQuestionText(CurrentQuestion(),[a1,a2,a3]);",
                     "on_next": "",
                     "rules": []
                   },
