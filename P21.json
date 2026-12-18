@@ -1676,6 +1676,59 @@
               },
               "questions": [
                 {
+                  "id": "Q100",
+                  "type": "SINGLE",
+                  "text": "IT Hiển thị mã sản phẩm theo Rotation để PVV lựa chọn tương ứng",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": true,
+                  "answers": [
+                    {
+                      "text": "L1D",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "L2R",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "V1H",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetAnswer(CurrentQuestion(),[LoopIndex()]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
                   "id": "HD41",
                   "type": "EMPTY",
                   "text": "HƯỚNG DẪN:\nPVV nói: “Sau đây em sẽ mời chị thử các sản phẩm sữa hạt hoàn toàn mới. Chị chờ một chút, em đi lấy.”\nPVV nói: “Chị giúp em ăn một miếng củ sắn và uống một chút nước lọc” (Ăn củ sắn trước rồi mới uống nước)\n\nSau khi đáp viên ăn/uống thanh vị, PVV nói: “Chị giúp em lắc nhẹ ly sữa, Chị giúp em lắc nhẹ ly sữa, sau đó uống khoảng 2 đến 3 lần hút, tối đa 2/3 ly, mình uống vừa đủ để cảm nhận sản phẩm, chứ đừng uống nhiều sẽ no quá, hôm nay mình thử 3 sản phẩm lận. Trong khi uống mình lưu ý cảm nhận hương vị sản phẩm giúp em.”\n\nPVV lưu ý:\n●\tPVV lấy sản phẩm theo Rotation\n●\tTrong suốt quá trình tham gia phỏng vấn, PVV nhắc nhở đáp viên không ăn hoặc uống bất kỳ sản phẩm/ thức ăn gì ngoài sản phẩm/ thực phẩm để thanh vị và sản phẩm mẫu. \n●\tBàn phỏng vấn phải sạch sẽ, chỉ để 1 mẫu thử trên bàn khi phỏng vấn",
@@ -1732,59 +1785,6 @@
                   },
                   "logic": {
                     "on_enter": "if(LoopOrder()!=3){QuestionHide()};",
-                    "on_next": "",
-                    "rules": []
-                  },
-                  "conjoint": {},
-                  "number_grid": {},
-                  "form": {}
-                },
-                {
-                  "id": "Q100",
-                  "type": "SINGLE",
-                  "text": "IT Hiển thị mã sản phẩm theo Rotation để PVV lựa chọn tương ứng",
-                  "note": "",
-                  "media": "",
-                  "record": false,
-                  "readonly": true,
-                  "answers": [
-                    {
-                      "text": "L1D",
-                      "code": "1",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "L2R",
-                      "code": "2",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    },
-                    {
-                      "text": "V1H",
-                      "code": "3",
-                      "media": "",
-                      "is_other": false,
-                      "is_header": false
-                    }
-                  ],
-                  "topics": [],
-                  "min": "",
-                  "max": "",
-                  "unit": "",
-                  "display_columns": 1,
-                  "no_answer": false,
-                  "integer_only": true,
-                  "realtime": false,
-                  "realcam": false,
-                  "options": {
-                    "answer_random": false,
-                    "search": false
-                  },
-                  "logic": {
-                    "on_enter": "SetAnswer(CurrentQuestion(),[LoopIndex()]);",
                     "on_next": "",
                     "rules": []
                   },
