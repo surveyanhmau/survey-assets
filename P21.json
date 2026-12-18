@@ -1,5 +1,5 @@
 {
-  "functions": "function MangSP(){\nvar a=[1,2,3];\nvar b=Answer(IDMain)%3;\nif(b==0){a=[1,2,3];};\nif(b==1){a=[2,3,1];};\nif(b==2){a=[3,1,2];};\nreturn a;\n}\nfunction Check201(){\nvar text1 = \"Q101_\"+AnswerRank(Q201,1);\nvar text2 = \"Q101_\"+AnswerRank(Q201,2);\nvar text3 = \"Q101_\"+AnswerRank(Q201,3);\nvar kq = 0;\nif(Answer(text1)<Answer(text2)){kq=1;};\nif(Answer(text2)<Answer(text3)){kq=1;};\nreturn kq;\n}\nfunction Check702(){\nvar text1 = \"Q701_\"+AnswerRank(Q702,1);\nvar text2 = \"Q701_\"+AnswerRank(Q702,2);\nvar text3 = \"Q701_\"+AnswerRank(Q702,3);\nvar kq = 0;\nif(Answer(text1)<Answer(text2)){kq=1;};\nif(Answer(text2)<Answer(text3)){kq=1;};\nreturn kq;\n}",
+  "functions": "function MangSP(){\nvar a=[1,2,3];\nvar b=Answer(IDMain)%3;\nif(b==0){a=[1,2,3];};\nif(b==1){a=[2,3,1];};\nif(b==2){a=[3,1,2];};\nreturn a;\n}\nfunction MangSP1(){\nvar a=[1,3,2];\nvar b=Answer(IDMain)%2;\nif(b==1){a=[1,3,2];};\nif(b==0){a=[3,1,2];};\nreturn a;\n}\nfunction Check201(){\nvar text1 = \"Q101_\"+AnswerRank(Q201,1);\nvar text2 = \"Q101_\"+AnswerRank(Q201,2);\nvar text3 = \"Q101_\"+AnswerRank(Q201,3);\nvar kq = 0;\nif(Answer(text1)<Answer(text2)){kq=1;};\nif(Answer(text2)<Answer(text3)){kq=1;};\nreturn kq;\n}\nfunction Check702(){\nvar text1 = \"Q701_\"+AnswerRank(Q702,1);\nvar text2 = \"Q701_\"+AnswerRank(Q702,2);\nvar text3 = \"Q701_\"+AnswerRank(Q702,3);\nvar kq = 0;\nif(Answer(text1)<Answer(text2)){kq=1;};\nif(Answer(text2)<Answer(text3)){kq=1;};\nreturn kq;\n}",
   "chapters": [
     {
       "id": "Root",
@@ -123,7 +123,7 @@
             {
               "id": "HD1",
               "type": "EMPTY",
-              "text": "Xin chào Chị, tên tôi là_________ từ công ty nghiên cứu thị trường Gcomm. Gcomm là một công ty độc lập về nghiên cứu thị trường chuyên thực hiện các cuộc khảo sát về nhiều sản phẩm/ ngành hàng khác nhau. Hiện nay chúng tôi đang tiến hành một nghiên cứu về ngành sữa. Rất mong nhận được sự giúp đỡ của Chị bằng cách trả lời các câu hỏi sau. \nXin cám ơn Anh/Chị.",
+              "text": "Xin chào Chị, tên tôi là_________ từ công ty nghiên cứu thị trường. Một công ty độc lập về nghiên cứu thị trường chuyên thực hiện các cuộc khảo sát về nhiều sản phẩm/ ngành hàng khác nhau. Hiện nay chúng tôi đang tiến hành một nghiên cứu về ngành sữa. Rất mong nhận được sự giúp đỡ của Chị bằng cách trả lời các câu hỏi sau. \nXin cám ơn Anh/Chị.",
               "note": "",
               "media": "",
               "record": false,
@@ -1602,7 +1602,7 @@
               },
               "logic": {
                 "on_enter": "",
-                "on_next": "LoopRandom(Chapter1,MangSP());\nLoopRandom(Chapter11,MangSP());",
+                "on_next": "LoopRandom(Chapter1,MangSP1());\nLoopRandom(Chapter11,MangSP());",
                 "rules": [
                   {
                     "condition": "CheckDuplicate(\"IDMain\",Answer(IDMain))==1",
@@ -1646,38 +1646,6 @@
               "conjoint": {},
               "number_grid": {},
               "form": {}
-            },
-            {
-              "id": "HD3",
-              "type": "EMPTY",
-              "text": "HƯỚNG DẪN: \nPVV nói: “Sau đây em sẽ mời chị thử các sản phẩm sữa hạt hoàn toàn mới. Chị chờ một chút, em đi lấy.”\nPVV nói: “Chị giúp em ăn một miếng củ sắn và uống một chút nước lọc” (Ăn củ sắn trước rồi mới uống nước)\nSau khi đáp viên ăn/uống thanh vị, PVV nói: “Chị giúp em lắc nhẹ hộp sữa, sau đó uống khoảng 2 đến 3 lần hút, mình uống vừa đủ để cảm nhận sản phẩm, chứ đừng uống nhiều sẽ no quá, hôm nay mình thử 1 vài sản phẩm lận. Trong khi uống mình lưu ý cảm nhận hương vị sản phẩm giúp em.”\n\nPVV lưu ý:\n●\tPVV lấy sản phẩm theo Rotation\n●\tTrong suốt quá trình tham gia phỏng vấn, PVV nhắc nhở đáp viên không ăn hoặc uống bất kỳ sản phẩm/ thức ăn gì ngoài sản phẩm/ thực phẩm để thanh vị và sản phẩm mẫu. \n●\tBàn phỏng vấn phải sạch sẽ, chỉ để 1 mẫu thử trên bàn khi phỏng vấn",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
             }
           ],
           "children": [
@@ -1708,9 +1676,9 @@
               },
               "questions": [
                 {
-                  "id": "HD4",
+                  "id": "HD41",
                   "type": "EMPTY",
-                  "text": "Hướng dẫn: \n•\tPVV để gọn sản phẩm đã thử lên góc bàn, khuất tầm mắt đáp viên và chuyển qua sản phẩm tiếp theo.",
+                  "text": "HƯỚNG DẪN:\nPVV nói: “Sau đây em sẽ mời chị thử các sản phẩm sữa hạt hoàn toàn mới. Chị chờ một chút, em đi lấy.”\nPVV nói: “Chị giúp em ăn một miếng củ sắn và uống một chút nước lọc” (Ăn củ sắn trước rồi mới uống nước)\n\nSau khi đáp viên ăn/uống thanh vị, PVV nói: “Chị giúp em lắc nhẹ ly sữa, Chị giúp em lắc nhẹ ly sữa, sau đó uống khoảng 2 đến 3 lần hút, tối đa 2/3 ly, mình uống vừa đủ để cảm nhận sản phẩm, chứ đừng uống nhiều sẽ no quá, hôm nay mình thử 3 sản phẩm lận. Trong khi uống mình lưu ý cảm nhận hương vị sản phẩm giúp em.”\n\nPVV lưu ý:\n●\tPVV lấy sản phẩm theo Rotation\n●\tTrong suốt quá trình tham gia phỏng vấn, PVV nhắc nhở đáp viên không ăn hoặc uống bất kỳ sản phẩm/ thức ăn gì ngoài sản phẩm/ thực phẩm để thanh vị và sản phẩm mẫu. \n●\tBàn phỏng vấn phải sạch sẽ, chỉ để 1 mẫu thử trên bàn khi phỏng vấn",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -1731,7 +1699,39 @@
                     "search": false
                   },
                   "logic": {
-                    "on_enter": "if(LoopOrder()==1){QuestionHide()};",
+                    "on_enter": "if(LoopOrder()==3){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD42",
+                  "type": "EMPTY",
+                  "text": "HƯỚNG DẪN:\nPVV nói: “Chị chờ một chút, em đi lấy sản phẩm cuối cùng để mình thử nhé.”\nPVV nói: “Chị giúp em ăn một miếng củ sắn và uống một chút nước lọc” (Ăn củ sắn trước rồi mới uống nước)\n“ĐÂY LÀ MỘT SẢN PHẨM SỮA HẠT ÓC CHÓ, HẠNH NHÂN, YÊN MẠCH CAO CẤP CÓ KẾT HỢP THÊM CÁC LOẠI RAU CỦ NHƯ BÍ ĐỎ, CÀ RỐT chị nhé”\n\nSau khi đáp viên ăn/uống thanh vị, PVV nói: “Chị giúp em lắc nhẹ ly sữa, sau đó uống khoảng 2 đến 3 lần hút, tối đa 2/3 ly, mình uống vừa đủ để cảm nhận sản phẩm & trong khi uống mình lưu ý cảm nhận hương vị sản phẩm giúp em.”\n\nPVV lưu ý:\n●\tPVV lấy sản phẩm theo Rotation\n●\tTrong suốt quá trình tham gia phỏng vấn, PVV nhắc nhở đáp viên không ăn hoặc uống bất kỳ sản phẩm/ thức ăn gì ngoài sản phẩm/ thực phẩm để thanh vị và sản phẩm mẫu. \n●\tBàn phỏng vấn phải sạch sẽ, chỉ để 1 mẫu thử trên bàn khi phỏng vấn",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopOrder()!=3){QuestionHide()};",
                     "on_next": "",
                     "rules": []
                   },
@@ -2427,7 +2427,7 @@
                 {
                   "id": "Q201",
                   "type": "RANKING",
-                  "text": "Trong 3 sản phẩm sữa chị vừa được thử, chị THÍCH sản phẩm nào hơn?",
+                  "text": "Trong 3 sản phẩm sữa chị vừa được thử, chị THÍCH sản phẩm nào nhất, sản phẩm nào thứ 2, sản phẩm nào thứ 3?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4020,7 +4020,7 @@
                 {
                   "id": "Q603",
                   "type": "MULTI",
-                  "text": "Sữa được làm từ hạt nào sau đây anh chị sẽ cho SỮA HẠT CAO CẤP?",
+                  "text": "Sữa được làm từ hạt nào sau đây anh chị sẽ cho là SỮA HẠT CAO CẤP?",
                   "note": "SHOWCARD",
                   "media": "",
                   "record": false,
@@ -4342,7 +4342,7 @@
                   "id": "Q605",
                   "type": "MULTI",
                   "text": "Trong những nghệ sĩ dưới đây, chị đã từng biết hoặc nghe đến nghệ sĩ nào?",
-                  "note": "SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -4414,7 +4414,7 @@
                   "id": "Q606",
                   "type": "SINGLE_GRID",
                   "text": "Với những nghệ sĩ chị biết, câu nào dưới đây nói lên đúng nhất mức độ yêu thích của chị dành cho từng người?",
-                  "note": "SHOWCARD & SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWCARD & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -4494,7 +4494,7 @@
                   "id": "Q607",
                   "type": "SINGLE_GRID",
                   "text": "Theo chị, mức độ nổi tiếng của nghệ sĩ này như thế nào?",
-                  "note": "SHOWCARD & SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWCARD & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -4574,7 +4574,7 @@
                   "id": "Q608",
                   "type": "SINGLE_GRID",
                   "text": "Theo chị, nghệ sĩ nào dưới đây phù hợp với thương hiệu sữa hạt cao cấp?",
-                  "note": "SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -4671,7 +4671,7 @@
                       "id": "Q609",
                       "type": "MULTI",
                       "text": "Khi nhắc đến nghệ sĩ này, chị thấy những tính cách nào dưới đây phù hợp với nghệ sĩ đó?\n{0}",
-                      "note": "SHOWCARD & SHOWPHOTO",
+                      "note": "SHOW CONCEPT & SHOWCARD & SHOWPHOTO",
                       "media": "",
                       "record": false,
                       "readonly": false,
@@ -4801,7 +4801,7 @@
                   "id": "Q610",
                   "type": "MULTI",
                   "text": "Trong những nghệ sĩ dưới đây, chị đã từng biết hoặc nghe đến nghệ sĩ nào?",
-                  "note": "SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -4881,7 +4881,7 @@
                   "id": "Q611",
                   "type": "SINGLE_GRID",
                   "text": "Với những nghệ sĩ chị biết, câu nào dưới đây nói lên đúng nhất mức độ yêu thích của chị dành cho từng người?",
-                  "note": "SHOWCARD & SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWCARD & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -4966,7 +4966,7 @@
                   "id": "Q612",
                   "type": "SINGLE_GRID",
                   "text": "Theo chị, mức độ nổi tiếng của nghệ sĩ này như thế nào?",
-                  "note": "SHOWCARD & SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWCARD & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -5051,7 +5051,7 @@
                   "id": "Q613",
                   "type": "SINGLE_GRID",
                   "text": "Theo chị, nghệ sĩ nào dưới đây phù hợp với thương hiệu sữa hạt cao cấp?",
-                  "note": "SHOWPHOTO",
+                  "note": "SHOW CONCEPT & SHOWPHOTO",
                   "media": "",
                   "record": false,
                   "readonly": false,
@@ -5157,7 +5157,7 @@
                       "id": "Q614",
                       "type": "MULTI",
                       "text": "Khi nhắc đến nghệ sĩ này, chị thấy những tính cách nào dưới đây phù hợp với nghệ sĩ đó?\n{0}",
-                      "note": "SHOWCARD & SHOWPHOTO",
+                      "note": "SHOW CONCEPT & SHOWCARD & SHOWPHOTO",
                       "media": "",
                       "record": false,
                       "readonly": false,
@@ -5297,15 +5297,15 @@
                     "loop_random": false,
                     "iterations": [
                       {
-                        "name": "A – Bao bì 1",
+                        "name": "Bao bì A",
                         "index": 1
                       },
                       {
-                        "name": "B – Bao bì 2",
+                        "name": "Bao bì B",
                         "index": 2
                       },
                       {
-                        "name": "C – Bao bì 3",
+                        "name": "Bao bì C",
                         "index": 3
                       }
                     ]
@@ -5437,7 +5437,7 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "A – Bao bì 1",
+                      "text": "A",
                       "code": "1",
                       "media": "",
                       "is_other": false,
@@ -5445,7 +5445,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "B – Bao bì 2",
+                      "text": "B",
                       "code": "2",
                       "media": "",
                       "is_other": false,
@@ -5453,7 +5453,7 @@
                       "is_header": false
                     },
                     {
-                      "text": "C – Bao bì 3",
+                      "text": "C",
                       "code": "3",
                       "media": "",
                       "is_other": false,
