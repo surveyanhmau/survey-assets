@@ -1358,15 +1358,22 @@
               "readonly": true,
               "answers": [
                 {
-                  "text": "L1D",
+                  "text": "1. L1D",
                   "code": "1",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "V1H",
+                  "text": "2. L2R",
                   "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. V1H",
+                  "code": "3",
                   "media": "",
                   "is_other": false,
                   "is_header": false
