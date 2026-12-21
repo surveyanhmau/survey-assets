@@ -17,7 +17,7 @@
         {
           "id": "S1",
           "type": "SINGLE",
-          "text": "PVV TỰ GHI NHẬN\nPVV ghi nhận khu vực thực hiện?",
+          "text": "PVV ghi nhận khu vực thực hiện?",
           "note": "",
           "media": "",
           "record": false,
@@ -77,7 +77,7 @@
         {
           "id": "S2",
           "type": "SINGLE",
-          "text": "PVV TỰ GHI NHẬN\nPVV ghi nhận nhóm tuổi tương ứng dựa vào tuổi tính được?",
+          "text": "PVV ghi nhận nhóm tuổi tương ứng dựa vào tuổi tính được?",
           "note": "",
           "media": "",
           "record": false,
@@ -137,7 +137,7 @@
         {
           "id": "S3",
           "type": "SINGLE",
-          "text": "PVV TỰ GHI NHẬN\nPVV ghi nhận giới tính của đáp viên?",
+          "text": "PVV ghi nhận giới tính của đáp viên?",
           "note": "",
           "media": "",
           "record": false,
@@ -190,7 +190,7 @@
         {
           "id": "S4",
           "type": "SINGLE",
-          "text": "SHOWCARD\nVui lòng cho biết trình độ học vấn cao nhất của chị?",
+          "text": "Vui lòng cho biết trình độ học vấn cao nhất của chị?",
           "note": "",
           "media": "",
           "record": false,
@@ -278,7 +278,7 @@
         {
           "id": "S5",
           "type": "SINGLE",
-          "text": "SHOWCARD\nVui lòng cho biết mức thu nhập trung bình hàng tháng của gia đình chị trong 6 tháng gần đây?",
+          "text": "Vui lòng cho biết mức thu nhập trung bình hàng tháng của gia đình chị trong 6 tháng gần đây?",
           "note": "Định nghĩa Thu nhập hộ gia đình: Thu nhập hộ gia đình là tổng thu nhập của tất cả các thành viên trong gia đình đang cùng sinh sống trong một hộ, bao gồm lương doanh nghiệp, thu nhập từ kinh doanh buôn bán và các nguồn thu nhập khác nếu có (Ví dụ:cho thuê bất động sản,,...), trước khi trừ các chi phí sinh hoạt.",
           "media": "",
           "record": false,
@@ -345,7 +345,7 @@
         {
           "id": "S6",
           "type": "MULTI",
-          "text": "SHOWCARD \nVui lòng cho biết có bất cứ thành viên nào trong gia đình chị có làm việc trong một trong các lĩnh vực sau đây không?\n",
+          "text": "Vui lòng cho biết có bất cứ thành viên nào trong gia đình chị có làm việc trong một trong các lĩnh vực sau đây không?",
           "note": "",
           "media": "",
           "record": false,
@@ -440,7 +440,7 @@
         {
           "id": "S7",
           "type": "SINGLE",
-          "text": "PVV HỎI\nVui lòng cho biết chị có tham gia bất kỳ cuộc phỏng vấn nghiên cứu thị trường nào trong vòng 1 tháng qua không?",
+          "text": "Vui lòng cho biết chị có tham gia bất kỳ cuộc phỏng vấn nghiên cứu thị trường nào trong vòng 1 tháng qua không?",
           "note": "",
           "media": "",
           "record": false,
@@ -493,7 +493,7 @@
         {
           "id": "S8",
           "type": "MULTI",
-          "text": "SHOWCARD\nVui lòng cho biết hiện nay chị có đang gặp phải một số vấn đề về sức khỏe nào sau đây không?",
+          "text": "Vui lòng cho biết hiện nay chị có đang gặp phải một số vấn đề về sức khỏe nào sau đây không?",
           "note": "",
           "media": "",
           "record": false,
@@ -580,7 +580,7 @@
         {
           "id": "S9",
           "type": "MULTI",
-          "text": "SHOWPHOTO\nTrong 3 tháng qua, chị có uống các loại đồ uống nào sau đây?",
+          "text": "Trong 3 tháng qua, chị có uống các loại đồ uống nào sau đây?",
           "note": "",
           "media": "",
           "record": false,
@@ -691,7 +691,7 @@
         {
           "id": "S10",
           "type": "SINGLE",
-          "text": "SHOWCARD\nTrong tháng 3 qua, tần suất chị uống các sản phẩm sữa hạt đóng hộp/chai/túi là như thế nào? ",
+          "text": "Trong tháng 3 qua, tần suất chị uống các sản phẩm sữa hạt đóng hộp/chai/túi là như thế nào? ",
           "note": "",
           "media": "",
           "record": false,
@@ -793,7 +793,7 @@
         {
           "id": "S11a",
           "type": "MULTI",
-          "text": "SHOWPHOTO\nVui lòng cho biết chị có uống nhãn hiệu sữa hạt nào dưới đây trong vòng 3 tháng qua?",
+          "text": "Vui lòng cho biết chị có uống nhãn hiệu sữa hạt nào dưới đây trong vòng 3 tháng qua?",
           "note": "",
           "media": "",
           "record": false,
@@ -880,7 +880,7 @@
         {
           "id": "S11b",
           "type": "SINGLE",
-          "text": "SHOWPHOTO\nTrong đó, đâu là nhãn hiệu sữa hạt chị uống thường xuyên nhất trong 3 tháng qua?",
+          "text": "Trong đó, đâu là nhãn hiệu sữa hạt chị uống thường xuyên nhất trong 3 tháng qua?",
           "note": "",
           "media": "",
           "record": false,
@@ -961,7 +961,7 @@
         {
           "id": "S12a",
           "type": "MULTI",
-          "text": "SHOWPHOTO\nVui lòng cho biết chị có uống sản phẩm sữa hạt nào của nhãn hiệu Vinamilk trong vòng 3 tháng qua?",
+          "text": "Vui lòng cho biết chị có uống sản phẩm sữa hạt nào của nhãn hiệu Vinamilk trong vòng 3 tháng qua?",
           "note": "",
           "media": "",
           "record": false,
@@ -1080,7 +1080,7 @@
         {
           "id": "S12b",
           "type": "SINGLE",
-          "text": "SHOWPHOTO\nTrong đó, đâu là sản phẩm sữa hạt mà chị uống thường xuyên nhất trong 3 tháng qua? ",
+          "text": "Trong đó, đâu là sản phẩm sữa hạt mà chị uống thường xuyên nhất trong 3 tháng qua? ",
           "note": "",
           "media": "",
           "record": false,
@@ -1189,7 +1189,7 @@
         {
           "id": "S13",
           "type": "SINGLE",
-          "text": "SHOWCARD\nNhận định nào sau đây miêu tả đúng nhất vai trò của chị trong việc đưa ra quyết định lựa chọn nhãn hiệu sữa hạt mà chị đang sử dụng?",
+          "text": "Nhận định nào sau đây miêu tả đúng nhất vai trò của chị trong việc đưa ra quyết định lựa chọn nhãn hiệu sữa hạt mà chị đang sử dụng?",
           "note": "",
           "media": "",
           "record": false,
@@ -1249,7 +1249,7 @@
         {
           "id": "S14",
           "type": "SINGLE",
-          "text": "PVV HỎI:\nHiện công ty chúng tôi đang tiến hành cuộc khảo sát thị trường và muốn mời chị đến công ty chúng tôi tham gia cuộc khảo sát này cùng chúng tôi. \nXin cho biết chị có sẵn lòng tham gia cuộc khảo sát này vào ngày …….... Tại …………………..……với chúng tôi?",
+          "text": "Hiện công ty chúng tôi đang tiến hành cuộc khảo sát thị trường và muốn mời chị đến công ty chúng tôi tham gia cuộc khảo sát này cùng chúng tôi. \nXin cho biết chị có sẵn lòng tham gia cuộc khảo sát này vào ngày …….... Tại …………………..……với chúng tôi?",
           "note": "",
           "media": "",
           "record": false,
@@ -1404,7 +1404,7 @@
             {
               "id": "Q101",
               "type": "SINGLE",
-              "text": "SHOWCARD\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về TỔNG THỂ HƯƠNG VỊ (Vị, mùi hương, hậu vị,…) của sản phẩm sữa hạt này?",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về TỔNG THỂ HƯƠNG VỊ (Vị, mùi hương, hậu vị,…) của sản phẩm sữa hạt này?",
               "note": "",
               "media": "",
               "record": false,
@@ -1478,8 +1478,8 @@
             {
               "id": "Q102a",
               "type": "OPEN_GRID",
-              "text": "PVV HỎI\nChị thấy THÍCH sản phẩm sữa hạt này ở điểm nào?",
-              "note": "(PVV probe thêm 2 lần “Còn gì nữa không” để đáp viên trả lời hết ý).\nLưu ý: PVV ghi ra càng chi tiết càng tốt tất cả những điều đáp viên thích: \nĐầu tiên PVV để đáp viên trả lời một cách tự nhiên & ghi nhận vào ô thông tin tương ứng. \nSau đó probe cho từng yếu tố được liệt kê bên dưới (Mùi Hương, Vị, Hậu Vị, Khác)\nNếu không được đề cập, PVV hỏi lại và khai thác kỹ các ý còn chung chung chưa rõ. Ví dụ: nếu đáp viên trả lời thích vì vị ngọt, mùi thơm,… > cần khai thác rõ ý vị ngọt/ mùi thơm của sữa này như thế nào mà đáp viên thích? (ví dụ: thích vì mùi thơm của sữa, vị ngọt vừa phải,…) \nLưu ý ghi nhận theo đúng ý của đáp viên, không chuyển ngữ theo ý của PVV",
+              "text": "Chị thấy THÍCH sản phẩm sữa hạt này ở điểm nào?",
+              "note": "",
               "media": "",
               "record": false,
               "readonly": false,
@@ -1530,9 +1530,133 @@
               "form": {}
             },
             {
+              "id": "Q102a#Topic1-code",
+              "type": "MULTI",
+              "text": "Chị thấy THÍCH sản phẩm sữa hạt này ở điểm nào? MÙI HƯƠNG",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q102a#Topic2-code",
+              "type": "MULTI",
+              "text": "Chị thấy THÍCH sản phẩm sữa hạt này ở điểm nào? VỊ",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q102a#Topic3-code",
+              "type": "MULTI",
+              "text": "Chị thấy THÍCH sản phẩm sữa hạt này ở điểm nào? HẬU VỊ",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q102a#Topic4-code",
+              "type": "MULTI",
+              "text": "Chị thấy THÍCH sản phẩm sữa hạt này ở điểm nào? YẾU TỐ KHÁC",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
               "id": "Q102b",
               "type": "OPEN_GRID",
-              "text": "PVV HỎI\nChị thấy KHÔNG THÍCH  sản phẩm sữa hạt này ở điểm nào?",
+              "text": "Chị thấy KHÔNG THÍCH  sản phẩm sữa hạt này ở điểm nào?",
               "note": "(PVV probe thêm 2 lần “Còn gì nữa không” để đáp viên trả lời hết ý).\nLưu ý: PVV ghi ra càng chi tiết càng tốt tất cả những điều đáp viên không thích: \nĐầu tiên PVV để trả lời một cách tự nhiên & ghi nhận vào ô thông tin tương ứng. \nSau đó probe cho từng yếu tố được liệt kê bên dưới (Mùi, Vị, Hậu vị, Khác)\nNếu không được đề cập, PVV hỏi lại và khai thác kỹ các ý còn chung chung chưa rõ. Ví dụ: nếu đáp viên trả lời không thích vì vị ngọt, mùi thơm,… > cần khai thác rõ ý vị ngọt/ mùi thơm của sữa này như thế nào mà chị thích? (ví dụ: mùi sữa quá nồng,…) \nLưu ý ghi nhận theo đúng ý của đáp viên, không chuyển ngữ theo ý của PVV",
               "media": "",
               "record": false,
@@ -1584,9 +1708,133 @@
               "form": {}
             },
             {
+              "id": "Q102b#Topic1-code",
+              "type": "MULTI",
+              "text": "Chị thấy KHÔNG THÍCH sản phẩm sữa hạt này ở điểm nào? MÙI HƯƠNG",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q102b#Topic2-code",
+              "type": "MULTI",
+              "text": "Chị thấy KHÔNG THÍCH sản phẩm sữa hạt này ở điểm nào? VỊ",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q102b#Topic3-code",
+              "type": "MULTI",
+              "text": "Chị thấy KHÔNG THÍCH sản phẩm sữa hạt này ở điểm nào? HẬU VỊ",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q102b#Topic4-code",
+              "type": "MULTI",
+              "text": "Chị thấy KHÔNG THÍCH sản phẩm sữa hạt này ở điểm nào? YẾU TỐ KHÁC",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
               "id": "Q102c",
               "type": "OPEN",
-              "text": "PVV HỎI\nChị cảm nhận được các loại hạt nào trong hộp sữa chị vừa thử?\n(Probe 2 lần đến khi đáp viên nói hết các vị hạt họ cảm nhận được)",
+              "text": "Chị cảm nhận được các loại hạt nào trong hộp sữa chị vừa thử?",
               "note": "",
               "media": "",
               "record": false,
@@ -1615,9 +1863,40 @@
               "form": {}
             },
             {
+              "id": "Q102c-code",
+              "type": "MULTI",
+              "text": "Chị cảm nhận được các loại hạt nào trong hộp sữa chị vừa thử?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
               "id": "Q103",
               "type": "SINGLE",
-              "text": "SHOWCARD\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về MÙI HƯƠNG TRONG KHI UỐNG của sản phẩm sữa hạt này?",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về MÙI HƯƠNG TRONG KHI UỐNG của sản phẩm sữa hạt này?",
               "note": "",
               "media": "",
               "record": false,
@@ -1691,7 +1970,7 @@
             {
               "id": "Q104",
               "type": "SINGLE",
-              "text": "SHOWCARD\nVề VỊ NGỌT của sản phẩm sữa hạt này thì chị đánh giá như thế nào?",
+              "text": "Về VỊ NGỌT của sản phẩm sữa hạt này thì chị đánh giá như thế nào?",
               "note": "",
               "media": "",
               "record": false,
@@ -1765,7 +2044,7 @@
             {
               "id": "Q105",
               "type": "SINGLE",
-              "text": "SHOWCARD\nVề VỊ BÉO của sản phẩm sữa này thì chị đánh giá như thế nào?",
+              "text": "Về VỊ BÉO của sản phẩm sữa này thì chị đánh giá như thế nào?",
               "note": "",
               "media": "",
               "record": false,
@@ -1839,7 +2118,7 @@
             {
               "id": "Q106",
               "type": "SINGLE",
-              "text": "SHOWCARD\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về HẬU VỊ của sản phẩm sữa hạt này?",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về HẬU VỊ của sản phẩm sữa hạt này?",
               "note": "",
               "media": "",
               "record": false,
@@ -1913,7 +2192,7 @@
             {
               "id": "Q107",
               "type": "SINGLE",
-              "text": "SHOWCARD\nCâu nào nói lên đúng nhất Ý ĐỊNH MUA của chị dành cho sản phẩm sữa hạt mà chị vừa được thử?",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị dành cho sản phẩm sữa hạt mà chị vừa được thử?",
               "note": "",
               "media": "",
               "record": false,
@@ -2002,31 +2281,41 @@
           "questions": [
             {
               "id": "Q201",
-              "type": "SINGLE",
-              "text": "PVV HỎI\nTrong 2 sản phẩm sữa chị vừa được thử, chị THÍCH sản phẩm nào hơn?",
+              "type": "RANKING",
+              "text": "Trong 2 sản phẩm sữa chị vừa được thử, chị THÍCH sản phẩm nào hơn?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "L1D",
+                  "text": "1. L1D",
                   "code": "1",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "V1H",
+                  "text": "2. L2R",
                   "code": "2",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. V1H",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 }
               ],
               "topics": [],
-              "min": "",
-              "max": "",
+              "min": "1",
+              "max": "999",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -2072,7 +2361,7 @@
             {
               "id": "Q301",
               "type": "SINGLE",
-              "text": "SHOWCARD & SHOW CONCEPT\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về Ý TƯỞNG của sản phẩm sữa hạt này?",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về Ý TƯỞNG của sản phẩm sữa hạt này?",
               "note": "",
               "media": "",
               "record": false,
@@ -2139,7 +2428,7 @@
             {
               "id": "Q302",
               "type": "SINGLE",
-              "text": "SHOWCARD \nCâu nào nói lên đúng nhất mức độ PHÙ HỢP về Ý TƯỞNG của sản phẩm sữa hạt này với nhu cầu sử dụng của chị? ",
+              "text": "Câu nào nói lên đúng nhất mức độ PHÙ HỢP về Ý TƯỞNG của sản phẩm sữa hạt này với nhu cầu sử dụng của chị? ",
               "note": "",
               "media": "",
               "record": false,
@@ -2206,7 +2495,7 @@
             {
               "id": "Q303",
               "type": "SINGLE",
-              "text": "SHOWCARD \nCâu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu Ý TƯỞNG sản phẩm này được bán tại nơi chị thường mua sữa hạt với mức giá mà chị chấp nhận được?",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu Ý TƯỞNG sản phẩm này được bán tại nơi chị thường mua sữa hạt với mức giá mà chị chấp nhận được?",
               "note": "",
               "media": "",
               "record": false,
@@ -2269,6 +2558,243 @@
               "conjoint": {},
               "number_grid": {},
               "form": {}
+            },
+            {
+              "id": "Q304a",
+              "type": "MULTI",
+              "text": "Trong các tên gọi được đề xuất cho sản phẩm sữa hạt mới sau đây, chị THÍCH những tên gọi nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. DEMI (Đề-mi)",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. AURA (Au-ra)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. RICA (Ri-ca)",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. AVERA (A-vê-ra)",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. AVA (A-va)",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. VIVA (Vi-va)",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. VELIA (Ve-li-a)",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. VEGA (Vê-ga)",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. NURA (Nu-ra)",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. NORA (Nô-ra)",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. LORA (Lo-ra)",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không thích tên nào",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q304b",
+              "type": "SINGLE",
+              "text": "Trong đó, đâu là tên gọi chị THÍCH NHẤT?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. DEMI (Đề-mi)",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. AURA (Au-ra)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. RICA (Ri-ca)",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. AVERA (A-vê-ra)",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. AVA (A-va)",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. VIVA (Vi-va)",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. VELIA (Ve-li-a)",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. VEGA (Vê-ga)",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. NURA (Nu-ra)",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. NORA (Nô-ra)",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. LORA (Lo-ra)",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
             }
           ],
           "children": []
@@ -2289,7 +2815,7 @@
             {
               "id": "Q401",
               "type": "SINGLE",
-              "text": "SHOWCARD & SHOW BAO BÌ\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về BAO BÌ của sản phẩm sữa hạt này?",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về BAO BÌ của sản phẩm sữa hạt này?",
               "note": "",
               "media": "",
               "record": false,
@@ -2363,7 +2889,7 @@
             {
               "id": "Q402a",
               "type": "OPEN",
-              "text": "SHOW BAO BÌ\nChị thấy THÍCH bao bì sản phẩm sữa hạt này ở điểm nào?\n",
+              "text": "Chị thấy THÍCH bao bì sản phẩm sữa hạt này ở điểm nào?",
               "note": "",
               "media": "",
               "record": false,
@@ -2402,7 +2928,7 @@
             {
               "id": "Q402b",
               "type": "OPEN",
-              "text": "SHOW BAO BÌ\nChị thấy KHÔNG THÍCH hoặc CHƯA HÀI LÒNG với bao bì sản phẩm sữa hạt này ở điểm nào?",
+              "text": "Chị thấy KHÔNG THÍCH hoặc CHƯA HÀI LÒNG với bao bì sản phẩm sữa hạt này ở điểm nào?",
               "note": "",
               "media": "",
               "record": false,
@@ -2458,7 +2984,7 @@
               "id": "Q501a",
               "type": "SINGLE",
               "text": "Vui lòng cho biết, nếu sản phẩm này được bán ở nơi chị vẫn thường mua, vui lòng cho biết chị SẴN SÀNG MUA sản phẩm này với mức giá bao nhiêu cho 1 hộp 180ml?",
-              "note": "Hướng dẫn PVV:\nPVV để đáp viên tự trả lời dưới dạng câu hỏi mở \nSau đó dò và ghi nhận giá theo các code có sẵn\nNếu đáp viên trả lời theo khoảng giá (ví dụ: 10.000 – 15.000 VNĐ), PVV nhờ đáp viên đưa ra 1 con số cụ thể",
+              "note": "",
               "media": "",
               "record": false,
               "readonly": false,
@@ -2644,7 +3170,7 @@
               "id": "Q501b",
               "type": "SINGLE",
               "text": "Mức giá CAO NHẤT chị có thể mua sản phẩm này là bao nhiêu cho 1 hộp 180ml?",
-              "note": "Hướng dẫn PVV:\nPVV để đáp viên tự trả lời dưới dạng câu hỏi mở \nSau đó dò và ghi nhận giá theo các code có sẵn\nNếu đáp viên trả lời theo khoảng giá (ví dụ: 10.000 – 15.000 VNĐ), PVV nhờ đáp viên đưa ra 1 con số cụ thể",
+              "note": "",
               "media": "",
               "record": false,
               "readonly": false,
@@ -2837,7 +3363,7 @@
               "id": "Q501c",
               "type": "SINGLE",
               "text": "Mức giá nào THẤP NHẤT mà anh chị có thể mua mà không nghi ngờ về chất lượng sản phẩm cho 1 hộp 180ml?",
-              "note": "Hướng dẫn PVV:\nPVV để đáp viên tự trả lời dưới dạng câu hỏi mở \nSau đó dò và ghi nhận giá theo các code có sẵn\nNếu đáp viên trả lời theo khoảng giá (ví dụ: 10.000 – 15.000 VNĐ), PVV nhờ đáp viên đưa ra 1 con số cụ thể",
+              "note": "",
               "media": "",
               "record": false,
               "readonly": false,
@@ -3025,45 +3551,13 @@
               "conjoint": {},
               "number_grid": {},
               "form": {}
-            },
-            {
-              "id": "HD5-2",
-              "type": "EMPTY",
-              "text": "Hướng dẫn: PVV thu dọn cất gọn toàn bộ vật dụng trên bàn và chuyển sang phần tiếp theo",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
             }
           ],
           "children": []
         },
         {
-          "id": "P7",
-          "name": "P7",
+          "id": "P6",
+          "name": "P6",
           "record": false,
           "hide_back": false,
           "random_question": false,
@@ -3077,7 +3571,7 @@
             {
               "id": "Q601a",
               "type": "MULTI",
-              "text": "SHOWCARD\nĐộng lực nào khiến chị sử dụng sữa hạt?",
+              "text": "Động lực nào khiến chị sử dụng sữa hạt?",
               "note": "",
               "media": "",
               "record": false,
@@ -3197,7 +3691,7 @@
             {
               "id": "Q601b",
               "type": "SINGLE",
-              "text": "SHOWCARD\nTrong đó, đâu là động lực quan trọng nhất?",
+              "text": "Trong đó, đâu là động lực quan trọng nhất?",
               "note": "",
               "media": "",
               "record": false,
@@ -3458,7 +3952,7 @@
             {
               "id": "Q603",
               "type": "MULTI",
-              "text": "SHOWCARD\nSữa được làm từ hạt nào sau đây anh chị sẽ cho SỮA HẠT CAO CẤP? ",
+              "text": "Sữa được làm từ hạt nào sau đây anh chị sẽ cho SỮA HẠT CAO CẤP? ",
               "note": "",
               "media": "",
               "record": false,
@@ -3586,7 +4080,7 @@
             {
               "id": "Q604a",
               "type": "MULTI",
-              "text": "SHOWCARD\nChị thường mua sản phẩm sữa hạt ở đâu?",
+              "text": "Chị thường mua sản phẩm sữa hạt ở đâu?",
               "note": "",
               "media": "",
               "record": false,
@@ -3674,7 +4168,7 @@
             {
               "id": "Q604b",
               "type": "SINGLE",
-              "text": "SHOWCARD\nTrong đó, đâu là nơi chị mua sữa hạt thường xuyên nhất?",
+              "text": "Trong đó, đâu là nơi chị mua sữa hạt thường xuyên nhất?",
               "note": "",
               "media": "",
               "record": false,
@@ -3758,13 +4252,2167 @@
               "conjoint": {},
               "number_grid": {},
               "form": {}
+            },
+            {
+              "id": "Q605",
+              "type": "MULTI",
+              "text": "Trong những nghệ sĩ dưới đây, chị đã từng biết hoặc nghe đến nghệ sĩ nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Ca sĩ Mỹ Linh",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Nghệ sĩ Vân Dung",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Diễn viên Hồng Diễm",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Hoa Hậu Thùy Lâm",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Tôi không biết bất kỳ nghệ sĩ nào dưới đây",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q606",
+              "type": "SINGLE_GRID",
+              "text": "Với những nghệ sĩ chị biết, câu nào dưới đây nói lên đúng nhất mức độ yêu thích của chị dành cho từng người?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Hoàn toàn không thích",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "Không thích",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "Bình thường",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "Thích",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "Rất thích",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Ca sĩ Mỹ Linh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. Nghệ sĩ Vân Dung",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Diễn viên Hồng Diễm",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. Hoa Hậu Thùy Lâm",
+                  "code": "4",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q607",
+              "type": "SINGLE_GRID",
+              "text": "Theo chị, mức độ nổi tiếng của nghệ sĩ này như thế nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Hoàn toàn không nổi tiếng",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "Ít nổi tiếng",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "Bình thường",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "Nổi tiếng",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "Rất nổi tiếng",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Ca sĩ Mỹ Linh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. Nghệ sĩ Vân Dung",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Diễn viên Hồng Diễm",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. Hoa Hậu Thùy Lâm",
+                  "code": "4",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q608",
+              "type": "SINGLE_GRID",
+              "text": "Theo chị, nghệ sĩ nào dưới đây phù hợp với thương hiệu sữa hạt cao cấp?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Phù hợp",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "Không phù hợp",
+                  "code": "2",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Ca sĩ Mỹ Linh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. Nghệ sĩ Vân Dung",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Diễn viên Hồng Diễm",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. Hoa Hậu Thùy Lâm",
+                  "code": "4",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q609",
+              "type": "MULTI_GRID",
+              "text": "Khi nhắc đến nghệ sĩ này, chị thấy những tính cách nào dưới đây phù hợp với nghệ sĩ đó?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Yêu thương",
+                  "code": "1",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Chăm sóc",
+                  "code": "2",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Nhẹ lành",
+                  "code": "3",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Hiểu biết",
+                  "code": "4",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Gần gũi với thiên nhiên",
+                  "code": "5",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Mạnh mẽ",
+                  "code": "6",
+                  "is_other": false,
+                  "is_exclusive": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Ca sĩ Mỹ Linh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. Nghệ sĩ Vân Dung",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Diễn viên Hồng Diễm",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. Hoa Hậu Thùy Lâm",
+                  "code": "4",
+                  "is_other": false
+                }
+              ],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q610",
+              "type": "MULTI",
+              "text": "Trong những nghệ sĩ dưới đây, chị đã từng biết hoặc nghe đến nghệ sĩ nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Nghệ sĩ Ngân Quỳnh",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. NSƯT Lê Thiện",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Nghệ sĩ Thanh Thủy",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. NSND Kim Xuân",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. NSND Hồng Vân",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Tôi không biết bất kỳ nghệ sĩ nào dưới đây",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q611",
+              "type": "SINGLE_GRID",
+              "text": "Với những nghệ sĩ chị biết, câu nào dưới đây nói lên đúng nhất mức độ yêu thích của chị dành cho từng người?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Hoàn toàn không thích",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "Không thích",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "Bình thường",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "Thích",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "Rất thích",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Nghệ sĩ Ngân Quỳnh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. NSƯT Lê Thiện",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Nghệ sĩ Thanh Thủy",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. NSND Kim Xuân",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "5. NSND Hồng Vân",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q612",
+              "type": "SINGLE_GRID",
+              "text": "Theo chị, mức độ nổi tiếng của nghệ sĩ này như thế nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Hoàn toàn không nổi tiếng",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "Ít nổi tiếng",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "Bình thường",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "Nổi tiếng",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "Rất nổi tiếng",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Nghệ sĩ Ngân Quỳnh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. NSƯT Lê Thiện",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Nghệ sĩ Thanh Thủy",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. NSND Kim Xuân",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "5. NSND Hồng Vân",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q613",
+              "type": "SINGLE_GRID",
+              "text": "Theo chị, nghệ sĩ nào dưới đây phù hợp với thương hiệu sữa hạt cao cấp?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Phù hợp",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "Không phù hợp",
+                  "code": "2",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Nghệ sĩ Ngân Quỳnh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. NSƯT Lê Thiện",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Nghệ sĩ Thanh Thủy",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. NSND Kim Xuân",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "5. NSND Hồng Vân",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q614",
+              "type": "MULTI_GRID",
+              "text": "Khi nhắc đến nghệ sĩ này, chị thấy những tính cách nào dưới đây phù hợp với nghệ sĩ đó?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Yêu thương",
+                  "code": "1",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Chăm sóc",
+                  "code": "2",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Nhẹ lành",
+                  "code": "3",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Hiểu biết",
+                  "code": "4",
+                  "is_other": false,
+                  "is_exclusive": false
+                },
+                {
+                  "text": "Gần gũi với thiên nhiên",
+                  "code": "5",
+                  "is_other": false,
+                  "is_exclusive": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Nghệ sĩ Ngân Quỳnh",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. NSƯT Lê Thiện",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Nghệ sĩ Thanh Thủy",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. NSND Kim Xuân",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "5. NSND Hồng Vân",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
             }
           ],
           "children": []
         },
         {
-          "id": "P8",
-          "name": "P8",
+          "id": "P7-HCM",
+          "name": "P7-HCM",
+          "record": false,
+          "hide_back": false,
+          "random_question": false,
+          "on_enter": "",
+          "loop": {
+            "enabled_loop": false,
+            "loop_random": false,
+            "iterations": []
+          },
+          "questions": [
+            {
+              "id": "Q701K",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 3 lốc sữa hạt sẽ nhận được món quà 1 trong các món quà sau đây?\nK – Túi ngâm chân thảo dược",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q701M",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 3 lốc sữa hạt sẽ nhận được món quà 1 trong các món quà sau đây?\nM – Dù chống nắng",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q701U",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 3 lốc sữa hạt sẽ nhận được món quà 1 trong các món quà sau đây?\nU - Khẩu trang chống nắng tái sử dụng",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q702",
+              "type": "RANKING",
+              "text": "Trong 3 quà tặng của chương trình khuyến mãi Mua 3 lốc có thể được tặng chị vừa xem, chị thích quà tặng nào nhất? Quà tặng nào nhì? Quà tặng nào ba?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. K – Túi ngâm chân thảo dược",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. M – Dù chống nắng",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. U - Khẩu trang chống nắng tái sử dụng",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "3",
+              "max": "3",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q703K",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 3 lốc tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nK – Túi ngâm chân thảo dược",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q703M",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 3 lốc tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nM – Dù chống nắng",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q703U",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 3 lốc tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nU - Khẩu trang chống nắng tái sử dụng",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q704A",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 1 thùng sữa hạt sẽ nhận được 1 trong các món quà sau đây?\nA – Chậu ngâm chân massage",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q704S",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 1 thùng sữa hạt sẽ nhận được 1 trong các món quà sau đây?\nS – Gương để bàn",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q704H",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 1 thùng sữa hạt sẽ nhận được 1 trong các món quà sau đây?\nH - Khay đựng mỹ phẩm",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q704M",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 1 thùng sữa hạt sẽ nhận được 1 trong các món quà sau đây?\nM - Túi tote có kéo khóa",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q704O",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 1 thùng sữa hạt sẽ nhận được 1 trong các món quà sau đây?\nO - Set 5 miếng mặt nạ mắt",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q704B",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ yêu thích của chị về Chương trình khuyến mãi Mua 1 thùng sữa hạt sẽ nhận được 1 trong các món quà sau đây?\nB - Set 5 mặt nạ giấy",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q705",
+              "type": "RANKING",
+              "text": "Trong 6 quà tặng của chương trình khuyến mãi Mua 1 thùng có thể được tặng chị vừa xem, chị thích quà tặng nào nhất? Quà tặng nào nhì? Quà tặng nào ba? Quà tặng nào tư? Quà tặng nào năm? Quà tặng nào sáu?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. A – Chậu ngâm chân massage",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. S – Gương để bàn",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. H - Khay đựng mỹ phẩm",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. M - Túi tote có kéo khóa",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. O - Set 5 miếng mặt nạ mắt",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. B - Set 5 mặt nạ giấy",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "6",
+              "max": "6",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q706A",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 1 thùng tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nA – Chậu ngâm chân massage",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q706S",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 1 thùng tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nS – Gương để bàn",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q706H",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 1 thùng tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nH - Khay đựng mỹ phẩm",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q706M",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 1 thùng tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nM - Túi tote có kéo khóa",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q706O",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 1 thùng tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nO - Set 5 miếng mặt nạ mắt",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q706B",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu chương trình khuyến mãi Mua 1 thùng tặng quà chị thích nhất được áp dụng khi mua sản phẩm tại nơi chị thường mua sữa hạt với mức giá chị chấp nhận được?\nB - Set 5 mặt nạ giấy",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": "P8-HCM",
+          "name": "P8-HCM",
           "record": false,
           "hide_back": false,
           "random_question": false,
@@ -3847,7 +6495,7 @@
                 {
                   "id": "R101",
                   "type": "SINGLE",
-                  "text": "SHOWCARD\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về TỔNG THỂ HƯƠNG VỊ (Vị, mùi hương, hậu vị,…) của sản phẩm sữa hạt này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về TỔNG THỂ HƯƠNG VỊ (Vị, mùi hương, hậu vị,…) của sản phẩm sữa hạt này?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -3914,7 +6562,7 @@
                 {
                   "id": "R102",
                   "type": "SINGLE",
-                  "text": "SHOWCARD\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về MÙI HƯƠNG TRONG KHI UỐNG của sản phẩm sữa hạt này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về MÙI HƯƠNG TRONG KHI UỐNG của sản phẩm sữa hạt này?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -3988,7 +6636,7 @@
                 {
                   "id": "R103",
                   "type": "SINGLE",
-                  "text": "SHOWCARD\nVề VỊ NGỌT của sản phẩm sữa hạt này thì chị đánh giá như thế nào?",
+                  "text": "Về VỊ NGỌT của sản phẩm sữa hạt này thì chị đánh giá như thế nào?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4062,7 +6710,7 @@
                 {
                   "id": "R104",
                   "type": "SINGLE",
-                  "text": "SHOWCARD\nVề VỊ BÉO của sản phẩm sữa này thì chị đánh giá như thế nào?",
+                  "text": "Về VỊ BÉO của sản phẩm sữa này thì chị đánh giá như thế nào?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4136,7 +6784,7 @@
                 {
                   "id": "R105",
                   "type": "SINGLE",
-                  "text": "SHOWCARD\nCâu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về HẬU VỊ của sản phẩm sữa hạt này?",
+                  "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về HẬU VỊ của sản phẩm sữa hạt này?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4210,7 +6858,7 @@
                 {
                   "id": "R106",
                   "type": "SINGLE",
-                  "text": "SHOWCARD\nCâu nào nói lên đúng nhất Ý ĐỊNH MUA của chị dành cho sản phẩm sữa hạt mà chị vừa được thử?",
+                  "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị dành cho sản phẩm sữa hạt mà chị vừa được thử?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4300,7 +6948,7 @@
                 {
                   "id": "R201",
                   "type": "SINGLE",
-                  "text": "PVV HỎI\nTrong 2 sản phẩm sữa chị vừa được thử, chị THÍCH sản phẩm nào hơn?",
+                  "text": "Trong 2 sản phẩm sữa chị vừa được thử, chị THÍCH sản phẩm nào hơn?",
                   "note": "",
                   "media": "",
                   "record": false,
@@ -4354,6 +7002,1371 @@
               "children": []
             }
           ]
+        },
+        {
+          "id": "P9-HCM",
+          "name": "P9-HCM",
+          "record": false,
+          "hide_back": false,
+          "random_question": false,
+          "on_enter": "",
+          "loop": {
+            "enabled_loop": false,
+            "loop_random": false,
+            "iterations": []
+          },
+          "questions": [
+            {
+              "id": "L101",
+              "type": "OPEN",
+              "text": "Với một sản phẩm được mô tả là sữa hạt với 3 loại hạt (Óc chó, Hạnh nhân, Yến mạch) kết hợp với rau củ, bổ sung Canxi và chất xơ, khi nhắc đến tên gọi “Sữa hạt công thức”, chị liên tưởng đến điều gì?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L102",
+              "type": "OPEN",
+              "text": "Với một sản phẩm được mô tả là Sữa hạt với 3 loại hạt (Óc chó, Hạnh nhân, Yến mạch) kết hợp với rau củ, bổ sung Canxi và chất xơ, khi nhắc đến tên gọi “Bột ngũ cốc”, chị liên tưởng đến điều gì?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L103a",
+              "type": "SINGLE",
+              "text": "Theo chị, tên gọi nào dưới đây PHÙ HỢP NHẤT với sản phẩm được mô tả ở trên?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Sữa hạt công thức",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Bột ngũ cốc",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Sữa hạt cao cấp",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Sữa dinh dưỡng từ hạt",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Sữa hạt ngũ cốc",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L103b",
+              "type": "OPEN",
+              "text": "Vì sao chị lựa chọn tên gọi này?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L103b-code-1",
+              "type": "MULTI",
+              "text": "Vì sao chị lựa chọn tên gọi này?\nSữa hạt công thức",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. sự kết hợp của các loại hạt với rau củ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Chất giống với công thức có nhiều thành phần/ đúng công thức/theo tỉ lệ/định lượng sẵn/có kiểm nghiệm",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. nghĩ ngay tới thành phần từ nhiều loại hạt/đậu",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Chữ \"sữa\" cảm giác nhiều dinh dưỡng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Cung cấp nhiều canxi",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Cung cấp nhiều đạm, xơ cho cơ thể",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. bổ sung nhiều chất dinh dưỡng",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. tốt cho sức khỏe",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Tốt cho xương khớp/tim mạch",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. giúp giảm cân",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. cao cấp",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. quen thuộc",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. nghe hay hơn",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. dễ nhớ",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. dễ hiểu",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. thực tế",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. gần gũi",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. dễ uống",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. cảm thấy ngon",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. phù hợp mọi lứa tuổi",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. được chuyên gia nghiên cứu rõ ràng",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "22. tiện lợi",
+                  "code": "22",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L103b-code-2",
+              "type": "MULTI",
+              "text": "Vì sao chị lựa chọn tên gọi này?\nBột ngũ cốc",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. sự kết hợp của các loại hạt với rau củ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Chất giống với công thức có nhiều thành phần/ đúng công thức/theo tỉ lệ/định lượng sẵn/có kiểm nghiệm",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. nghĩ ngay tới thành phần từ nhiều loại hạt/đậu",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Chữ \"sữa\" cảm giác nhiều dinh dưỡng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Cung cấp nhiều canxi",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Cung cấp nhiều đạm, xơ cho cơ thể",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. bổ sung nhiều chất dinh dưỡng",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. tốt cho sức khỏe",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Tốt cho xương khớp/tim mạch",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. giúp giảm cân",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. cao cấp",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. quen thuộc",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. nghe hay hơn",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. dễ nhớ",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. dễ hiểu",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. thực tế",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. gần gũi",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. dễ uống",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. cảm thấy ngon",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. phù hợp mọi lứa tuổi",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. được chuyên gia nghiên cứu rõ ràng",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "22. tiện lợi",
+                  "code": "22",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L103b-code-3",
+              "type": "MULTI",
+              "text": "Vì sao chị lựa chọn tên gọi này?\nSữa hạt cao cấp",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. sự kết hợp của các loại hạt với rau củ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Chất giống với công thức có nhiều thành phần/ đúng công thức/theo tỉ lệ/định lượng sẵn/có kiểm nghiệm",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. nghĩ ngay tới thành phần từ nhiều loại hạt/đậu",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Chữ \"sữa\" cảm giác nhiều dinh dưỡng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Cung cấp nhiều canxi",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Cung cấp nhiều đạm, xơ cho cơ thể",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. bổ sung nhiều chất dinh dưỡng",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. tốt cho sức khỏe",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Tốt cho xương khớp/tim mạch",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. giúp giảm cân",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. cao cấp",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. quen thuộc",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. nghe hay hơn",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. dễ nhớ",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. dễ hiểu",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. thực tế",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. gần gũi",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. dễ uống",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. cảm thấy ngon",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. phù hợp mọi lứa tuổi",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. được chuyên gia nghiên cứu rõ ràng",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "22. tiện lợi",
+                  "code": "22",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L103b-code-4",
+              "type": "MULTI",
+              "text": "Vì sao chị lựa chọn tên gọi này?\nSữa dinh dưỡng từ hạt",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. sự kết hợp của các loại hạt với rau củ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Chất giống với công thức có nhiều thành phần/ đúng công thức/theo tỉ lệ/định lượng sẵn/có kiểm nghiệm",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. nghĩ ngay tới thành phần từ nhiều loại hạt/đậu",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Chữ \"sữa\" cảm giác nhiều dinh dưỡng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Cung cấp nhiều canxi",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Cung cấp nhiều đạm, xơ cho cơ thể",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. bổ sung nhiều chất dinh dưỡng",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. tốt cho sức khỏe",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Tốt cho xương khớp/tim mạch",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. giúp giảm cân",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. cao cấp",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. quen thuộc",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. nghe hay hơn",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. dễ nhớ",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. dễ hiểu",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. thực tế",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. gần gũi",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. dễ uống",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. cảm thấy ngon",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. phù hợp mọi lứa tuổi",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. được chuyên gia nghiên cứu rõ ràng",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "22. tiện lợi",
+                  "code": "22",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "L103b-code-5",
+              "type": "MULTI",
+              "text": "Vì sao chị lựa chọn tên gọi này?\nSữa hạt ngũ cốc",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. sự kết hợp của các loại hạt với rau củ",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Chất giống với công thức có nhiều thành phần/ đúng công thức/theo tỉ lệ/định lượng sẵn/có kiểm nghiệm",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. nghĩ ngay tới thành phần từ nhiều loại hạt/đậu",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Chữ \"sữa\" cảm giác nhiều dinh dưỡng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Cung cấp nhiều canxi",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Cung cấp nhiều đạm, xơ cho cơ thể",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. bổ sung nhiều chất dinh dưỡng",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. tốt cho sức khỏe",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Tốt cho xương khớp/tim mạch",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. giúp giảm cân",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. cao cấp",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. quen thuộc",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. nghe hay hơn",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. dễ nhớ",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "15. dễ hiểu",
+                  "code": "15",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "16. thực tế",
+                  "code": "16",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "17. gần gũi",
+                  "code": "17",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "18. dễ uống",
+                  "code": "18",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "19. cảm thấy ngon",
+                  "code": "19",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "20. phù hợp mọi lứa tuổi",
+                  "code": "20",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "21. được chuyên gia nghiên cứu rõ ràng",
+                  "code": "21",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "22. tiện lợi",
+                  "code": "22",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": "P10-HN",
+          "name": "P10-HN",
+          "record": false,
+          "hide_back": false,
+          "random_question": false,
+          "on_enter": "",
+          "loop": {
+            "enabled_loop": false,
+            "loop_random": false,
+            "iterations": []
+          },
+          "questions": [
+            {
+              "id": "Q801",
+              "type": "SINGLE_GRID",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về BAO BÌ của sản phẩm sữa hạt dạng bột?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "is_other": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "is_other": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "is_other": false
+                }
+              ],
+              "topics": [
+                {
+                  "text": "1. Bao bì A",
+                  "code": "1",
+                  "is_other": false
+                },
+                {
+                  "text": "2. Bao bì B",
+                  "code": "2",
+                  "is_other": false
+                },
+                {
+                  "text": "3. Bao bì C",
+                  "code": "3",
+                  "is_other": false
+                }
+              ],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "flip_table": false,
+                "two_state": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q802",
+              "type": "RANKING",
+              "text": "Trong 3 bao bì của sản phẩm sữa hạt dạng bột chị vừa xem, chị thích bao bì nào nhất? Bao bì nào nhì? Bao bì nào ba?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. A",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. B",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. C",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "3",
+              "max": "3",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            }
+          ],
+          "children": []
         }
       ]
     },
