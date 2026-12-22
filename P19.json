@@ -2869,6 +2869,758 @@
                   "form": {}
                 },
                 {
+                  "id": "Q105a-code",
+                  "type": "MULTI",
+                  "text": "Anh/Chị thấy THÍCH sản phẩm xúc xích này ở điểm nào?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "101. Có màu nâu đậm đẹp mắt",
+                      "code": "101",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "102. Có màu nâu đỏ thu hút/ nâu cam nhìn đẹp mắt",
+                      "code": "102",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "103. Có màu nâu nhìn đẹp/ nâu vừa phải nhìn đẹp/ nâu nhạt nhìn đẹp",
+                      "code": "103",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "104. Có màu nâu vàng nhìn đẹp/ Màu nâu vàng của lớp vỏ xúc xích đẹp mắt/ màu nâu vàng tự nhiên không bị đậm/ màu vàng cam nhìn bắt mắt",
+                      "code": "104",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "105. Có màu vàng nhìn bắt mắt",
+                      "code": "105",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "106. Màu đỏ sậm của thịt hun khói nhìn bắt mắt",
+                      "code": "106",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "107. Thịt có màu hồng tự nhiên",
+                      "code": "107",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "108. Màu nâu cánh gián của xúc xích đẹp mắt",
+                      "code": "108",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "109. Có màu nâu đồng thu hút",
+                      "code": "109",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "110. Có màu nâu đồng nhìn tươi ngon/ màu vàng nâu nhìn ngon mắt",
+                      "code": "110",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "111. Màu nâu hồng của vỏ xúc xích nhìn bắt mắt",
+                      "code": "111",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "112. Màu nâu tự nhiên nhìn hấp dẫn",
+                      "code": "112",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "113. Màu sắc xúc xích nhìn hài hòa/ màu nhìn bắt mắt",
+                      "code": "113",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "114. Màu sắc hợp ý tôi",
+                      "code": "114",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "115. Màu vàng đậm nhìn giòn ngon/ màu đỏ cam nhìn giòn ngon",
+                      "code": "115",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "116. Nó có màu vàng đậm nhìn bắt mắt",
+                      "code": "116",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "117. Nhìn màu vỏ ngoài cảm giác giòn sần sật vừa đủ",
+                      "code": "117",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "118. Vỏ ngoài sau khi chế biến nhìn bóng mướt đẹp mắt",
+                      "code": "118",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "119. Có màu cam đậm nhìn bắt mắt",
+                      "code": "119",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "120. Có màu đỏ cam nhìn hấp dẫn",
+                      "code": "120",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "121. Màu nâu da bò nhìn bắt mắt",
+                      "code": "121",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "122. Màu nâu gỗ đẹp",
+                      "code": "122",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "123. Màu nâu nhạt giống thịt chiên",
+                      "code": "123",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "124. Có màu nâu quen thuộc của xúc xích nhìn thích",
+                      "code": "124",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "125. Màu sắc nhìn tươi mới",
+                      "code": "125",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "201. Có mùi thịt xông khói hấp dẫn/ Có mùi thơm của xông khói kích thích vị giác.",
+                      "code": "201",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "202. Mùi thịt xông khói thơm nhiều",
+                      "code": "202",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "203. Có mùi thơm nhẹ của thịt nướng",
+                      "code": "203",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "204. Mùi thịt và mùi gia vị hài hòa/ Mùi thịt và mùi gia vị hấp dẫn",
+                      "code": "204",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "205. Mùi gia vị đậm đà",
+                      "code": "205",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "206. Mùi thịt thơm tự nhiên/ mùi thịt nướng tự nhiên",
+                      "code": "206",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "207. Mùi thịt thơm đậm đà",
+                      "code": "207",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "208. Mùi thịt thơm hấp dẫn/ mùi thịt thơm nhẹ/ múi thịt thơm vừa phải",
+                      "code": "208",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "209. Mùi gia vị vừa phải",
+                      "code": "209",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "210. Có mùi thịt chiên",
+                      "code": "210",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "211. Có mùi tiêu thơm",
+                      "code": "211",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "212. Có mùi đặc trưng của xúc xích truyền thống",
+                      "code": "212",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "213. Mùi thảo mộc nhiều",
+                      "code": "213",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "214. Mùi thơm vừa phải",
+                      "code": "214",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "215. Thơm mùi khói nhưng không quá nồng",
+                      "code": "215",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "301. Có độ mặn và độ ngọt của thịt hài hoà",
+                      "code": "301",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "302. Hợp khẩu vị",
+                      "code": "302",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "303. Có vị hài hòa/ tròn vị",
+                      "code": "303",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "304. Vị mặn vừa phải",
+                      "code": "304",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "305. Vị béo từ thịt vừa phải",
+                      "code": "305",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "306. Vị ngọt vừa phải",
+                      "code": "306",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "307. Vị ngon",
+                      "code": "307",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "308. Vị hấp dẫn",
+                      "code": "308",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "309. Vị béo nhiều",
+                      "code": "309",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "310. Vị mặn đậm đà",
+                      "code": "310",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "311. Vị ngọt đậm đà",
+                      "code": "311",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "312. Vị tiêu vừa phải",
+                      "code": "312",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "313. Có vị thịt xông khói",
+                      "code": "313",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "314. Độ nồng của gia vị vừa phải",
+                      "code": "314",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "315. Có vị ngọt tự nhiên",
+                      "code": "315",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "316. Vị thịt nhiều",
+                      "code": "316",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "317. Vị thịt xông khói nhiều",
+                      "code": "317",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "318. Vị cay nhiều / vị tiêu nhiều",
+                      "code": "318",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "319. Vị đậm đà",
+                      "code": "319",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "320. Có vị thảo mộc",
+                      "code": "320",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "321. Có vị thịt đặc trưng",
+                      "code": "321",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "401. Thịt bên trong mềm/ Độ mềm phần bên trong vừa phải/ Phần nhân xúc xích có độ mềm vừa phải",
+                      "code": "401",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "402. Độ giòn vửa phải/ vỏ bên ngoài giòn",
+                      "code": "402",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "403. Độ dai vừa phải/ độ dẻo vừa/ vỏ dai",
+                      "code": "403",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "404. Cấu trúc bên trong săn chắc vừa/ bên trong xúc xích không bị bở",
+                      "code": "404",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "405. Độ mịn bên trong xúc xích vừa phải",
+                      "code": "405",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "406. Bên trong giòn sụn",
+                      "code": "406",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "407. Cắn vào cảm thấy đặc thịt ăn rất đầy miệng",
+                      "code": "407",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "408. Nhân bên trong nạc mỡ cân bằng",
+                      "code": "408",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "409. Lớp vỏ mỏng",
+                      "code": "409",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "501. Có hậu vị ngọt của thịt/ hậu vị ngọt nhẹ",
+                      "code": "501",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "502. Hậu vị thơm",
+                      "code": "502",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "503. Hậu vị béo vừa",
+                      "code": "503",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "504. Hậu vị mặn đậm đà",
+                      "code": "504",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "505. Hậu vị mặn vừa",
+                      "code": "505",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "506. Hậu vị lưu lại lâu/ hậu vị đậm đà",
+                      "code": "506",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "507. Hậu vị vừa phải",
+                      "code": "507",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "508. Hậu vị thịt xông khói vừa phải",
+                      "code": "508",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "509. Sau khi ăn trong miệng vẫn còn mùi hương thịt thơm vừa phải",
+                      "code": "509",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "510. Hậu vị không tạo cảm giá ngán khi ăn",
+                      "code": "510",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "511. Hậu vị bùi",
+                      "code": "511",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "512. Hậu vị ngọt tự nhiên",
+                      "code": "512",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "513. Có vị thịt đọng lại sau khi ăn/ vị thịt đọng lại nhiều",
+                      "code": "513",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "514. Hâu vị ngọt nhiều",
+                      "code": "514",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "515. Hậu vị thịt xông khói nhiều",
+                      "code": "515",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "601. Cảm giác tan trong miệng khi ăn",
+                      "code": "601",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "602. Kích thước xúc xích to nhìn thích",
+                      "code": "602",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "603. Độ dày của vỏ vừa phải",
+                      "code": "603",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "604. Kích thước ngắn hơn nên hợp với sở thích mình",
+                      "code": "604",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Không có",
+                      "code": "99",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
                   "id": "Q105b",
                   "type": "OPEN_GRID",
                   "text": "PVV HỎI – Anh/Chị thấy KHÔNG THÍCH hoặc CHƯA HÀI LÒNG ở sản phẩm xúc xích này ở điểm nào?\n\nProbe 1 lần “Còn gì nữa không?”. Ghi nhận chi tiết từng khía cạnh chưa hài lòng:",
@@ -2921,6 +3673,326 @@
                         "goto": "Q105a"
                       }
                     ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q105b-code",
+                  "type": "MULTI",
+                  "text": "Anh/Chị thấy KHÔNG THÍCH hoặc CHƯA HÀI LÒNG ở sản phẩm xúc xích này ở điểm nào?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "101. Màu nâu của vỏ nhạt",
+                      "code": "101",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "102. Màu nhìn không bắt mắt",
+                      "code": "102",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "103. Màu nhìn nhạt nhòa",
+                      "code": "103",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "104. Màu đỏ cam hơi đậm",
+                      "code": "104",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "105. Màu hồng cam của vỏ nhạt",
+                      "code": "105",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "106. Màu nâu xúc xích sau khi chiên hơi đậm",
+                      "code": "106",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "107. Màu không được tươi tắn",
+                      "code": "107",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "201. Ít mùi thịt",
+                      "code": "201",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "202. Ít mùi thịt xông khói",
+                      "code": "202",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "203. Mùi gia vị hơi nồng",
+                      "code": "203",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "204. Mùi thảo mộc hơi nồng",
+                      "code": "204",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "205. Mùi thịt hơi nồng",
+                      "code": "205",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "301. Độ béo nhiều",
+                      "code": "301",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "302. Độ ngọt ít",
+                      "code": "302",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "303. Vị mặn nhiều",
+                      "code": "303",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "304. Vị béo ít",
+                      "code": "304",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "305. Vị mặn ít",
+                      "code": "305",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "306. Vị ngọt bị lợ lợ như đường",
+                      "code": "306",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "307. Vị thịt ít",
+                      "code": "307",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "401. Kết cấu bên trong khô không mọng nước",
+                      "code": "401",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "402. Thịt bở",
+                      "code": "402",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "403. Độ dai thịt bên trong ít",
+                      "code": "403",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "404. Hơi có cảm giác mềm và ướt ở bên trong",
+                      "code": "404",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "405. Kết cấu bên trong không chặt",
+                      "code": "405",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "406. Vỏ dai nhiều",
+                      "code": "406",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "407. Cảm giác bên trong có nhiều bột",
+                      "code": "407",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "408. Vỏ không giòn",
+                      "code": "408",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "409. Kết cấu bên trong hơi cứng so với mong muốn bản thân",
+                      "code": "409",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "410. Độ mịn của thịt phần giữa vẫn hơi lợn cợn chưa được mịn",
+                      "code": "410",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "501. Hậu vị mặn",
+                      "code": "501",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "502. Hậu vị ngọt lợ cảm giác sản phẩm bị nhiều đường.",
+                      "code": "502",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "503. Hậu vị thịt ít",
+                      "code": "503",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "504. Hậu vịt ngọt ít",
+                      "code": "504",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "505. Hậu vị mặn ít",
+                      "code": "505",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "601. Tạo cảm gác ngấy khi ăn nhiều",
+                      "code": "601",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Không có",
+                      "code": "99",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
                   },
                   "conjoint": {},
                   "number_grid": {},
@@ -4878,6 +5950,758 @@
                   "form": {}
                 },
                 {
+                  "id": "Q202-code",
+                  "type": "MULTI",
+                  "text": "Vì sao Anh/Chị thích mẫu xúc xích đó hơn mẫu còn lại? (Khai thác so sánh trực tiếp về mùi, vị, độ giòn vỏ, kết cấu nhân…)\n",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "101. Có màu nâu đậm đẹp mắt",
+                      "code": "101",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "102. Có màu nâu đỏ thu hút/ nâu cam nhìn đẹp mắt",
+                      "code": "102",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "103. Có màu nâu nhìn đẹp/ nâu vừa phải nhìn đẹp/ nâu nhạt nhìn đẹp",
+                      "code": "103",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "104. Có màu nâu vàng nhìn đẹp/ Màu nâu vàng của lớp vỏ xúc xích đẹp mắt/ màu nâu vàng tự nhiên không bị đậm/ màu vàng cam nhìn bắt mắt",
+                      "code": "104",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "105. Có màu vàng nhìn bắt mắt",
+                      "code": "105",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "106. Màu đỏ sậm của thịt hun khói nhìn bắt mắt",
+                      "code": "106",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "107. Thịt có màu hồng tự nhiên",
+                      "code": "107",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "108. Màu nâu cánh gián của xúc xích đẹp mắt",
+                      "code": "108",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "109. Có màu nâu đồng thu hút",
+                      "code": "109",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "110. Có màu nâu đồng nhìn tươi ngon/ màu vàng nâu nhìn ngon mắt",
+                      "code": "110",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "111. Màu nâu hồng của vỏ xúc xích nhìn bắt mắt",
+                      "code": "111",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "112. Màu nâu tự nhiên nhìn hấp dẫn",
+                      "code": "112",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "113. Màu sắc xúc xích nhìn hài hòa/ màu nhìn bắt mắt",
+                      "code": "113",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "114. Màu sắc hợp ý tôi",
+                      "code": "114",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "115. Màu vàng đậm nhìn giòn ngon/ màu đỏ cam nhìn giòn ngon",
+                      "code": "115",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "116. Nó có màu vàng đậm nhìn bắt mắt",
+                      "code": "116",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "117. Nhìn màu vỏ ngoài cảm giác giòn sần sật vừa đủ",
+                      "code": "117",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "118. Vỏ ngoài sau khi chế biến nhìn bóng mướt đẹp mắt",
+                      "code": "118",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "119. Có màu cam đậm nhìn bắt mắt",
+                      "code": "119",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "120. Có màu đỏ cam nhìn hấp dẫn",
+                      "code": "120",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "121. Màu nâu da bò nhìn bắt mắt",
+                      "code": "121",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "122. Màu nâu gỗ đẹp",
+                      "code": "122",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "123. Màu nâu nhạt giống thịt chiên",
+                      "code": "123",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "124. Có màu nâu quen thuộc của xúc xích nhìn thích",
+                      "code": "124",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "125. Màu sắc nhìn tươi mới",
+                      "code": "125",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "201. Có mùi thịt xông khói hấp dẫn/ Có mùi thơm của xông khói kích thích vị giác.",
+                      "code": "201",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "202. Mùi thịt xông khói thơm nhiều",
+                      "code": "202",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "203. Có mùi thơm nhẹ của thịt nướng",
+                      "code": "203",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "204. Mùi thịt và mùi gia vị hài hòa/ Mùi thịt và mùi gia vị hấp dẫn",
+                      "code": "204",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "205. Mùi gia vị đậm đà",
+                      "code": "205",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "206. Mùi thịt thơm tự nhiên/ mùi thịt nướng tự nhiên",
+                      "code": "206",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "207. Mùi thịt thơm đậm đà",
+                      "code": "207",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "208. Mùi thịt thơm hấp dẫn/ mùi thịt thơm nhẹ/ múi thịt thơm vừa phải",
+                      "code": "208",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "209. Mùi gia vị vừa phải",
+                      "code": "209",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "210. Có mùi thịt chiên",
+                      "code": "210",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "211. Có mùi tiêu thơm",
+                      "code": "211",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "212. Có mùi đặc trưng của xúc xích truyền thống",
+                      "code": "212",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "213. Mùi thảo mộc nhiều",
+                      "code": "213",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "214. Mùi thơm vừa phải",
+                      "code": "214",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "215. Thơm mùi khói nhưng không quá nồng",
+                      "code": "215",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "301. Có độ mặn và độ ngọt của thịt hài hoà",
+                      "code": "301",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "302. Hợp khẩu vị",
+                      "code": "302",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "303. Có vị hài hòa/ tròn vị",
+                      "code": "303",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "304. Vị mặn vừa phải",
+                      "code": "304",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "305. Vị béo từ thịt vừa phải",
+                      "code": "305",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "306. Vị ngọt vừa phải",
+                      "code": "306",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "307. Vị ngon",
+                      "code": "307",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "308. Vị hấp dẫn",
+                      "code": "308",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "309. Vị béo nhiều",
+                      "code": "309",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "310. Vị mặn đậm đà",
+                      "code": "310",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "311. Vị ngọt đậm đà",
+                      "code": "311",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "312. Vị tiêu vừa phải",
+                      "code": "312",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "313. Có vị thịt xông khói",
+                      "code": "313",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "314. Độ nồng của gia vị vừa phải",
+                      "code": "314",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "315. Có vị ngọt tự nhiên",
+                      "code": "315",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "316. Vị thịt nhiều",
+                      "code": "316",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "317. Vị thịt xông khói nhiều",
+                      "code": "317",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "318. Vị cay nhiều / vị tiêu nhiều",
+                      "code": "318",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "319. Vị đậm đà",
+                      "code": "319",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "320. Có vị thảo mộc",
+                      "code": "320",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "321. Có vị thịt đặc trưng",
+                      "code": "321",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "401. Thịt bên trong mềm/ Độ mềm phần bên trong vừa phải/ Phần nhân xúc xích có độ mềm vừa phải",
+                      "code": "401",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "402. Độ giòn vửa phải/ vỏ bên ngoài giòn",
+                      "code": "402",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "403. Độ dai vừa phải/ độ dẻo vừa/ vỏ dai",
+                      "code": "403",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "404. Cấu trúc bên trong săn chắc vừa/ bên trong xúc xích không bị bở",
+                      "code": "404",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "405. Độ mịn bên trong xúc xích vừa phải",
+                      "code": "405",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "406. Bên trong giòn sụn",
+                      "code": "406",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "407. Cắn vào cảm thấy đặc thịt ăn rất đầy miệng",
+                      "code": "407",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "408. Nhân bên trong nạc mỡ cân bằng",
+                      "code": "408",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "409. Lớp vỏ mỏng",
+                      "code": "409",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "501. Có hậu vị ngọt của thịt/ hậu vị ngọt nhẹ",
+                      "code": "501",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "502. Hậu vị thơm",
+                      "code": "502",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "503. Hậu vị béo vừa",
+                      "code": "503",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "504. Hậu vị mặn đậm đà",
+                      "code": "504",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "505. Hậu vị mặn vừa",
+                      "code": "505",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "506. Hậu vị lưu lại lâu/ hậu vị đậm đà",
+                      "code": "506",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "507. Hậu vị vừa phải",
+                      "code": "507",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "508. Hậu vị thịt xông khói vừa phải",
+                      "code": "508",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "509. Sau khi ăn trong miệng vẫn còn mùi hương thịt thơm vừa phải",
+                      "code": "509",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "510. Hậu vị không tạo cảm giá ngán khi ăn",
+                      "code": "510",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "511. Hậu vị bùi",
+                      "code": "511",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "512. Hậu vị ngọt tự nhiên",
+                      "code": "512",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "513. Có vị thịt đọng lại sau khi ăn/ vị thịt đọng lại nhiều",
+                      "code": "513",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "514. Hâu vị ngọt nhiều",
+                      "code": "514",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "515. Hậu vị thịt xông khói nhiều",
+                      "code": "515",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "601. Cảm giác tan trong miệng khi ăn",
+                      "code": "601",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "602. Kích thước xúc xích to nhìn thích",
+                      "code": "602",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "603. Độ dày của vỏ vừa phải",
+                      "code": "603",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "604. Kích thước ngắn hơn nên hợp với sở thích mình",
+                      "code": "604",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Không có",
+                      "code": "99",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
                   "id": "HD6",
                   "type": "EMPTY",
                   "text": "HƯỚNG DẪN THAO TÁC CHO PVV (SO SÁNH ĐỐI CHỨNG – 2 LƯỢT):\n• Mục đích: Đối chiếu mẫu sản phẩm yêu thích nhất với 02 mẫu thử  (mẫu thử 1 & mẫu thử 2).\n• Trước mỗi lượt so sánh, mời đáp viên ăn 1 miếng củ đậu/bánh lạt và uống nước lọc thanh vị.\n• Đặt mẫu xúc xích chưa chế biến (để xem kích thước, màu sống) và đĩa mẫu đã chế biến (để ngửi mùi & ăn thử 1–2 miếng) của cặp so sánh lên bàn.\n• Thực hiện LƯỢT 1 (với Mẫu Đối thủ 1: R100 – R103), sau đó thu dọn, thanh vị và thực hiện LƯỢT 2 (với Mẫu Đối thủ 2: R200 – R203).\n• Hiển thị mẫu sản phẩm chính ở câu Q201",
@@ -5035,6 +6859,758 @@
                       "options": {
                         "answer_random": false,
                         "topic_random": false,
+                        "search": false
+                      },
+                      "logic": {
+                        "on_enter": "",
+                        "on_next": "",
+                        "rules": []
+                      },
+                      "conjoint": {},
+                      "number_grid": {},
+                      "form": {}
+                    },
+                    {
+                      "id": "R102-code",
+                      "type": "MULTI",
+                      "text": "Vì sao Anh/Chị thích mẫu vừa chọn hơn mẫu còn lại?",
+                      "note": "",
+                      "media": "",
+                      "record": false,
+                      "readonly": false,
+                      "answers": [
+                        {
+                          "text": "101. Có màu nâu đậm đẹp mắt",
+                          "code": "101",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "102. Có màu nâu đỏ thu hút/ nâu cam nhìn đẹp mắt",
+                          "code": "102",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "103. Có màu nâu nhìn đẹp/ nâu vừa phải nhìn đẹp/ nâu nhạt nhìn đẹp",
+                          "code": "103",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "104. Có màu nâu vàng nhìn đẹp/ Màu nâu vàng của lớp vỏ xúc xích đẹp mắt/ màu nâu vàng tự nhiên không bị đậm/ màu vàng cam nhìn bắt mắt",
+                          "code": "104",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "105. Có màu vàng nhìn bắt mắt",
+                          "code": "105",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "106. Màu đỏ sậm của thịt hun khói nhìn bắt mắt",
+                          "code": "106",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "107. Thịt có màu hồng tự nhiên",
+                          "code": "107",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "108. Màu nâu cánh gián của xúc xích đẹp mắt",
+                          "code": "108",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "109. Có màu nâu đồng thu hút",
+                          "code": "109",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "110. Có màu nâu đồng nhìn tươi ngon/ màu vàng nâu nhìn ngon mắt",
+                          "code": "110",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "111. Màu nâu hồng của vỏ xúc xích nhìn bắt mắt",
+                          "code": "111",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "112. Màu nâu tự nhiên nhìn hấp dẫn",
+                          "code": "112",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "113. Màu sắc xúc xích nhìn hài hòa/ màu nhìn bắt mắt",
+                          "code": "113",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "114. Màu sắc hợp ý tôi",
+                          "code": "114",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "115. Màu vàng đậm nhìn giòn ngon/ màu đỏ cam nhìn giòn ngon",
+                          "code": "115",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "116. Nó có màu vàng đậm nhìn bắt mắt",
+                          "code": "116",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "117. Nhìn màu vỏ ngoài cảm giác giòn sần sật vừa đủ",
+                          "code": "117",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "118. Vỏ ngoài sau khi chế biến nhìn bóng mướt đẹp mắt",
+                          "code": "118",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "119. Có màu cam đậm nhìn bắt mắt",
+                          "code": "119",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "120. Có màu đỏ cam nhìn hấp dẫn",
+                          "code": "120",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "121. Màu nâu da bò nhìn bắt mắt",
+                          "code": "121",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "122. Màu nâu gỗ đẹp",
+                          "code": "122",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "123. Màu nâu nhạt giống thịt chiên",
+                          "code": "123",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "124. Có màu nâu quen thuộc của xúc xích nhìn thích",
+                          "code": "124",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "125. Màu sắc nhìn tươi mới",
+                          "code": "125",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "201. Có mùi thịt xông khói hấp dẫn/ Có mùi thơm của xông khói kích thích vị giác.",
+                          "code": "201",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "202. Mùi thịt xông khói thơm nhiều",
+                          "code": "202",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "203. Có mùi thơm nhẹ của thịt nướng",
+                          "code": "203",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "204. Mùi thịt và mùi gia vị hài hòa/ Mùi thịt và mùi gia vị hấp dẫn",
+                          "code": "204",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "205. Mùi gia vị đậm đà",
+                          "code": "205",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "206. Mùi thịt thơm tự nhiên/ mùi thịt nướng tự nhiên",
+                          "code": "206",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "207. Mùi thịt thơm đậm đà",
+                          "code": "207",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "208. Mùi thịt thơm hấp dẫn/ mùi thịt thơm nhẹ/ múi thịt thơm vừa phải",
+                          "code": "208",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "209. Mùi gia vị vừa phải",
+                          "code": "209",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "210. Có mùi thịt chiên",
+                          "code": "210",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "211. Có mùi tiêu thơm",
+                          "code": "211",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "212. Có mùi đặc trưng của xúc xích truyền thống",
+                          "code": "212",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "213. Mùi thảo mộc nhiều",
+                          "code": "213",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "214. Mùi thơm vừa phải",
+                          "code": "214",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "215. Thơm mùi khói nhưng không quá nồng",
+                          "code": "215",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "301. Có độ mặn và độ ngọt của thịt hài hoà",
+                          "code": "301",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "302. Hợp khẩu vị",
+                          "code": "302",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "303. Có vị hài hòa/ tròn vị",
+                          "code": "303",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "304. Vị mặn vừa phải",
+                          "code": "304",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "305. Vị béo từ thịt vừa phải",
+                          "code": "305",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "306. Vị ngọt vừa phải",
+                          "code": "306",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "307. Vị ngon",
+                          "code": "307",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "308. Vị hấp dẫn",
+                          "code": "308",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "309. Vị béo nhiều",
+                          "code": "309",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "310. Vị mặn đậm đà",
+                          "code": "310",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "311. Vị ngọt đậm đà",
+                          "code": "311",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "312. Vị tiêu vừa phải",
+                          "code": "312",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "313. Có vị thịt xông khói",
+                          "code": "313",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "314. Độ nồng của gia vị vừa phải",
+                          "code": "314",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "315. Có vị ngọt tự nhiên",
+                          "code": "315",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "316. Vị thịt nhiều",
+                          "code": "316",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "317. Vị thịt xông khói nhiều",
+                          "code": "317",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "318. Vị cay nhiều / vị tiêu nhiều",
+                          "code": "318",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "319. Vị đậm đà",
+                          "code": "319",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "320. Có vị thảo mộc",
+                          "code": "320",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "321. Có vị thịt đặc trưng",
+                          "code": "321",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "401. Thịt bên trong mềm/ Độ mềm phần bên trong vừa phải/ Phần nhân xúc xích có độ mềm vừa phải",
+                          "code": "401",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "402. Độ giòn vửa phải/ vỏ bên ngoài giòn",
+                          "code": "402",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "403. Độ dai vừa phải/ độ dẻo vừa/ vỏ dai",
+                          "code": "403",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "404. Cấu trúc bên trong săn chắc vừa/ bên trong xúc xích không bị bở",
+                          "code": "404",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "405. Độ mịn bên trong xúc xích vừa phải",
+                          "code": "405",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "406. Bên trong giòn sụn",
+                          "code": "406",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "407. Cắn vào cảm thấy đặc thịt ăn rất đầy miệng",
+                          "code": "407",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "408. Nhân bên trong nạc mỡ cân bằng",
+                          "code": "408",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "409. Lớp vỏ mỏng",
+                          "code": "409",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "501. Có hậu vị ngọt của thịt/ hậu vị ngọt nhẹ",
+                          "code": "501",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "502. Hậu vị thơm",
+                          "code": "502",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "503. Hậu vị béo vừa",
+                          "code": "503",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "504. Hậu vị mặn đậm đà",
+                          "code": "504",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "505. Hậu vị mặn vừa",
+                          "code": "505",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "506. Hậu vị lưu lại lâu/ hậu vị đậm đà",
+                          "code": "506",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "507. Hậu vị vừa phải",
+                          "code": "507",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "508. Hậu vị thịt xông khói vừa phải",
+                          "code": "508",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "509. Sau khi ăn trong miệng vẫn còn mùi hương thịt thơm vừa phải",
+                          "code": "509",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "510. Hậu vị không tạo cảm giá ngán khi ăn",
+                          "code": "510",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "511. Hậu vị bùi",
+                          "code": "511",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "512. Hậu vị ngọt tự nhiên",
+                          "code": "512",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "513. Có vị thịt đọng lại sau khi ăn/ vị thịt đọng lại nhiều",
+                          "code": "513",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "514. Hâu vị ngọt nhiều",
+                          "code": "514",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "515. Hậu vị thịt xông khói nhiều",
+                          "code": "515",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "601. Cảm giác tan trong miệng khi ăn",
+                          "code": "601",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "602. Kích thước xúc xích to nhìn thích",
+                          "code": "602",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "603. Độ dày của vỏ vừa phải",
+                          "code": "603",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "604. Kích thước ngắn hơn nên hợp với sở thích mình",
+                          "code": "604",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        },
+                        {
+                          "text": "99. Không có",
+                          "code": "99",
+                          "media": "",
+                          "is_other": false,
+                          "is_exclusive": false,
+                          "is_header": false
+                        }
+                      ],
+                      "topics": [],
+                      "min": "1",
+                      "max": "999",
+                      "unit": "",
+                      "display_columns": 1,
+                      "no_answer": false,
+                      "integer_only": true,
+                      "realtime": false,
+                      "realcam": false,
+                      "options": {
+                        "answer_random": false,
                         "search": false
                       },
                       "logic": {
