@@ -1539,144 +1539,48 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. mùi đậu nành vừa phải/dễ chịu",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. mùi đậu xanh vừa phải/dễ chịu",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. mùi đậu đỏ vừa phải/dễ chịu",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. mùi hạt mè đen vừa phải/dễ chịu",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. mùi hạt hạnh nhân vừa phải/dễ chịu",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. mùi hạt óc chó vừa phải/dễ chịu",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. mùi đậu phộng vừa phải/dễ chịu",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. mùi hạt điều vừa phải/dễ chịu",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "9. mùi hạt dẻ vừa phải/dễ chịu",
-                  "code": "9",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "10. mùi hạt ngũ cốc vừa phải/dễ chịu",
-                  "code": "10",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "11. mùi mắc ca vừa phải/dễ chịu",
-                  "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "12. Mùi yến mạch vừa phải/dễ chịu",
-                  "code": "12",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "13. mùi sữa vừa phải/dễ chịu",
-                  "code": "13",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "14. Mùi thơm của hạt bí đỏ và rau củ thanh nhẹ",
-                  "code": "14",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "15. Mùi thơm bùi của gạo rang và ngũ cốc",
-                  "code": "15",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "16. Mùi thơm bắp và ngô rang hấp dẫn",
-                  "code": "16",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "17. Mùi hương vani thơm dịu nhẹ",
-                  "code": "17",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "101. Thơm mùi hạt/đậu/ngũ cốc",
+                  "code": "101",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "102. Thơm mùi rang/sấy",
+                  "code": "102",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "103. Thơm mùi sữa",
+                  "code": "103",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "104. Thơm mùi vani",
+                  "code": "104",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "105. Thơm mùi rau củ (bí đỏ...)",
+                  "code": "105",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1715,96 +1619,56 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Vị ngọt vừa phải thanh dịu dễ uống, không bị gắt",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Vị béo vừa phải dễ uống không ngán",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Vị đậu xanh",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Vị đậu đỏ",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Vị đậu nành",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Vị đậu phộng",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Vị đậu trắng",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. Vị hạnh nhân",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "9. Vị hạt óc chó",
-                  "code": "9",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "10. Vị hạt mè đen",
-                  "code": "10",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "11. Vị hạt mắc ca",
-                  "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "201. Ngọt vừa phải, dễ uống",
+                  "code": "201",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "202. Ngọt thanh dịu/tự nhiên",
+                  "code": "202",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "203. Béo ngậy vừa phải",
+                  "code": "203",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "204. Béo ngậy đậm đà",
+                  "code": "204",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "205. Vị hạt/ngũ cốc/rau củ ngon",
+                  "code": "205",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "206. Thanh mát",
+                  "code": "206",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1843,72 +1707,40 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Hậu vị ngọt thanh dễ chịu và vừa phải",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Hậu vị béo ngậy vừa phải dễ chịu",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Mùi hương hạt và đậu nành lưu lại dễ chịu",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Hậu vị mè đen đọng cổ họng uống không ngán",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Lưu lại hương vị vani thơm ngon",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Hương vị ngũ cốc và rau củ kết hợp ngọt thanh",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Hương vị sữa thơm ngon và ngọt ngào tự nhiên",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. Uống xong không thấy có cảm giác chua miệng",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "301. Hậu vị ngọt",
+                  "code": "301",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "302. Hậu vị béo",
+                  "code": "302",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "303. Đọng lại mùi/vị hạt, sữa",
+                  "code": "303",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "304. Không chua, không khé cổ",
+                  "code": "304",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1947,64 +1779,32 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Sữa có kết cấu mịn màng và dễ uống không bị lợn cợn",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Sữa có độ đậm đặc cao hấp dẫn",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Độ sánh đặc của sữa vừa phải",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Sản phẩm lưu lại hương thơm nhẹ sau khi uống",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Sữa có vị ngọt vừa phải dễ chịu",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Cảm thấy sản phẩm cung cấp đầy đủ dưỡng chất",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Sữa uống ngon miệng và dễ uống",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "401. Sánh mịn, đặc loãng vừa",
+                  "code": "401",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "402. Sữa đặc sánh",
+                  "code": "402",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "403. Cảm giác đủ dưỡng chất",
+                  "code": "403",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2097,32 +1897,40 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Hương thơm các loại hạt còn khá nhẹ và ít",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Mùi đậu hoặc gạo rang lấn át đi mùi thơm của hạt",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Mùi đậu nành tỏa ra hơi bị nồng",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "101. Mùi hạt nhạt, không rõ",
+                  "code": "101",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "102. Mùi nồng, hắc, át mùi sữa",
+                  "code": "102",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "103. Mùi khét",
+                  "code": "103",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "104. Không thích hương cốt dừa",
+                  "code": "104",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2161,48 +1969,80 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Vị sữa có độ ngọt chưa vừa vặn",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Độ béo của sữa chưa đạt như mong muốn",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Hương vị hạt chưa được đậm đà rõ nét",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Không thích hương vị cốt dừa trong sữa",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Vị ngô trong sữa hơi nhiều",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "201. Quá ngọt",
+                  "code": "201",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "202. Ít ngọt",
+                  "code": "202",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "203. Ngọt lợ/không tự nhiên",
+                  "code": "203",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "204. Quá béo",
+                  "code": "204",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "205. Ít béo",
+                  "code": "205",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "206. Béo không tự nhiên",
+                  "code": "206",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "207. Vị hạt nhạt, không rõ",
+                  "code": "207",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "208. Vị lẫn lộn/chưa ngon (nhiều loại, ngô)",
+                  "code": "208",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "209. Vị chua",
+                  "code": "209",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2241,24 +2081,40 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Hậu vị chua",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Hơi nhiều đường nên hơi ngọt",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "301. Hậu vị ngọt nhiều",
+                  "code": "301",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "302. Hậu vị chua",
+                  "code": "302",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "303. Không đọng lại mùi/vị",
+                  "code": "303",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "304. Vướng/bí cổ",
+                  "code": "304",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2297,32 +2153,32 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Uống còn lợn cợn trong miệng",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Độ đặc hơi loãng",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Hơi ngọt hơn so với ý của tôi",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "401. Loãng, chưa đủ sánh",
+                  "code": "401",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "402. Quá đặc/đặc tinh bột",
+                  "code": "402",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "403. Không mịn, cợn/có cặn",
+                  "code": "403",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2392,216 +2248,208 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Tôi cảm nhận được hạt óc chó trong hộp sữa",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Tôi cảm nhận được hạt đậu nành trong hộp sữa",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Tôi cảm nhận được hạt hạnh nhân trong hộp sữa",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Tôi cảm nhận được hạt mắc ca trong hộp sữa",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Tôi cảm nhận được hạt điều trong hộp sữa",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Tôi cảm nhận được hạt đậu xanh trong hộp sữa",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Tôi cảm nhận được hạt đậu đỏ trong hộp sữa",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. Tôi cảm nhận được hạt yến mạch trong hộp sữa",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "9. Tôi cảm nhận được hạt đậu đen trong hộp sữa",
-                  "code": "9",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "10. Tôi cảm nhận được hạt đậu phộng trong hộp sữa",
-                  "code": "10",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "11. Tôi cảm nhận được các loại đậu đỗ chung trong hộp sữa",
-                  "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "12. Tôi cảm nhận được bí đỏ trong hộp sữa",
-                  "code": "12",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "13. Tôi cảm nhận được hạt vừng mè trong hộp sữa",
-                  "code": "13",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "14. Tôi cảm nhận được hạt ngô bắp trong hộp sữa",
-                  "code": "14",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "15. Tôi cảm nhận được gạo rang trong hộp sữa",
-                  "code": "15",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "16. Tôi cảm nhận được hạt sen trong hộp sữa",
-                  "code": "16",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "17. Tôi cảm nhận được lúa mạch trong hộp sữa",
-                  "code": "17",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "18. Tôi cảm nhận được đậu Hà Lan trong hộp sữa",
-                  "code": "18",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "19. Tôi cảm nhận được cà rốt trong hộp sữa",
-                  "code": "19",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "20. Tôi cảm nhận được nhân dừa trong hộp sữa",
-                  "code": "20",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "21. Tôi cảm nhận được kỷ tử trong hộp sữa",
-                  "code": "21",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "22. Tôi cảm nhận được đậu trắng trong hộp sữa",
-                  "code": "22",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "23. Tôi cảm nhận được hạt dẻ trong hộp sữa",
-                  "code": "23",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "24. Tôi cảm nhận được hạt gạo lứt trong hộp sữa",
-                  "code": "24",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "25. Tôi cảm nhận được hạt hướng dương trong hộp sữa",
-                  "code": "25",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "26. Tôi cảm nhận được hạt ngũ cốc trong hộp sữa",
-                  "code": "26",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không có",
+                  "text": "999. Không có",
                   "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "101. Đậu nành/đậu tương",
+                  "code": "101",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "102. Đậu đen",
+                  "code": "102",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "103. Đậu xanh",
+                  "code": "103",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "104. Đậu đỏ",
+                  "code": "104",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "105. Đậu trắng",
+                  "code": "105",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "106. Đậu Hà Lan",
+                  "code": "106",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "107. Đậu (không nêu loại)",
+                  "code": "107",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "201. Óc chó",
+                  "code": "201",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "202. Hạnh nhân",
+                  "code": "202",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "203. Mắc ca",
+                  "code": "203",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "204. Hạt điều",
+                  "code": "204",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "205. Lạc/đậu phộng",
+                  "code": "205",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "206. Vừng/mè",
+                  "code": "206",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "207. Hạt sen",
+                  "code": "207",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "208. Hạt bí",
+                  "code": "208",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "209. Dừa",
+                  "code": "209",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "210. Nhiều loại hạt (chung)",
+                  "code": "210",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "301. Yến mạch",
+                  "code": "301",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "302. Ngô",
+                  "code": "302",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "303. Lúa mạch",
+                  "code": "303",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "304. Gạo rang/gạo lứt",
+                  "code": "304",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "401. Bí đỏ",
+                  "code": "401",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "402. Cà rốt",
+                  "code": "402",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "403. Kỷ tử",
+                  "code": "403",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "404. Vani",
+                  "code": "404",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
