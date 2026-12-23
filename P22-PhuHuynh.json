@@ -103,7 +103,7 @@
             {
               "id": "HD1",
               "type": "EMPTY",
-              "text": "Xin chào,\nChúng tôi đang thực hiện một nghiên cứu nhằm tìm hiểu suy nghĩ và kỳ vọng của học sinh đối với các trường Đại học tại Việt Nam.\nRất mong bạn dành khoảng 15–20 phút để tham gia khảo sát và chia sẻ ý kiến của mình.\nMọi thông tin bạn cung cấp sẽ được bảo mật và chỉ sử dụng cho mục đích nghiên cứu. Không có câu trả lời đúng hay sai; chúng tôi mong muốn ghi nhận ý kiến và quan điểm thực tế của bạn.\nXin chân thành cảm ơn sự hợp tác của Bạn!",
+              "text": "Xin chào Anh/Chị,\nChúng tôi đang thực hiện một nghiên cứu nhằm tìm hiểu suy nghĩ và kỳ vọng của phụ huynh đối với các trường Đại học tại Việt Nam.\nRất mong Anh/Chị dành khoảng 15–20 phút để tham gia khảo sát và chia sẻ ý kiến của mình.\nMọi thông tin Anh/Chị cung cấp sẽ được bảo mật và chỉ sử dụng cho mục đích nghiên cứu. Không có câu trả lời đúng hay sai; chúng tôi mong muốn ghi nhận ý kiến và quan điểm thực tế của Anh/Chị.\nXin chân thành cảm ơn sự hợp tác của Anh/Chị!",
               "note": "",
               "media": "",
               "record": false,
@@ -135,7 +135,7 @@
             {
               "id": "S1",
               "type": "SINGLE",
-              "text": "Hiện tại, bạn đang học tại tỉnh/thành phố nào? (tính theo đơn vị hành chính trước sát nhập ngày 1/7/2025)",
+              "text": "Anh/Chị đang sống tại tỉnh/thành phố nào? (tính theo đơn vị hành chính trước sát nhập ngày 1/7/2025)",
               "note": "",
               "media": "",
               "record": false,
@@ -265,7 +265,7 @@
             {
               "id": "S2",
               "type": "OPEN",
-              "text": "Vui lòng cho biết họ và tên của bạn",
+              "text": "Vui lòng cho biết họ và tên của anh/chị",
               "note": "",
               "media": "",
               "record": false,
@@ -296,7 +296,7 @@
             {
               "id": "S3",
               "type": "SINGLE",
-              "text": "Giới tính của bạn",
+              "text": "Giới tính của anh/chị",
               "note": "",
               "media": "",
               "record": false,
@@ -342,15 +342,15 @@
             {
               "id": "S4",
               "type": "NUMBER",
-              "text": "Vui lòng cho biết năm sinh của bạn?",
+              "text": "Vui lòng cho biết năm sinh của anh/chị?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [],
               "topics": [],
-              "min": "2008",
-              "max": "2010",
+              "min": "1940",
+              "max": "1991",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -374,43 +374,50 @@
             {
               "id": "S5",
               "type": "SINGLE",
-              "text": "Hiện tại bạn đang học lớp mấy?",
+              "text": "Vui lòng cho biết tình trạng hôn nhân của anh/chị?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Lớp 10",
+                  "text": "1. Độc thân",
                   "code": "1",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "2. Lớp 11",
+                  "text": "2. Đã kết hôn nhưng chưa có con",
                   "code": "2",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "3. Lớp 12",
+                  "text": "3. Đã kết hôn và có con",
                   "code": "3",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "97. Khác",
+                  "text": "4. Li hôn/ góa",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "97. Khác (ghi rõ)",
                   "code": "97",
                   "media": "",
                   "is_other": true,
                   "is_header": false
                 },
                 {
-                  "text": "99. Không đi học",
-                  "code": "99",
+                  "text": "98. Từ chối trả lời",
+                  "code": "98",
                   "media": "",
                   "is_other": false,
                   "is_header": false
@@ -434,7 +441,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(CurrentQuestion(),[1,2,97,99])",
+                    "condition": "Contains(CurrentQuestion(),[2,98])",
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
@@ -447,13 +454,42 @@
             },
             {
               "id": "S6",
-              "type": "OPEN",
-              "text": "Tên trường THPT bạn đang học là gì?",
+              "type": "SINGLE",
+              "text": "Hiện Anh/Chị có bao nhiêu người con?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
-              "answers": [],
+              "answers": [
+                {
+                  "text": "1. Không",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có 1 con",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có 2 con",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có 3 con trở lên",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
               "topics": [],
               "min": "",
               "max": "",
@@ -465,7 +501,223 @@
               "realcam": false,
               "options": {
                 "answer_random": false,
-                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[1])",
+                    "action": "Hard",
+                    "message": "ĐÓNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "S7",
+              "type": "MULTI",
+              "text": "(Các) Con của Anh/Chị hiện đang học lớp mấy?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Mẫu giáo",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Tiểu học",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. THCS",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. THPT-Lớp 10",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. THPT-Lớp 11",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. THPT-Lớp 12",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Đại học",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Đã đi làm",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "97. Khác (ghi rõ)",
+                  "code": "97",
+                  "media": "",
+                  "is_other": true,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "!Contains(CurrentQuestion(),[6])",
+                    "action": "Hard",
+                    "message": "ĐÓNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "P2",
+              "type": "SINGLE",
+              "text": "Các câu hỏi tiếp theo sẽ chỉ hỏi cho con đang học lớp 12.\nNếu anh/chị có từ 2 con trở lên đang học lớp 12, vui lòng NGHĨ VỀ 1 NGƯỜI CON VÀ TRẢ LỜI TẤT CẢ CÂU HỎI XOAY QUANH BẠN ĐÓ\nVui lòng chọn \"\"Đồng ý\"\" nếu anh/chị đã nắm rõ lưu ý trên",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Đồng ý",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không đồng ý",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[2])",
+                    "action": "Hard",
+                    "message": "ĐÓNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "S8",
+              "type": "SINGLE",
+              "text": "Giới tính của con Anh/Chị?",
+              "note": "Chỉ hỏi cho một người con học lớp 12 của Anh/Chị",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Nam",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Nữ",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
                 "search": false
               },
               "logic": {
@@ -478,9 +730,252 @@
               "form": {}
             },
             {
-              "id": "S7",
+              "id": "S9",
               "type": "SINGLE",
-              "text": "Trường THPT bạn đang theo học thuộc nhóm trường nào sau đây?",
+              "text": "Con Anh/Chị hiện đang học lớp 12 tại tỉnh/thành phố nào? (tính theo đơn vị hành chính trước sát nhập ngày 1/7/2025)",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. TP. Hồ Chí Minh",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Hà Nội",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Đà Nẵng",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Đồng Nai",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Đắk Lắk",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Bắc Ninh",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "97. Tỉnh/thành khác (ghi rõ)",
+                  "code": "97",
+                  "media": "",
+                  "is_other": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[97])",
+                    "action": "Hard",
+                    "message": "ĐÓNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "S10",
+              "type": "OPEN",
+              "text": "Tên trường THPT hiện tại của con Anh/Chị là gì?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Dưới 7.0",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. 7.0 - 7.5",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. 7.6 - 8.0",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. 8.1 - 8.5",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. 8.6 - 9.0",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. 9.1 - 9.5",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Trên 9.5",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Không muốn trả lời",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "T1",
+              "type": "SINGLE",
+              "text": "Vui lòng chọn phương án không phải một mùa trong năm?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Mùa Thu",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Cầu Vồng",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Mùa Hè",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Mùa Xuân",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Mùa Đông",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "S11",
+              "type": "SINGLE",
+              "text": "Trường THPT con đang theo học thuộc nhóm trường nào sau đây?",
               "note": "",
               "media": "",
               "record": false,
@@ -494,7 +989,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "2. Trường tư thục/ bán công",
+                  "text": "2. Trường tư thục",
                   "code": "2",
                   "media": "",
                   "is_other": false,
@@ -538,23 +1033,16 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": [
-                  {
-                    "condition": "Contains(CurrentQuestion(),[98])",
-                    "action": "Hard",
-                    "message": "ĐÓNG",
-                    "goto": ""
-                  }
-                ]
+                "rules": []
               },
               "conjoint": {},
               "number_grid": {},
               "form": {}
             },
             {
-              "id": "S8",
+              "id": "S12",
               "type": "SINGLE",
-              "text": "Vui lòng cho biết tổng mức học phí mỗi năm tại trường bạn đang theo học",
+              "text": "Vui lòng cho biết tổng mức học phí Anh/Chị đóng cho con tại trường trong một năm học là bao nhiêu?",
               "note": "",
               "media": "",
               "record": false,
@@ -582,7 +1070,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "98. Không biết/ Không nhớ",
+                  "text": "98. Không nhớ",
                   "code": "98",
                   "media": "",
                   "is_other": false,
@@ -603,7 +1091,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "",
+                "on_enter": "if(!Contains(S11,[4])){QuestionHide()}",
                 "on_next": "",
                 "rules": [
                   {
@@ -619,9 +1107,9 @@
               "form": {}
             },
             {
-              "id": "S9a",
+              "id": "S13a",
               "type": "MULTI",
-              "text": "Dự định của bạn sau khi tốt nghiệp THPT là gì? \nCó thể chọn nhiều đáp án",
+              "text": "Dự định của Anh/Chị cho con sau khi tốt nghiệp THPT là gì?\nCó thể chọn nhiều đáp án",
               "note": "",
               "media": "",
               "record": false,
@@ -706,9 +1194,9 @@
               "form": {}
             },
             {
-              "id": "S9b",
+              "id": "S13b",
               "type": "SINGLE",
-              "text": "Trong đó, đâu là dự định bạn ưu tiên nhất?",
+              "text": "Trong đó, đâu là dự định Anh/Chị ưu tiên nhất?",
               "note": "",
               "media": "",
               "record": false,
@@ -764,169 +1252,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(GetAnswerCount(S9a)<=1){QuestionHide()};\nFilterAnswerByAnswer(S9b,S9a);",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "S10",
-              "type": "SINGLE",
-              "text": "Điểm trung bình học tập (GPA) lớp 10 & lớp 11 của bạn ước tính nằm ở mức nào?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Dưới 7.0",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. 7.0 - 7.5",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. 7.6 - 8.0",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. 8.1 - 8.5",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. 8.6 - 9.0",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. 9.1 - 9.5",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Trên 9.5",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Không muốn trả lời",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": [
-                  {
-                    "condition": "Contains(CurrentQuestion(),[98])",
-                    "action": "Hard",
-                    "message": "ĐÓNG",
-                    "goto": ""
-                  }
-                ]
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "T1",
-              "type": "SINGLE",
-              "text": "Vui lòng chọn phương án không phải một mùa trong năm?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Mùa Thu",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Cầu Vồng",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Mùa Hè",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Mùa Xuân",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Mùa Đông",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": true,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
+                "on_enter": "if(GetAnswerCount(S13a)<=1){QuestionHide()};\nFilterAnswerByAnswer(S13b,S13a);",
                 "on_next": "",
                 "rules": []
               },
@@ -937,99 +1263,7 @@
             {
               "id": "Q101",
               "type": "SINGLE",
-              "text": "Mô tả nào sau đây phù hợp nhất với thành tích học tập hiện tại của bạn?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Tôi học đều tất cả các môn",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Tôi học tương đối giỏi một số môn, các môn còn lại ở mức khá/ trung bình",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Tôi học rất giỏi một số môn, các môn còn lại ở mức khá/ trung bình",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Khác (ghi rõ)",
-                  "code": "98",
-                  "media": "",
-                  "is_other": true,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q102",
-              "type": "OPEN",
-              "text": "Bạn học tương đối giỏi/ rất giỏi những môn nào?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(!Contains(Q101,[2,3])){QuestionHide()};",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q103",
-              "type": "SINGLE",
-              "text": "Hiện tại, bạn đang ở giai đoạn nào trong việc chọn ngành/trường Đại học?",
+              "text": "Hiện nay, con anh/ chị đang ở trong giai đoạn nào của quá trình lựa chọn ngành/trường Đại học?",
               "note": "",
               "media": "",
               "record": false,
@@ -1069,69 +1303,9 @@
                   "media": "",
                   "is_other": false,
                   "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q104",
-              "type": "SINGLE",
-              "text": "Bạn bắt đầu tìm hiểu về việc chọn trường Đại học từ khi nào?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Trước lớp 10",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
                 },
                 {
-                  "text": "2. Khi học lớp 10",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Khi học lớp 11",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Khi học lớp 12",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Chưa bắt đầu tìm hiểu",
+                  "text": "98. Không biết",
                   "code": "98",
                   "media": "",
                   "is_other": false,
@@ -1161,9 +1335,254 @@
               "form": {}
             },
             {
+              "id": "Q102",
+              "type": "SINGLE",
+              "text": "Nhận định nào dưới đây mô tả đúng vai trò của anh/chị trong việc quyết định chọn trường Đại học cho con?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Tôi quyết định hoàn toàn",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Tôi quyết định chủ yếu, con có tham gia ý kiến",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Tôi và con cùng nhau quyết định",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Con quyết định chủ yếu, tôi tham gia góp ý và tư vấn",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Con quyết định hoàn toàn và chỉ chia sẻ thông tin với tôi",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Con quyết định hoàn toàn, tôi không quan tâm",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "if(!Contains(Q101,[2,3])){QuestionHide()};",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q103",
+              "type": "SINGLE",
+              "text": "Anh/Chị cùng con bắt đầu tìm hiểu về việc chọn trường Đại học từ khi nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Trước khi con học lớp 10",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Khi con học lớp 10",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Khi con học lớp 11",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Khi con học lớp 12",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Chưa bắt đầu tìm hiểu",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "if(!Contains(Q102,[1,2,3,4,5])){QuestionHide()}",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q104",
+              "type": "MULTI",
+              "text": "Anh/Chị tham gia vào các hoạt động nào trong quá trình lựa chọn trường Đại học của con?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Tìm kiếm, tổng hợp thông tin về các trường / ngành",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. So sánh các trường với nhau (về ngành học, học phí,...)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Tư vấn, định hướng ngành nghề cho con",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Trao đổi với giáo viên của con",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Cùng con tham quan trường, dự ngày hội tư vấn",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Hỗ trợ làm hồ sơ, đăng ký nguyện vọng",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Hỏi thăm người quen đã có kinh nghiệm",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Tìm dịch vụ tư vấn bên ngoài",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "97. Khác (ghi rõ)",
+                  "code": "97",
+                  "media": "",
+                  "is_other": true,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "if(!Contains(Q103,[1,2,3,4])){QuestionHide()}",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
               "id": "Q105",
               "type": "SINGLE",
-              "text": "Nếu học Đại học tại Việt Nam, bạn dự định học Đại học ở tỉnh/thành phố nào?",
+              "text": "Anh/Chị dự định cho con học Đại học ở tỉnh/thành phố nào?",
               "note": "",
               "media": "",
               "record": false,
@@ -1210,6 +1629,13 @@
                   "media": "",
                   "is_other": false,
                   "is_header": false
+                },
+                {
+                  "text": "99. Không biết",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
                 }
               ],
               "topics": [],
@@ -1237,7 +1663,7 @@
             {
               "id": "HD2",
               "type": "EMPTY",
-              "text": "Các câu hỏi tiếp theo sẽ chỉ hỏi về Đại học tại Việt Nam. Vui lòng cho biết suy nghĩ, mong đợi của bạn đối với Đại học tại Việt Nam",
+              "text": "Các câu hỏi tiếp theo sẽ chỉ hỏi về Đại học tại Việt Nam. Vui lòng cho biết suy nghĩ, mong đợi của Anh/Chị đối với Đại học tại Việt Nam",
               "note": "",
               "media": "",
               "record": false,
@@ -1268,7 +1694,7 @@
             {
               "id": "Q201a",
               "type": "MULTI",
-              "text": "Hiện tại, bạn dự định lựa chọn những nhóm ngành nào ở bậc Đại học?",
+              "text": "Hiện tại, con Anh/Chị dự định lựa chọn những nhóm ngành nào ở bậc Đại học?",
               "note": "",
               "media": "",
               "record": false,
@@ -1389,6 +1815,14 @@
                 {
                   "text": "98. Chưa xác định",
                   "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không biết",
+                  "code": "99",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": true,
@@ -1549,99 +1983,102 @@
             },
             {
               "id": "Q202",
-              "type": "MULTI",
-              "text": "Lý do chính khiến bạn chọn nhóm ngành này?\nChọn tối đa 3 lý do",
+              "type": "SINGLE",
+              "text": "Anh/Chị mong muốn cho con học ngành/nhóm ngành nào nhất?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Phù hợp sở thích, đam mê",
+                  "text": "1. Kinh doanh/Quản trị/Kinh tế",
                   "code": "1",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "2. Phù hợp năng lực, học lực và tổ hợp môn",
+                  "text": "2. Tài chính/Ngân hàng/Kế toán",
                   "code": "2",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "3. Cơ hội có việc làm cao",
+                  "text": "3. Marketing/Truyền thông/ Báo chí/ Quan hệ công chúng",
                   "code": "3",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "4. Cơ hội có thu nhập tốt",
+                  "text": "4. Khoa học xã hội và nhân văn (Tâm lý, xã hội học,...)",
                   "code": "4",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "5. Ngành đang là xu hướng, có triển vọng phát triển",
+                  "text": "5. Thiết kế/Nghệ thuật/Sáng tạo",
                   "code": "5",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "6. Dễ tìm được công việc ổn định",
+                  "text": "6. Du lịch/Nhà hàng/Khách sạn",
                   "code": "6",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "7. Theo định hướng, truyền thống gia đình",
+                  "text": "7. Ngôn ngữ",
                   "code": "7",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "8. Theo lời khuyên của người quen, thầy cô",
+                  "text": "8. Công nghệ thông tin/Khoa học máy tính/ Trí tuệ nhân tạo",
                   "code": "8",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "9. Điểm chuẩn phù hợp khả năng trúng tuyển",
+                  "text": "9. Kỹ thuật (cơ khí, điện - điện tử, xây dựng, ô tô, hóa học...)",
                   "code": "9",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "10. Học phí hợp lý",
+                  "text": "10. Y dược/Sức khỏe",
                   "code": "10",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "11. Có nhiều cơ hội du học, làm việc ở nước ngoài",
+                  "text": "11. Luật",
                   "code": "11",
                   "media": "",
                   "is_other": false,
-                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. Giáo dục/Sư phạm",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. Nông nghiệp/ Thú y",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
                   "is_header": false
                 },
                 {
@@ -1649,93 +2086,19 @@
                   "code": "97",
                   "media": "",
                   "is_other": true,
-                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Chưa xác định",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
                   "is_header": false
                 }
               ],
               "topics": [],
               "min": "1",
               "max": "3",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(Contains(Q201a,[98])){QuestionHide()};",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q203a",
-              "type": "MULTI",
-              "text": "Bạn dự định theo học trường Đại học thuộc nhóm trường nào sau đây?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. <b>Trường Đại học công lập, chương trình đào tạo chuẩn (đại trà/chất lượng cao):</b> Trường Đại học do Nhà nước thành lập, hoạt động theo quy định về giáo dục Đại học tại Việt Nam. Chương trình đào tạo theo hệ thống đào tạo của trường, bao gồm chương trình đại trà hoặc chương trình chất lượng cao, có thể giảng dạy bằng tiếng Việt hoặc tiếng Anh bán phần.",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. <b>Trường Đại học công lập, chương trình liên kết quốc tế:</b> Trường Đại học công lập tại Việt Nam có chương trình hợp tác đào tạo với một hoặc nhiều trường Đại học nước ngoài. Sinh viên có thể học toàn bộ tại Việt Nam hoặc luân chuyển giữa Việt Nam và nước ngoài, tùy chương trình; bằng cấp có thể do trường đối tác cấp hoặc cấp song bằng.",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. <b>Trường Đại học tư thục, chương trình đào tạo chuẩn (đại trà/chất lượng cao):</b> Trường Đại học do tổ chức hoặc cá nhân ngoài Nhà nước đầu tư, thành lập và hoạt động theo quy định về giáo dục Đại học tại Việt Nam. Chương trình đào tạo theo hệ thống của trường, bao gồm chương trình đại trà hoặc chương trình chất lượng cao.",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. <b>Trường Đại học tư thục, chương trình liên kết quốc tế:</b> Trường Đại học tư thục tại Việt Nam hợp tác với một hoặc nhiều trường Đại học nước ngoài để triển khai chương trình đào tạo liên kết. Sinh viên có thể học tại Việt Nam hoặc luân chuyển giữa hai quốc gia và nhận bằng của trường đối tác hoặc bằng kép.",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. <b>Trường Đại học quốc tế:</b> Trường Đại học hoạt động theo mô hình giáo dục quốc tế, có chương trình đào tạo được xây dựng theo tiêu chuẩn hoặc định hướng giáo dục quốc tế, thường sử dụng tiếng Anh hoặc ngoại ngữ khác làm ngôn ngữ giảng dạy chính. Có thể cấp bằng theo hệ thống giáo dục nước ngoài hoặc bằng cấp được công nhận theo quy định hiện hành.",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Chưa xác định / Chưa có định hướng cụ thể",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": true,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -1756,9 +2119,9 @@
               "form": {}
             },
             {
-              "id": "Q203b",
+              "id": "Q203",
               "type": "SINGLE",
-              "text": "Trong đó, đâu là nhóm trường bạn ưu tiên nhất?",
+              "text": "Trường Đại học Anh/Chị mong muốn con theo học thuộc loại hình nào dưới đây?",
               "note": "",
               "media": "",
               "record": false,
@@ -1798,6 +2161,13 @@
                   "media": "",
                   "is_other": false,
                   "is_header": false
+                },
+                {
+                  "text": "98. Chưa xác định / Chưa có định hướng cụ thể",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
                 }
               ],
               "topics": [],
@@ -1814,7 +2184,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(GetAnswerCount(Q203a)<=1){QuestionHide()};\nFilterAnswerByAnswer(Q203b,Q203a);",
+                "on_enter": "",
                 "on_next": "",
                 "rules": []
               },
@@ -1825,7 +2195,7 @@
             {
               "id": "Q204",
               "type": "SINGLE",
-              "text": "Bạn dự định học trường có mức học phí bao nhiêu một năm?",
+              "text": "Mức học phí mỗi năm mà anh/chị có thể chi trả cho con học Đại học là bao nhiêu?",
               "note": "",
               "media": "",
               "record": false,
@@ -1909,122 +2279,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(!Contains(Q203a,[1,2,3,4,5])){QuestionHide()};",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q205",
-              "type": "OPEN_GRID",
-              "text": "Bạn đã hoặc đang cân nhắc những trường Đại học nào?\nLiệt kê tối đa 5 trường",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Dưới 50 triệu đồng",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Từ 50 đến dưới 100 triệu đồng",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Từ 100 đến dưới 150 triệu đồng",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Từ 150 đến dưới 300 triệu đồng",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Từ 300 đến dưới 500 triệu đồng",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Từ 500 đến dưới 700 triệu đồng",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Từ 700 đến dưới 1 tỷ đồng",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. Trên 1 tỷ đồng",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Chưa biết",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [
-                {
-                  "text": "Trường 1",
-                  "code": "1"
-                },
-                {
-                  "text": "Trường 2",
-                  "code": "2"
-                },
-                {
-                  "text": "Trường 3",
-                  "code": "3"
-                },
-                {
-                  "text": "Trường 4",
-                  "code": "4"
-                },
-                {
-                  "text": "Trường 5",
-                  "code": "5"
-                }
-              ],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": true,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "topic_random": false
-              },
-              "logic": {
-                "on_enter": "if(!Contains(Q203a,[1,2,3,4,5])){QuestionHide()};",
+                "on_enter": "",
                 "on_next": "",
                 "rules": []
               },
@@ -2034,563 +2289,8 @@
             },
             {
               "id": "Q301",
-              "type": "SINGLE",
-              "text": "Nhận định nào dưới đây mô tả đúng nhất về bạn?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Tôi chưa xác định được công việc mình muốn làm trong tương lai.",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Tôi đã xác định được lĩnh vực mình quan tâm, nhưng vẫn đang cân nhắc hoặc chưa rõ về công việc cụ thể trong tương lai.",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Tôi đã xác định rõ định hướng nghề nghiệp mình muốn theo đuổi trong tương lai.",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q302",
               "type": "MULTI",
-              "text": "Đối với bạn, Đại học có vai trò gì?\nChọn tối đa 3 đáp án",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Là nơi cung cấp kiến thức chuyên sâu về ngành học",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Là môi trường để tôi học và rèn luyện kỹ năng mềm",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Là môi trường giúp tôi mở rộng mối quan hệ",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Là nơi cho tôi cơ hội được kết nối với các doanh nghiệp",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Là tấm bằng cần có để dễ xin việc và có công việc ổn định",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Là nơi giúp tôi khám phá bản thân, tìm ra điều mình thực sự yêu thích",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Là giai đoạn để tôi trải nghiệm cuộc sống sinh viên",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. Là cơ hội để tôi đi du học, trao đổi nước ngoài",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "9. Là nơi giúp tôi theo đuổi nghiên cứu, học lên bậc cao hơn",
-                  "code": "9",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "10. Là điều gia đình kỳ vọng và tôi muốn đáp ứng kỳ vọng đó",
-                  "code": "10",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "11. Là điều hầu hết bạn bè của tôi đều chọn nên tôi cũng chọn",
-                  "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Không biết",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": true,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "3",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q303",
-              "type": "SINGLE",
-              "text": "Bậc học cao nhất bạn mong muốn đạt được trong tương lai là gì?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Đại học (Cử nhân)",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Thạc sĩ",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Tiến sĩ",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Chưa xác định",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q304",
-              "type": "SINGLE",
-              "text": "Lý do CHÍNH khiến bạn mong muốn tiếp tục học lên sau đại học là gì?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Để có nhiều cơ hội phát triển và thăng tiến trong sự nghiệp (ví dụ: tăng cơ hội làm việc tại các doanh nghiệp/tập đoàn, mở rộng cơ hội nghề nghiệp).",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Để trở thành chuyên gia có kiến thức và năng lực chuyên môn sâu trong lĩnh vực mình theo đuổi.",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Để theo đuổi nghiên cứu và học thuật (ví dụ: trở thành nhà nghiên cứu, giảng viên,...).",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Để đáp ứng kỳ vọng của bố mẹ, gia đình.",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(!Contains(Q303,[2,3])){QuestionHide()};",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q305",
-              "type": "SINGLE",
-              "text": "Trong khoảng 3-5 năm sau khi tốt nghiệp đại học, hình ảnh nào dưới đây gần với mong muốn của bạn nhất?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Có một công việc ổn định với thu nhập đủ để lo cho bản thân và gia đình",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Có thu nhập đủ để nuôi sống bản thân, bản thân tự do và được làm điều mình thích",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Có chuyên môn sâu trong lĩnh vực mình theo đuổi",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Đảm nhiệm các vị trí quản lý/ lãnh đạo tại các tập đoàn lớn",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Khởi nghiệp và xây dựng doanh nghiệp hoặc tổ chức của riêng mình",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Trở thành nghiên cứu sinh, giảng viên hoặc tiếp tục học lên các bậc học cao hơn",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Chưa xác định",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q401",
-              "type": "SINGLE",
-              "text": "Mô tả nào sau đây sẽ phù hợp nhất với cách chọn trường của bạn?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Chọn ngành trước, chọn trường sau",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Chọn trường trước, chọn ngành sau",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q402",
-              "type": "MULTI",
-              "text": "Bạn đã thực hiện những hoạt động nào dưới đây khi tìm hiểu và lựa chọn trường Đại học?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Tìm hiểu thông tin về các trường / ngành trên mạng",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Làm bài trắc nghiệm, đánh giá hướng nghiệp (tính cách, năng lực)",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Tham dự ngày hội tư vấn tuyển sinh, hướng nghiệp",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Tham gia ngày hội mở (open day) do các trường Đại học tổ chức",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Trao đổi với giáo viên, cán bộ tư vấn ở trường THPT",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Trao đổi, nhắn tin với sinh viên / cựu sinh viên quen biết",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. So sánh học phí, điểm chuẩn, cơ hội việc làm giữa các trường",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. Đăng ký thi đánh giá năng lực / chứng chỉ quốc tế",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Chưa thực hiện bất kì hoạt động nào",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": true,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q403",
-              "type": "MULTI",
-              "text": "Khi tìm hiểu về trường Đại học, bạn thường tham khảo những nguồn thông tin nào?\nVui lòng chọn tối đa 3 nguồn thông tin quan trọng nhất với bạn",
+              "text": "Trong quá trình tìm hiểu trường Đại học, Anh/Chị tham khảo những nguồn thông tin nào?\nVui lòng chọn tối đa 3 nguồn thông tin quan trọng nhất với Anh/Chị",
               "note": "",
               "media": "",
               "record": false,
@@ -2661,7 +2361,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "9. Bố mẹ/người thân",
+                  "text": "9. Người thân/ hàng xóm có con đang học Đại học",
                   "code": "9",
                   "media": "",
                   "is_other": false,
@@ -2669,7 +2369,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "10. Bạn bè/anh chị đang học Đại học",
+                  "text": "10. Trung tâm tư vấn hướng nghiệp",
                   "code": "10",
                   "media": "",
                   "is_other": false,
@@ -2677,16 +2377,8 @@
                   "is_header": false
                 },
                 {
-                  "text": "11. Trung tâm tư vấn hướng nghiệp",
+                  "text": "11. Ngày hội tư vấn tuyển sinh/Open Day",
                   "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "12. Ngày hội tư vấn tuyển sinh/Open Day",
-                  "code": "12",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2724,349 +2416,9 @@
               "form": {}
             },
             {
-              "id": "Q404",
+              "id": "Q302a",
               "type": "MULTI",
-              "text": "Bạn đã hỏi AI những nội dung nào khi chọn trường, chọn ngành?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Gợi ý ngành phù hợp với tính cách, năng lực",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. So sánh các trường với nhau",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Học phí, học bổng của trường bạn quan tâm",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Điểm chuẩn, phương thức xét tuyển của trường bạn quan tâm",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Chương trình giảng dạy của trường bạn quan tâm",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Điểm mạnh & hạn chế của các trường",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "7. Cơ hội việc làm, mức lương của ngành",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "8. Triển vọng của ngành trong tương lai",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(!Contains(Q403,[5])){QuestionHide()};",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q405",
-              "type": "MULTI",
-              "text": "Những ai có ảnh hưởng đến suy nghĩ hoặc quyết định chọn trường Đại học của bạn? Chọn tối đa 3 người có ảnh hưởng nhất",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Bố mẹ",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Anh/chị/em trong gia đình",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Bạn bè",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Sinh viên/ cựu sinh viên",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Giáo viên/cố vấn học tập",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Chuyên gia tư vấn hướng nghiệp",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q406",
-              "type": "SINGLE",
-              "text": "Nhận định nào dưới đây mô tả đúng vai trò của bố mẹ trong việc quyết định chọn trường Đại học của bạn?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Bố mẹ quyết định hoàn toàn",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Bố mẹ quyết định chủ yếu, tôi có tham gia ý kiến",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Cùng nhau quyết định",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Tôi quyết định chủ yếu, bố mẹ tham gia góp ý và tư vấn",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Tôi quyết định hoàn toàn và có chia sẻ thông tin cho bố mẹ",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Tôi quyết định hoàn toàn, bố mẹ không quan tâm",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": [
-                  {
-                    "condition": "(Contains(Q405,[1])&&Contains(Q406,[5,6]))||((!Contains(Q405,[1]))&&Contains(Q406,[1,2]))",
-                    "action": "Hard",
-                    "message": "SAI LOGIC",
-                    "goto": ""
-                  }
-                ]
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "T2",
-              "type": "SINGLE",
-              "text": "Vui lòng chọn một loại hoa trong các lựa chọn dưới đây?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Đại dương",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Bàn",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Màu xanh",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Hoa hồng",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Thỏ",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": true,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q407a",
-              "type": "MULTI",
-              "text": "Khi chọn trường Đại học, đâu là những tiêu chí quan trọng mà bạn quan tâm (giả sử trường đã có ngành học bạn muốn theo học)?",
+              "text": "Khi cân nhắc lựa chọn trường Đại học cho con, những tiêu chí nào dưới đây quan trọng đối với Anh/Chị?",
               "note": "",
               "media": "",
               "record": false,
@@ -3211,7 +2563,7 @@
               ],
               "topics": [],
               "min": "1",
-              "max": "999",
+              "max": "99",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -3232,9 +2584,9 @@
               "form": {}
             },
             {
-              "id": "Q407b",
+              "id": "Q302b",
               "type": "MULTI",
-              "text": "Trong đó, đâu là 3 tiêu chí quan trọng nhất với bạn?",
+              "text": "Trong đó, đâu là 3 tiêu chí quan trọng nhất đối với Anh/Chị?",
               "note": "",
               "media": "",
               "record": false,
@@ -3391,7 +2743,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(GetAnswerCount(Q407a)<=3){QuestionHide()};\nFilterAnswerByAnswer(Q407b,Q407a);",
+                "on_enter": "if(GetAnswerCount(Q302a)<=3){QuestionHide()};\nFilterAnswerByAnswer(Q302b,Q302a);",
                 "on_next": "",
                 "rules": []
               },
@@ -3400,9 +2752,137 @@
               "form": {}
             },
             {
-              "id": "Q501a",
+              "id": "Q303",
               "type": "MULTI",
-              "text": "Bạn lo ngại những điều gì khi chuẩn bị bước vào môi trường Đại học?",
+              "text": "Theo nhận định của anh/chị, Đại học có vai trò gì đối với con?\nChọn tối đa 3 đáp án",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Là nơi giúp con trang bị kiến thức chuyên sâu về ngành học",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Là môi trường giúp con phát triển và rèn luyện các kỹ năng mềm",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Là môi trường giúp con mở rộng mối quan hệ",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Là nơi giúp con kết nối với doanh nghiệp và tiếp cận các cơ hội nghề nghiệp",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Là nền tảng giúp con có được việc làm ổn định sau khi tốt nghiệp",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Là cơ hội để con khám phá bản thân, tìm ra sở thích và định hướng phù hợp",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Là giai đoạn giúp con trải nghiệm cuộc sống sinh viên và trưởng thành hơn",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Là cơ hội để con tham gia các chương trình trao đổi và du học nước ngoài",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Là nền tảng giúp con theo đuổi nghiên cứu và học lên bậc cao hơn",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Là cách để con đáp ứng kỳ vọng của gia đình về học vấn và tương lai",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "97. Khác (ghi rõ)",
+                  "code": "97",
+                  "media": "",
+                  "is_other": true,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Không biết",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "3",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q401a",
+              "type": "MULTI",
+              "text": "Anh/Chị có những lo ngại nào khi con chuẩn bị bước vào môi trường Đại học?",
               "note": "",
               "media": "",
               "record": false,
@@ -3528,9 +3008,9 @@
               "form": {}
             },
             {
-              "id": "Q501b",
+              "id": "Q401b",
               "type": "MULTI",
-              "text": "Đâu là 3 điều khiến bạn lo lắng nhất?",
+              "text": "Đâu là 3 điều khiến anh/chị lo lắng nhất?",
               "note": "",
               "media": "",
               "record": false,
@@ -3639,7 +3119,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(GetAnswerCount(Q501a)<=3){QuestionHide()};\nFilterAnswerByAnswer(Q501b,Q501a);",
+                "on_enter": "if(GetAnswerCount(Q401a)<=3){QuestionHide()};\nFilterAnswerByAnswer(Q401b,Q401a);",
                 "on_next": "",
                 "rules": []
               },
@@ -3648,9 +3128,9 @@
               "form": {}
             },
             {
-              "id": "Q502",
+              "id": "Q402",
               "type": "MULTI",
-              "text": "Bạn mong muốn nhận được những hình thức hỗ trợ nào từ trường Đại học trong giai đoạn chuyển tiếp và năm học đầu tiên?\nChọn tối đa 3 hình thức bạn mong muốn nhất",
+              "text": "Anh/Chị mong muốn con nhận được những hình thức hỗ trợ nào từ trường Đại học trong giai đoạn chuyển tiếp và năm học đầu tiên?",
               "note": "",
               "media": "",
               "record": false,
@@ -3739,7 +3219,7 @@
               ],
               "topics": [],
               "min": "1",
-              "max": "3",
+              "max": "999",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -3760,9 +3240,76 @@
               "form": {}
             },
             {
-              "id": "Q601a",
+              "id": "T2",
+              "type": "SINGLE",
+              "text": "Vui lòng chọn một loại hoa trong các lựa chọn dưới đây?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "Đại dương",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Bàn",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Màu xanh",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Hoa hồng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Thỏ",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": true,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q501a",
               "type": "MULTI",
-              "text": "Bạn kỳ vọng trường Đại học sẽ trang bị cho mình những kiến thức/kỹ năng nào?",
+              "text": "Theo Anh/Chị, trường Đại học nên trang bị cho sinh viên những kiến thức/kỹ năng nào?",
               "note": "",
               "media": "",
               "record": false,
@@ -3904,9 +3451,9 @@
               "form": {}
             },
             {
-              "id": "Q601b",
+              "id": "Q501b",
               "type": "MULTI",
-              "text": "Trong các kiến thức/kỹ năng trên, đâu là 3 nội dung bạn kỳ vọng nhất ở trường Đại học?",
+              "text": "Trong đó, đâu là 3 nội dung quan trọng nhất Anh/Chị kỳ vọng con sẽ học được khi học Đại học?",
               "note": "",
               "media": "",
               "record": false,
@@ -4039,7 +3586,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(GetAnswerCount(Q601a)<=3){QuestionHide()};\nFilterAnswerByAnswer(Q601b,Q601a);",
+                "on_enter": "if(GetAnswerCount(Q501a)<=3){QuestionHide()};\nFilterAnswerByAnswer(Q501b,Q501a);",
                 "on_next": "",
                 "rules": []
               },
@@ -4048,97 +3595,9 @@
               "form": {}
             },
             {
-              "id": "Q602",
+              "id": "Q502",
               "type": "MULTI",
-              "text": "Bạn kỳ vọng trường Đại học sẽ tích hợp AI vào chương trình học như thế nào?\nChọn tối đa 3 đáp án",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Dạy kỹ năng sử dụng và cách ứng dụng AI trong ngành học",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Hướng dẫn dùng AI trong học tập, làm bài",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Có quy định rõ ràng về việc dùng AI trong thi cử",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Cập nhật chương trình đào tạo theo sự thay đổi do AI",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Có giảng viên, trợ lý ảo AI hỗ trợ học tập",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "98. Không kỳ vọng cụ thể",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": true,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "3",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q603",
-              "type": "MULTI",
-              "text": "Bạn kỳ vọng sẽ đạt được điều gì sau khi tốt nghiệp Đại học?\nChọn tối đa 3 đáp án",
+              "text": "Anh/Chị mong muốn con sẽ đạt được điều gì sau khi tốt nghiệp Đại học?\nChọn tối đa 3 đáp án",
               "note": "",
               "media": "",
               "record": false,
@@ -4248,9 +3707,90 @@
               "form": {}
             },
             {
+              "id": "Q503",
+              "type": "SINGLE",
+              "text": "Trong khoảng 3-5 năm sau khi con tốt nghiệp đại học, hình ảnh nào dưới đây của con gần với mong muốn của Anh/Chị nhất?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Có một công việc ổn định với thu nhập đủ để lo cho bản thân và gia đình",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thu nhập đủ để nuôi sống bản thân, bản thân tự do và được làm điều mình thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có chuyên môn sâu trong lĩnh vực mình theo đuổi",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Đảm nhiệm các vị trí quản lý/ lãnh đạo tại các tập đoàn lớn",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Khởi nghiệp và xây dựng doanh nghiệp hoặc tổ chức của riêng mình",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Trở thành nghiên cứu sinh, giảng viên hoặc tiếp tục học lên các bậc học cao hơn",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Chưa xác định",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
               "id": "HD3",
               "type": "EMPTY",
-              "text": "Các câu hỏi dưới đây nhằm mục đích phân loại nhóm học sinh tham gia khảo sát, vui lòng chia sẻ đúng thông tin bối cảnh gia đình bạn",
+              "text": "Các câu hỏi dưới đây nhằm mục đích phân loại nhóm phụ huynh tham gia khảo sát, vui lòng chia sẻ đúng thông tin bối cảnh gia đình anh/chị",
               "note": "",
               "media": "",
               "record": false,
@@ -4279,89 +3819,9 @@
               "form": {}
             },
             {
-              "id": "S13",
-              "type": "MULTI",
-              "text": "Bạn đang sống cùng với những ai?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "1. Bố",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "2. Mẹ",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "3. Anh/chị ruột (Có thể đang đi học/ đi làm xa nhà)",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "4. Em ruột",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "5. Ông/ bà",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
               "id": "S14",
               "type": "SINGLE",
-              "text": "Vui lòng cho biết thu nhập trung bình hàng tháng của hộ gia đình bạn?",
+              "text": "Vui lòng cho biết thu nhập trung bình hàng tháng của hộ gia đình anh/chị?",
               "note": "",
               "media": "",
               "record": false,
@@ -4470,94 +3930,66 @@
             {
               "id": "S15",
               "type": "SINGLE",
-              "text": "Vui lòng cho biết nghề nghiệp của bố bạn?",
+              "text": "Vui lòng cho biết trình độ học vấn cao nhất của Anh/Chị?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Nhân viên / Chuyên viên văn phòng/ Giao dịch viên (trong Ngân hàng)",
+                  "text": "1. Không đi học",
                   "code": "1",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "2. Nhân viên kinh doanh / Bán hàng",
+                  "text": "2. Chưa học xong tiểu học",
                   "code": "2",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "3. Quản lý (Trưởng nhóm / Trưởng phòng / Giám đốc)",
+                  "text": "3. Tốt nghiệp tiểu học",
                   "code": "3",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "4. Chủ doanh nghiệp / Chủ cơ sở kinh doanh",
+                  "text": "4. Tốt nghiệp THCS",
                   "code": "4",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "5. Chuyên gia (Bác sĩ, Kỹ sư, Luật sư, Giáo viên, Giảng viên, Kiến trúc sư....)",
+                  "text": "5. Tốt nghiệp THPT",
                   "code": "5",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "6. Công chức / Viên chức / Quân đội / Công an",
+                  "text": "6. Tốt nghiệp trung cấp/ cao đẳng/ đại học",
                   "code": "6",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "7. Lao động tự do / Freelancer",
+                  "text": "7. Sau đại học (Thạc sĩ/ Tiến sĩ)",
                   "code": "7",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "8. Công nhân / Lao động phổ thông",
-                  "code": "8",
+                  "text": "98. Không trả lời/ Từ chối",
+                  "code": "98",
                   "media": "",
                   "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "9. Nông dân",
-                  "code": "9",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "10. Nội trợ/ Không đi làm",
-                  "code": "10",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "11. Nghỉ hưu",
-                  "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "97. Khác (ghi rõ)",
-                  "code": "97",
-                  "media": "",
-                  "is_other": true,
                   "is_header": false
                 }
               ],
@@ -4575,7 +4007,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(!Contains(S13,[1])){QuestionHide()};",
+                "on_enter": "",
                 "on_next": "",
                 "rules": []
               },
@@ -4586,7 +4018,7 @@
             {
               "id": "S16",
               "type": "SINGLE",
-              "text": "Vui lòng cho biết nghề nghiệp của mẹ bạn?",
+              "text": "Vui lòng cho biết nghề nghiệp hiện tại của Anh/Chị?",
               "note": "",
               "media": "",
               "record": false,
@@ -4691,7 +4123,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(!Contains(S13,[2])){QuestionHide()};",
+                "on_enter": "",
                 "on_next": "",
                 "rules": []
               },
@@ -4702,7 +4134,7 @@
             {
               "id": "End",
               "type": "EMPTY",
-              "text": "Cảm ơn bạn đã tham gia khảo sát!",
+              "text": "Cảm ơn Anh/Chị đã tham gia khảo sát!",
               "note": "",
               "media": "",
               "record": false,
