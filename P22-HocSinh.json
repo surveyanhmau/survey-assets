@@ -603,7 +603,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "",
+                "on_enter": "if(!Contains(S7,[4])){QuestionHide()}",
                 "on_next": "",
                 "rules": [
                   {
