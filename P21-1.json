@@ -1539,15 +1539,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "101. Thơm mùi hạt/đậu/ngũ cốc",
+                  "text": "101. Mùi đậu nành vừa phải/dễ chịu",
                   "code": "101",
                   "media": "",
                   "is_other": false,
@@ -1555,7 +1547,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "102. Thơm mùi rang/sấy",
+                  "text": "102. Mùi đậu xanh vừa phải/dễ chịu",
                   "code": "102",
                   "media": "",
                   "is_other": false,
@@ -1563,7 +1555,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "103. Thơm mùi sữa",
+                  "text": "103. Mùi đậu đỏ vừa phải/dễ chịu",
                   "code": "103",
                   "media": "",
                   "is_other": false,
@@ -1571,7 +1563,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "104. Thơm mùi vani",
+                  "text": "104. Mùi đậu trắng vừa phải/dễ chịu",
                   "code": "104",
                   "media": "",
                   "is_other": false,
@@ -1579,8 +1571,80 @@
                   "is_header": false
                 },
                 {
-                  "text": "105. Thơm mùi rau củ (bí đỏ...)",
+                  "text": "105. Mùi đậu đen vừa phải/dễ chịu",
                   "code": "105",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "106. Mùi óc chó vừa phải/dễ chịu",
+                  "code": "106",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "107. Mùi mè vừa phải/dễ chịu",
+                  "code": "107",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "108. Mùi hạnh nhân vừa phải/dễ chịu",
+                  "code": "108",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "109. Mùi đậu phộng vừa phải/dễ chịu",
+                  "code": "109",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "110. Mùi sữa vừa phải/dễ chịu",
+                  "code": "110",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "111. Mùi hạt rang",
+                  "code": "111",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "191. Mùi thơm các loại hạt (không nêu loại)",
+                  "code": "191",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "192. Mùi thơm nguyên liệu khác",
+                  "code": "192",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1619,15 +1683,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "201. Ngọt vừa phải, dễ uống",
+                  "text": "201. Vị ngọt vừa phải",
                   "code": "201",
                   "media": "",
                   "is_other": false,
@@ -1635,7 +1691,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "202. Ngọt thanh dịu/tự nhiên",
+                  "text": "202. Vị béo vừa phải",
                   "code": "202",
                   "media": "",
                   "is_other": false,
@@ -1643,7 +1699,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "203. Béo ngậy vừa phải",
+                  "text": "203. Vị đậu xanh",
                   "code": "203",
                   "media": "",
                   "is_other": false,
@@ -1651,7 +1707,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "204. Béo ngậy đậm đà",
+                  "text": "204. Vị đậu đỏ",
                   "code": "204",
                   "media": "",
                   "is_other": false,
@@ -1659,7 +1715,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "205. Vị hạt/ngũ cốc/rau củ ngon",
+                  "text": "205. Vị đậu nành",
                   "code": "205",
                   "media": "",
                   "is_other": false,
@@ -1667,8 +1723,64 @@
                   "is_header": false
                 },
                 {
-                  "text": "206. Thanh mát",
+                  "text": "206. Vị đậu phộng",
                   "code": "206",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "207. Vị đậu trắng",
+                  "code": "207",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "208. Vị hạnh nhân",
+                  "code": "208",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "209. Vị óc chó",
+                  "code": "209",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "210. Vị mè đen",
+                  "code": "210",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "291. Vị hạt/ngũ cốc (không nêu loại)",
+                  "code": "291",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "292. Vị nguyên liệu khác",
+                  "code": "292",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1707,15 +1819,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "301. Hậu vị ngọt",
+                  "text": "301. Hậu vị béo vừa phải, dễ chịu",
                   "code": "301",
                   "media": "",
                   "is_other": false,
@@ -1723,7 +1827,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "302. Hậu vị béo",
+                  "text": "302. Hậu vị ngọt béo vừa phải",
                   "code": "302",
                   "media": "",
                   "is_other": false,
@@ -1731,7 +1835,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "303. Đọng lại mùi/vị hạt, sữa",
+                  "text": "303. Hậu vị ngọt nhẹ/thanh, không gắt",
                   "code": "303",
                   "media": "",
                   "is_other": false,
@@ -1739,8 +1843,24 @@
                   "is_header": false
                 },
                 {
-                  "text": "304. Không chua, không khé cổ",
+                  "text": "304. Hậu vị mè rang, không ngán",
                   "code": "304",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "391. Hậu vị khác (không chua/khé)",
+                  "code": "391",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1779,15 +1899,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "401. Sánh mịn, đặc loãng vừa",
+                  "text": "401. Độ sánh/đậm đặc phù hợp",
                   "code": "401",
                   "media": "",
                   "is_other": false,
@@ -1795,7 +1907,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "402. Sữa đặc sánh",
+                  "text": "402. Kết cấu mịn, không lợn cợn, dễ uống",
                   "code": "402",
                   "media": "",
                   "is_other": false,
@@ -1803,8 +1915,24 @@
                   "is_header": false
                 },
                 {
-                  "text": "403. Cảm giác đủ dưỡng chất",
+                  "text": "403. Hương thơm còn lại sau khi uống",
                   "code": "403",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "491. Ý khác (thanh mát, dinh dưỡng)",
+                  "code": "491",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1897,15 +2025,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "101. Mùi hạt nhạt, không rõ",
+                  "text": "101. Mùi hương quá nồng/đậm",
                   "code": "101",
                   "media": "",
                   "is_other": false,
@@ -1913,7 +2033,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "102. Mùi nồng, hắc, át mùi sữa",
+                  "text": "102. Mùi hương quá nhẹ",
                   "code": "102",
                   "media": "",
                   "is_other": false,
@@ -1921,16 +2041,16 @@
                   "is_header": false
                 },
                 {
-                  "text": "103. Mùi khét",
-                  "code": "103",
+                  "text": "191. Mùi khác (khét, không hợp hương dừa)",
+                  "code": "191",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "104. Không thích hương cốt dừa",
-                  "code": "104",
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -1969,15 +2089,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "201. Quá ngọt",
+                  "text": "201. Vị ngọt hơi ít/nhạt",
                   "code": "201",
                   "media": "",
                   "is_other": false,
@@ -1985,7 +2097,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "202. Ít ngọt",
+                  "text": "202. Vị béo hơi ít",
                   "code": "202",
                   "media": "",
                   "is_other": false,
@@ -1993,7 +2105,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "203. Ngọt lợ/không tự nhiên",
+                  "text": "203. Vị ngọt và béo đều hơi ít",
                   "code": "203",
                   "media": "",
                   "is_other": false,
@@ -2001,7 +2113,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "204. Quá béo",
+                  "text": "204. Vị ngọt quá nhiều",
                   "code": "204",
                   "media": "",
                   "is_other": false,
@@ -2009,40 +2121,48 @@
                   "is_header": false
                 },
                 {
-                  "text": "205. Ít béo",
-                  "code": "205",
+                  "text": "291. Vị béo quá nhiều/không tự nhiên",
+                  "code": "291",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "206. Béo không tự nhiên",
-                  "code": "206",
+                  "text": "292. Vị ngọt lợ/không tự nhiên",
+                  "code": "292",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "207. Vị hạt nhạt, không rõ",
-                  "code": "207",
+                  "text": "293. Vị hạt nhạt/không rõ",
+                  "code": "293",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "208. Vị lẫn lộn/chưa ngon (nhiều loại, ngô)",
-                  "code": "208",
+                  "text": "294. Vị chua",
+                  "code": "294",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "209. Vị chua",
-                  "code": "209",
+                  "text": "295. Vị lẫn lộn/chưa ngon",
+                  "code": "295",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2081,15 +2201,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "301. Hậu vị ngọt nhiều",
+                  "text": "301. Hậu vị béo đọng lại hơi gắt",
                   "code": "301",
                   "media": "",
                   "is_other": false,
@@ -2097,24 +2209,40 @@
                   "is_header": false
                 },
                 {
-                  "text": "302. Hậu vị chua",
-                  "code": "302",
+                  "text": "391. Hậu vị ngọt đọng nhiều",
+                  "code": "391",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "303. Không đọng lại mùi/vị",
-                  "code": "303",
+                  "text": "392. Hậu vị chua",
+                  "code": "392",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "304. Vướng/bí cổ",
-                  "code": "304",
+                  "text": "393. Không đọng lại mùi/vị",
+                  "code": "393",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "394. Vướng/bí cổ",
+                  "code": "394",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2153,15 +2281,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "401. Loãng, chưa đủ sánh",
+                  "text": "401. Sữa hơi loãng/ít đặc",
                   "code": "401",
                   "media": "",
                   "is_other": false,
@@ -2169,7 +2289,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "402. Quá đặc/đặc tinh bột",
+                  "text": "402. Vị hơi ngọt",
                   "code": "402",
                   "media": "",
                   "is_other": false,
@@ -2177,8 +2297,24 @@
                   "is_header": false
                 },
                 {
-                  "text": "403. Không mịn, cợn/có cặn",
-                  "code": "403",
+                  "text": "491. Quá đặc/đặc tinh bột",
+                  "code": "491",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "492. Không mịn, cợn/có cặn",
+                  "code": "492",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2248,15 +2384,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "999. Không có",
-                  "code": "999",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "101. Đậu nành/đậu tương",
+                  "text": "101. Đậu nành",
                   "code": "101",
                   "media": "",
                   "is_other": false,
@@ -2264,7 +2392,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "102. Đậu đen",
+                  "text": "102. Đậu xanh",
                   "code": "102",
                   "media": "",
                   "is_other": false,
@@ -2272,7 +2400,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "103. Đậu xanh",
+                  "text": "103. Đậu đỏ",
                   "code": "103",
                   "media": "",
                   "is_other": false,
@@ -2280,7 +2408,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "104. Đậu đỏ",
+                  "text": "104. Đậu đen",
                   "code": "104",
                   "media": "",
                   "is_other": false,
@@ -2288,7 +2416,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "105. Đậu trắng",
+                  "text": "105. Đậu đen xanh lòng",
                   "code": "105",
                   "media": "",
                   "is_other": false,
@@ -2296,7 +2424,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "106. Đậu Hà Lan",
+                  "text": "106. Đậu trắng",
                   "code": "106",
                   "media": "",
                   "is_other": false,
@@ -2304,7 +2432,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "107. Đậu (không nêu loại)",
+                  "text": "107. Đậu phộng",
                   "code": "107",
                   "media": "",
                   "is_other": false,
@@ -2312,7 +2440,167 @@
                   "is_header": false
                 },
                 {
-                  "text": "201. Óc chó",
+                  "text": "108. Hạt hạnh nhân",
+                  "code": "108",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "109. Hạt óc chó",
+                  "code": "109",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "110. Hạt mè",
+                  "code": "110",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "111. Hạt điều",
+                  "code": "111",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "112. Hạt dẻ",
+                  "code": "112",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "113. Gạo lứt",
+                  "code": "113",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "114. Lúa mạch",
+                  "code": "114",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "115. Hạt mắc ca",
+                  "code": "115",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "116. Yến mạch",
+                  "code": "116",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "117. Hạt hướng dương",
+                  "code": "117",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "191. Đậu (không nêu loại)",
+                  "code": "191",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "192. Nhiều loại hạt (chung)",
+                  "code": "192",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "193. Gạo rang",
+                  "code": "193",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "194. Hạt sen",
+                  "code": "194",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "195. Đậu Hà Lan",
+                  "code": "195",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "196. Ngô",
+                  "code": "196",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "197. Bí đỏ",
+                  "code": "197",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "198. Hạt bí",
+                  "code": "198",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "199. Dừa",
+                  "code": "199",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "200. Cà rốt",
+                  "code": "200",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "201. Kỷ tử",
                   "code": "201",
                   "media": "",
                   "is_other": false,
@@ -2320,7 +2608,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "202. Hạnh nhân",
+                  "text": "202. Vani",
                   "code": "202",
                   "media": "",
                   "is_other": false,
@@ -2328,128 +2616,16 @@
                   "is_header": false
                 },
                 {
-                  "text": "203. Mắc ca",
-                  "code": "203",
+                  "text": "998. Không cảm nhận được loại nào",
+                  "code": "998",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "204. Hạt điều",
-                  "code": "204",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "205. Lạc/đậu phộng",
-                  "code": "205",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "206. Vừng/mè",
-                  "code": "206",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "207. Hạt sen",
-                  "code": "207",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "208. Hạt bí",
-                  "code": "208",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "209. Dừa",
-                  "code": "209",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "210. Nhiều loại hạt (chung)",
-                  "code": "210",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "301. Yến mạch",
-                  "code": "301",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "302. Ngô",
-                  "code": "302",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "303. Lúa mạch",
-                  "code": "303",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "304. Gạo rang/gạo lứt",
-                  "code": "304",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "401. Bí đỏ",
-                  "code": "401",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "402. Cà rốt",
-                  "code": "402",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "403. Kỷ tử",
-                  "code": "403",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "404. Vani",
-                  "code": "404",
+                  "text": "999. Không có",
+                  "code": "999",
                   "media": "",
                   "is_other": false,
                   "is_exclusive": false,
@@ -2931,8 +3107,8 @@
           "children": []
         },
         {
-          "id": "P3",
-          "name": "P3",
+          "id": "P3-HN",
+          "name": "P3-HN",
           "record": false,
           "hide_back": false,
           "random_question": false,
@@ -2944,7 +3120,7 @@
           },
           "questions": [
             {
-              "id": "Q301",
+              "id": "Q301-HN",
               "type": "SINGLE",
               "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về Ý TƯỞNG của sản phẩm sữa hạt này?",
               "note": "",
@@ -3011,7 +3187,7 @@
               "form": {}
             },
             {
-              "id": "Q302",
+              "id": "Q302-HN",
               "type": "SINGLE",
               "text": "Câu nào nói lên đúng nhất mức độ PHÙ HỢP về Ý TƯỞNG của sản phẩm sữa hạt này với nhu cầu sử dụng của chị? ",
               "note": "",
@@ -3078,7 +3254,7 @@
               "form": {}
             },
             {
-              "id": "Q303",
+              "id": "Q303-HN",
               "type": "SINGLE",
               "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu Ý TƯỞNG sản phẩm này được bán tại nơi chị thường mua sữa hạt với mức giá mà chị chấp nhận được?",
               "note": "",
@@ -3145,7 +3321,7 @@
               "form": {}
             },
             {
-              "id": "Q304a",
+              "id": "Q304a-HN",
               "type": "MULTI",
               "text": "Trong các tên gọi được đề xuất cho sản phẩm sữa hạt mới sau đây, chị THÍCH những tên gọi nào?",
               "note": "",
@@ -3273,7 +3449,461 @@
               "form": {}
             },
             {
-              "id": "Q304b",
+              "id": "Q304b-HN",
+              "type": "SINGLE",
+              "text": "Trong đó, đâu là tên gọi chị THÍCH NHẤT?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. DEMI (Đề-mi)",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. AURA (Au-ra)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. RICA (Ri-ca)",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. AVERA (A-vê-ra)",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. AVA (A-va)",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. VIVA (Vi-va)",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. VELIA (Ve-li-a)",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. VEGA (Vê-ga)",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. NURA (Nu-ra)",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. NORA (Nô-ra)",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. LORA (Lo-ra)",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": "P3-HCM",
+          "name": "P3-HCM",
+          "record": false,
+          "hide_back": false,
+          "random_question": false,
+          "on_enter": "",
+          "loop": {
+            "enabled_loop": false,
+            "loop_random": false,
+            "iterations": []
+          },
+          "questions": [
+            {
+              "id": "Q301-HCM",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về Ý TƯỞNG của sản phẩm sữa hạt này?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q302-HCM",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ PHÙ HỢP về Ý TƯỞNG của sản phẩm sữa hạt này với nhu cầu sử dụng của chị? ",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không phù hợp",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không phù hợp",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Phù hợp",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Hoàn toàn phù hợp",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q303-HCM",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất Ý ĐỊNH MUA của chị nếu Ý TƯỞNG sản phẩm này được bán tại nơi chị thường mua sữa hạt với mức giá mà chị chấp nhận được?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Chắc chắn sẽ không mua",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Có thể sẽ không mua",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Có thể mua hoặc không mua",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Có thể sẽ mua",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Chắc chắn sẽ mua",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q304a-HCM",
+              "type": "MULTI",
+              "text": "Trong các tên gọi được đề xuất cho sản phẩm sữa hạt mới sau đây, chị THÍCH những tên gọi nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. DEMI (Đề-mi)",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. AURA (Au-ra)",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. RICA (Ri-ca)",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. AVERA (A-vê-ra)",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. AVA (A-va)",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. VIVA (Vi-va)",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. VELIA (Ve-li-a)",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. VEGA (Vê-ga)",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. NURA (Nu-ra)",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. NORA (Nô-ra)",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. LORA (Lo-ra)",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "99. Không thích tên nào",
+                  "code": "99",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q304b-HCM",
               "type": "SINGLE",
               "text": "Trong đó, đâu là tên gọi chị THÍCH NHẤT?",
               "note": "",
@@ -3398,7 +4028,7 @@
           },
           "questions": [
             {
-              "id": "Q401",
+              "id": "Q401-HN",
               "type": "SINGLE",
               "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về BAO BÌ của sản phẩm sữa hạt này?",
               "note": "",
@@ -3511,7 +4141,7 @@
               "form": {}
             },
             {
-              "id": "Q402a-code",
+              "id": "Q402a-code-HN",
               "type": "MULTI",
               "text": "Chị thấy THÍCH bao bì sản phẩm sữa hạt này ở điểm nào?",
               "note": "",
@@ -3702,7 +4332,321 @@
               "form": {}
             },
             {
-              "id": "Q402b-code",
+              "id": "Q402b-code-HN",
+              "type": "MULTI",
+              "text": "Chị thấy KHÔNG THÍCH hoặc CHƯA HÀI LÒNG với bao bì sản phẩm sữa hạt này ở điểm nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Kích thước chữ hơi bé nên khó đọc thông tin",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Màu sắc bao bì chưa thực sự nổi bật và khác biệt",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bao bì chứa nhiều chi tiết gây rối mắt",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Tên sản phẩm Hera gây khó hiểu và khó nhớ cho người dùng",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Khung màu trắng trên bao bì có thiết kế chưa phù hợp",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Logo trên bao bì sản phẩm có kích thước hơi nhỏ",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Không có",
+                  "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q401-HCM",
+              "type": "SINGLE",
+              "text": "Câu nào nói lên đúng nhất mức độ THÍCH/KHÔNG THÍCH của chị về BAO BÌ của sản phẩm sữa hạt này?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hoàn toàn không thích",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không thích",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Bình thường",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Thích",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Rất thích",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(Q401,[1,2,3])",
+                    "action": "Goto",
+                    "message": "",
+                    "goto": "Q402b"
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q402a-code-HCM",
+              "type": "MULTI",
+              "text": "Chị thấy THÍCH bao bì sản phẩm sữa hạt này ở điểm nào?",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Hình ảnh các loại hạt minh họa rõ nét, bắt mắt và hấp dẫn",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Màu sắc bao bì tươi mát, hài hòa và mang cảm giác tự nhiên",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Chữ in rõ ràng, dễ đọc và đầy đủ thông tin",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Bao bì thể hiện sản phẩm giàu dinh dưỡng và tốt cho sức khỏe",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Hình ảnh các loại quả và hạt trông hấp dẫn",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Sự kết hợp màu sắc trên bao bì nổi bật bắt mắt",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "7. Màu xanh lá tươi sáng tạo cảm giác mát mẻ dễ chịu",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "8. Bố cục giữa màu nền chữ và hình ảnh hài hòa",
+                  "code": "8",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "9. Chữ viết to rõ ràng giúp người dùng dễ nhìn",
+                  "code": "9",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "10. Tên thương hiệu và logo được thiết kế to rõ, nổi bật",
+                  "code": "10",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "11. Hình ảnh các loại hạt và thành phần trực quan, dễ hiểu",
+                  "code": "11",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "12. Hình ảnh thiên nhiên, nông trại gần gũi và đẹp mắt",
+                  "code": "12",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "13. Bao bì thể hiện sự cao cấp, chất lượng và đáng tin cậy",
+                  "code": "13",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "14. Màu sắc bao bì tươi sáng, tự nhiên và hài hòa",
+                  "code": "14",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Không có",
+                  "code": "999",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "1",
+              "max": "999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q402b-code-HCM",
               "type": "MULTI",
               "text": "Chị thấy KHÔNG THÍCH hoặc CHƯA HÀI LÒNG với bao bì sản phẩm sữa hạt này ở điểm nào?",
               "note": "",
