@@ -1400,7 +1400,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(!Contains(Q101,[2,3])){QuestionHide()};",
+                "on_enter": "",
                 "on_next": "",
                 "rules": []
               },
@@ -1854,7 +1854,7 @@
             {
               "id": "Q201b",
               "type": "SINGLE",
-              "text": "Trong đó, đâu là nhóm ngành bạn ưu tiên nhất?",
+              "text": "Trong đó, đâu là nhóm ngành con Anh/Chị ưu tiên nhất?",
               "note": "",
               "media": "",
               "record": false,
@@ -2730,7 +2730,7 @@
                 }
               ],
               "topics": [],
-              "min": "1",
+              "min": "3",
               "max": "3",
               "unit": "",
               "display_columns": 1,
@@ -3214,6 +3214,14 @@
                   "media": "",
                   "is_other": true,
                   "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Không cần hình thức hỗ trợ nào kể trên",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
                   "is_header": false
                 }
               ],
