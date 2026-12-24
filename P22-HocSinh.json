@@ -868,73 +868,6 @@
               "form": {}
             },
             {
-              "id": "T1",
-              "type": "SINGLE",
-              "text": "Vui lòng chọn phương án không phải một mùa trong năm?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Mùa Thu",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Cầu Vồng",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Mùa Hè",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Mùa Xuân",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Mùa Đông",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": true,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
               "id": "Q101",
               "type": "SINGLE",
               "text": "Mô tả nào sau đây phù hợp nhất với thành tích học tập hiện tại của bạn?",
@@ -2997,73 +2930,6 @@
               "form": {}
             },
             {
-              "id": "T2",
-              "type": "SINGLE",
-              "text": "Vui lòng chọn một loại hoa trong các lựa chọn dưới đây?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Đại dương",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Bàn",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Màu xanh",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Hoa hồng",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Thỏ",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": true,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
               "id": "Q407a",
               "type": "MULTI",
               "text": "Khi chọn trường Đại học, đâu là những tiêu chí quan trọng mà bạn quan tâm (giả sử trường đã có ngành học bạn muốn theo học)?",
@@ -4694,6 +4560,123 @@
                 "on_enter": "if(!Contains(S13,[2])){QuestionHide()};",
                 "on_next": "",
                 "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "T3",
+              "type": "SINGLE",
+              "text": "Anh chị/bạn hãy cho chúng tôi một trong các hình ảnh dưới đây để xác nhận thông tin cấp học hiện tại (hình ảnh chụp ở trường/đồng phục, app học tập, giấy khen, hóa đơn/tin nhắn/xác nhận học phí)",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Đồng ý",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không đồng ý",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "HinhAnh",
+              "type": "MEDIA",
+              "text": "Anh chị/bạn hãy cho chúng tôi một trong các hình ảnh dưới đây để xác nhận thông tin cấp học hiện tại (hình ảnh chụp ở trường/đồng phục, app học tập, giấy khen, hóa đơn/tin nhắn/xác nhận học phí)",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "1",
+              "max": "1",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "if(Contains(T3,[2])){QuestionHide()};",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "SDT",
+              "type": "NUMBER",
+              "text": "Xin hãy cung cấp số điện thoại để chúng tôi liên hệ nếu cần bố sung thông tin",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "0",
+              "max": "999999999",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "(Answer(CurrentQuestion())<300000000)||(Answer(CurrentQuestion())>999999999)",
+                    "action": "Hard",
+                    "message": "Vui lòng ghi nhận chính xác SĐT",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
