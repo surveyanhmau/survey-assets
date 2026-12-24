@@ -6,6 +6,7 @@
       "name": "Root",
       "record": false,
       "hide_back": true,
+      "random_question": false,
       "on_enter": "",
       "loop": {
         "enabled_loop": false,
@@ -126,24 +127,24 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Hồ Chí Minh",
+              "text": "1. Hồ Chí Minh",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Hà Nội",
+              "text": "2. Hà Nội",
               "code": "2",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Khác (vui lòng ghi rõ:…)",
+              "text": "99. Khác (vui lòng ghi rõ:…)",
               "code": "99",
               "media": "",
-              "is_other": true,
+              "is_other": false,
               "is_header": false
             }
           ],
@@ -186,14 +187,14 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Nam",
+              "text": "1. Nam",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Nữ",
+              "text": "2. Nữ",
               "code": "2",
               "media": "",
               "is_other": false,
@@ -271,42 +272,42 @@
           "readonly": true,
           "answers": [
             {
-              "text": "Dưới 25 tuổi",
+              "text": "1. Dưới 25 tuổi",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "25 – 29 tuổi",
+              "text": "2. 25 – 29 tuổi",
               "code": "2",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "30 – 34 tuổi",
+              "text": "3. 30 – 34 tuổi",
               "code": "3",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "35 – 39 tuổi",
+              "text": "4. 35 – 39 tuổi",
               "code": "4",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "40 – 44 tuổi",
+              "text": "5. 40 – 44 tuổi",
               "code": "5",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Trên 44 tuổi",
+              "text": "6. Trên 44 tuổi",
               "code": "6",
               "media": "",
               "is_other": false,
@@ -345,28 +346,28 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Thu nhập hộ gia đình dưới 20,000,000 VND/Tháng",
+              "text": "1. Thu nhập hộ gia đình dưới 20,000,000 VND/Tháng",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Thu nhập hộ gia đình từ 20,000,000 VND – 30,000,000 VND/Tháng",
+              "text": "2. Thu nhập hộ gia đình từ 20,000,000 VND – 30,000,000 VND/Tháng",
               "code": "2",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Thu nhập hộ gia đình 30,000,001 VND – 40,000,000 VND/Tháng",
+              "text": "3. Thu nhập hộ gia đình 30,000,001 VND – 40,000,000 VND/Tháng",
               "code": "3",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Thu nhập hộ gia đình Trên 40,000,000 VND/Tháng",
+              "text": "4. Thu nhập hộ gia đình Trên 40,000,000 VND/Tháng",
               "code": "4",
               "media": "",
               "is_other": false,
@@ -412,7 +413,7 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Công ty quảng cáo hoặc bộ phận quảng cáo, tổ chức sự kiện",
+              "text": "1. Công ty quảng cáo hoặc bộ phận quảng cáo, tổ chức sự kiện",
               "code": "1",
               "media": "",
               "is_other": false,
@@ -420,7 +421,7 @@
               "is_header": false
             },
             {
-              "text": "Công ty nghiên cứu thị trường hoặc bộ phận nghiên cứu thị trường",
+              "text": "2. Công ty nghiên cứu thị trường hoặc bộ phận nghiên cứu thị trường",
               "code": "2",
               "media": "",
               "is_other": false,
@@ -428,7 +429,7 @@
               "is_header": false
             },
             {
-              "text": "Lĩnh vực truyền thông đại chúng (truyền hình, phát thanh, báo chí)",
+              "text": "3. Lĩnh vực truyền thông đại chúng (truyền hình, phát thanh, báo chí)",
               "code": "3",
               "media": "",
               "is_other": false,
@@ -436,7 +437,7 @@
               "is_header": false
             },
             {
-              "text": "Công ty sản xuất, phân phối ô tô",
+              "text": "4. Công ty sản xuất, phân phối ô tô",
               "code": "4",
               "media": "",
               "is_other": false,
@@ -444,7 +445,7 @@
               "is_header": false
             },
             {
-              "text": "Các đại lý phân phối, kinh doanh ô tô",
+              "text": "5. Các đại lý phân phối, kinh doanh ô tô",
               "code": "5",
               "media": "",
               "is_other": false,
@@ -452,7 +453,7 @@
               "is_header": false
             },
             {
-              "text": "Không có ai làm trong các lĩnh vực kể trên",
+              "text": "99. Không có ai làm trong các lĩnh vực kể trên",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -499,14 +500,14 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Có",
+              "text": "1. Có",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Không",
+              "text": "2. Không",
               "code": "2",
               "media": "",
               "is_other": false,
@@ -552,35 +553,35 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Mua ô tô mới",
+              "text": "1. Mua ô tô mới",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Mua ô tô đã qua sử dụng dưới 1 năm",
+              "text": "2. Mua ô tô đã qua sử dụng dưới 1 năm",
               "code": "2",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Mua ô tô đã qua sử dụng hơn 1 năm",
+              "text": "3. Mua ô tô đã qua sử dụng hơn 1 năm",
               "code": "3",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Chưa xác định",
+              "text": "4. Chưa xác định",
               "code": "4",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Không có ý định mua ô tô",
+              "text": "5. Không có ý định mua ô tô",
               "code": "5",
               "media": "",
               "is_other": false,
@@ -626,28 +627,28 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Trong vòng 6 tháng tới",
+              "text": "1. Trong vòng 6 tháng tới",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Trên 6 tháng đến 1 năm tới",
+              "text": "2. Trên 6 tháng đến 1 năm tới",
               "code": "2",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Trên 1 năm đến 2 năm tới",
+              "text": "3. Trên 1 năm đến 2 năm tới",
               "code": "3",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Trên 2 năm tới",
+              "text": "4. Trên 2 năm tới",
               "code": "4",
               "media": "",
               "is_other": false,
@@ -693,21 +694,21 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Là người quyết định chính trong việc mua ô tô",
+              "text": "1. Là người quyết định chính trong việc mua ô tô",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Cùng tham gia thảo luận và quyết định trong việc mua ô tô",
+              "text": "2. Cùng tham gia thảo luận và quyết định trong việc mua ô tô",
               "code": "2",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Không tham gia vào quá trình lựa chọn và quyết định trong việc mua ô tô",
+              "text": "3. Không tham gia vào quá trình lựa chọn và quyết định trong việc mua ô tô",
               "code": "3",
               "media": "",
               "is_other": false,
@@ -753,35 +754,35 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Dưới 500 triệu đồng",
+              "text": "1. Dưới 500 triệu đồng",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Từ 500 triệu – dưới 1 tỷ đồng",
+              "text": "2. Từ 500 triệu – dưới 1 tỷ đồng",
               "code": "2",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Từ 1 tỷ – dưới 1,5 tỷ đồng",
+              "text": "3. Từ 1 tỷ – dưới 1,5 tỷ đồng",
               "code": "3",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Từ 1,5 tỷ – dưới 2 tỷ đồng",
+              "text": "4. Từ 1,5 tỷ – dưới 2 tỷ đồng",
               "code": "4",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Từ 2 tỷ đồng trở lên",
+              "text": "5. Từ 2 tỷ đồng trở lên",
               "code": "5",
               "media": "",
               "is_other": false,
@@ -812,6 +813,134 @@
                 "goto": ""
               }
             ]
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
+          "id": "S12",
+          "type": "MULTI",
+          "text": "Trong 3 tháng qua, bạn có thực hiện các hoạt động nào sau đây? ",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "1. Xem các chương trình truyền hình trên TV (VTV, HTV,...)",
+              "code": "1",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "2. Sử dụng Facebook",
+              "code": "2",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "3. Sử dụng Instagram",
+              "code": "3",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "4. Sử dụng TikTok",
+              "code": "4",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "5. Sử dụng YouTube",
+              "code": "5",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "6. Xem chương trình trên nền tảng truyền hình trực tuyến (VieON, VTVGo, FPT Play, TV360,...)",
+              "code": "6",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "7. Đọc báo điện tử/trang tin tức (VnExpress, Tuổi Trẻ, Dân trí, Thanh Niên,...)",
+              "code": "7",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "8. Sử dụng ứng dụng Grab",
+              "code": "8",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "9. Nhìn thấy các bảng, biển quảng cáo ngoài trời (pano, billboard,...).",
+              "code": "9",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "10. Nhìn thấy các màn hình, biển quảng cáo trong nhà, trong thang máy hoặc tại các tòa nhà/trung tâm thương mại",
+              "code": "10",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "11. Sử dụng công cụ tìm kiếm (Google, Bing,...)",
+              "code": "11",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            },
+            {
+              "text": "12. Truy cập các website/diễn đàn đánh giá ô tô",
+              "code": "12",
+              "media": "",
+              "is_other": false,
+              "is_exclusive": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "1",
+          "max": "999",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": false,
+            "search": false
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
           },
           "conjoint": {},
           "number_grid": {},
@@ -910,7 +1039,7 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Ford",
+              "text": "1. Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
@@ -918,7 +1047,7 @@
               "is_header": false
             },
             {
-              "text": "Vinfast",
+              "text": "2. Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
@@ -926,7 +1055,7 @@
               "is_header": false
             },
             {
-              "text": "Geely",
+              "text": "3. Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
@@ -934,7 +1063,7 @@
               "is_header": false
             },
             {
-              "text": "Toyota",
+              "text": "4. Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
@@ -942,7 +1071,7 @@
               "is_header": false
             },
             {
-              "text": "Honda",
+              "text": "5. Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
@@ -950,7 +1079,7 @@
               "is_header": false
             },
             {
-              "text": "Hyundai",
+              "text": "6. Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
@@ -958,7 +1087,7 @@
               "is_header": false
             },
             {
-              "text": "Mazda",
+              "text": "7. Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
@@ -966,7 +1095,7 @@
               "is_header": false
             },
             {
-              "text": "Kia",
+              "text": "8. Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
@@ -974,7 +1103,7 @@
               "is_header": false
             },
             {
-              "text": "Mitsubishi",
+              "text": "9. Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
@@ -982,7 +1111,7 @@
               "is_header": false
             },
             {
-              "text": "Skoda",
+              "text": "10. Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
@@ -990,7 +1119,7 @@
               "is_header": false
             },
             {
-              "text": "Suzuki",
+              "text": "11. Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
@@ -998,7 +1127,7 @@
               "is_header": false
             },
             {
-              "text": "MG",
+              "text": "12. MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
@@ -1006,7 +1135,7 @@
               "is_header": false
             },
             {
-              "text": "BYD",
+              "text": "13. BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
@@ -1014,7 +1143,7 @@
               "is_header": false
             },
             {
-              "text": "Khác (ghi rõ:…)",
+              "text": "99. Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": true,
@@ -1061,7 +1190,7 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Ford",
+              "text": "1. Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
@@ -1069,7 +1198,7 @@
               "is_header": false
             },
             {
-              "text": "Vinfast",
+              "text": "2. Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
@@ -1077,7 +1206,7 @@
               "is_header": false
             },
             {
-              "text": "Geely",
+              "text": "3. Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
@@ -1085,7 +1214,7 @@
               "is_header": false
             },
             {
-              "text": "Toyota",
+              "text": "4. Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
@@ -1093,7 +1222,7 @@
               "is_header": false
             },
             {
-              "text": "Honda",
+              "text": "5. Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
@@ -1101,7 +1230,7 @@
               "is_header": false
             },
             {
-              "text": "Hyundai",
+              "text": "6. Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
@@ -1109,7 +1238,7 @@
               "is_header": false
             },
             {
-              "text": "Mazda",
+              "text": "7. Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
@@ -1117,7 +1246,7 @@
               "is_header": false
             },
             {
-              "text": "Kia",
+              "text": "8. Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
@@ -1125,7 +1254,7 @@
               "is_header": false
             },
             {
-              "text": "Mitsubishi",
+              "text": "9. Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
@@ -1133,7 +1262,7 @@
               "is_header": false
             },
             {
-              "text": "Skoda",
+              "text": "10. Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
@@ -1141,7 +1270,7 @@
               "is_header": false
             },
             {
-              "text": "Suzuki",
+              "text": "11. Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
@@ -1149,7 +1278,7 @@
               "is_header": false
             },
             {
-              "text": "MG",
+              "text": "12. MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
@@ -1157,7 +1286,7 @@
               "is_header": false
             },
             {
-              "text": "BYD",
+              "text": "13. BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
@@ -1165,7 +1294,7 @@
               "is_header": false
             },
             {
-              "text": "Khác (ghi rõ:…)",
+              "text": "99. Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -1205,98 +1334,98 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Ford",
+              "text": "1. Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Vinfast",
+              "text": "2. Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Geely",
+              "text": "3. Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Toyota",
+              "text": "4. Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Honda",
+              "text": "5. Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Hyundai",
+              "text": "6. Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Mazda",
+              "text": "7. Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Kia",
+              "text": "8. Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Mitsubishi",
+              "text": "9. Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Skoda",
+              "text": "10. Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Suzuki",
+              "text": "11. Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "MG",
+              "text": "12. MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "BYD",
+              "text": "13. BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Khác (ghi rõ:…)",
+              "text": "99. Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -1362,72 +1491,72 @@
           ],
           "topics": [
             {
-              "text": "Ford",
+              "text": "1. Ford",
               "code": "1",
               "is_other": false
             },
             {
-              "text": "Vinfast",
+              "text": "2. Vinfast",
               "code": "2",
               "is_other": false
             },
             {
-              "text": "Geely",
+              "text": "3. Geely",
               "code": "3",
               "is_other": false
             },
             {
-              "text": "Toyota",
+              "text": "4. Toyota",
               "code": "4",
               "is_other": false
             },
             {
-              "text": "Honda",
+              "text": "5. Honda",
               "code": "5",
               "is_other": false
             },
             {
-              "text": "Hyundai",
+              "text": "6. Hyundai",
               "code": "6",
               "is_other": false
             },
             {
-              "text": "Mazda",
+              "text": "7. Mazda",
               "code": "7",
               "is_other": false
             },
             {
-              "text": "Kia",
+              "text": "8. Kia",
               "code": "8",
               "is_other": false
             },
             {
-              "text": "Mitsubishi",
+              "text": "9. Mitsubishi",
               "code": "9",
               "is_other": false
             },
             {
-              "text": "Skoda",
+              "text": "10. Skoda",
               "code": "10",
               "is_other": false
             },
             {
-              "text": "Suzuki",
+              "text": "11. Suzuki",
               "code": "11",
               "is_other": false
             },
             {
-              "text": "MG",
+              "text": "12. MG",
               "code": "12",
               "is_other": false
             },
             {
-              "text": "BYD",
+              "text": "13. BYD",
               "code": "13",
               "is_other": false
             },
             {
-              "text": "Khác",
+              "text": "99. Khác (ghi rõ:…)",
               "code": "99",
               "is_other": false
             }
@@ -1465,14 +1594,14 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Có",
+              "text": "1. Có",
               "code": "1",
               "media": "",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "Không",
+              "text": "2. Không",
               "code": "2",
               "media": "",
               "is_other": false,
@@ -1511,7 +1640,7 @@
           "readonly": false,
           "answers": [
             {
-              "text": "Ford",
+              "text": "1. Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
@@ -1519,7 +1648,7 @@
               "is_header": false
             },
             {
-              "text": "Vinfast",
+              "text": "2. Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
@@ -1527,7 +1656,7 @@
               "is_header": false
             },
             {
-              "text": "Geely",
+              "text": "3. Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
@@ -1535,7 +1664,7 @@
               "is_header": false
             },
             {
-              "text": "Toyota",
+              "text": "4. Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
@@ -1543,7 +1672,7 @@
               "is_header": false
             },
             {
-              "text": "Honda",
+              "text": "5. Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
@@ -1551,7 +1680,7 @@
               "is_header": false
             },
             {
-              "text": "Hyundai",
+              "text": "6. Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
@@ -1559,7 +1688,7 @@
               "is_header": false
             },
             {
-              "text": "Mazda",
+              "text": "7. Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
@@ -1567,7 +1696,7 @@
               "is_header": false
             },
             {
-              "text": "Kia",
+              "text": "8. Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
@@ -1575,7 +1704,7 @@
               "is_header": false
             },
             {
-              "text": "Mitsubishi",
+              "text": "9. Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
@@ -1583,7 +1712,7 @@
               "is_header": false
             },
             {
-              "text": "Skoda",
+              "text": "10. Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
@@ -1591,7 +1720,7 @@
               "is_header": false
             },
             {
-              "text": "Suzuki",
+              "text": "11. Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
@@ -1599,7 +1728,7 @@
               "is_header": false
             },
             {
-              "text": "MG",
+              "text": "12. MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
@@ -1607,7 +1736,7 @@
               "is_header": false
             },
             {
-              "text": "BYD",
+              "text": "13. BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
@@ -1615,7 +1744,7 @@
               "is_header": false
             },
             {
-              "text": "Khác (ghi rõ:…)",
+              "text": "99. Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -1652,6 +1781,7 @@
           "name": "Chapter1",
           "record": false,
           "hide_back": false,
+          "random_question": false,
           "on_enter": "FilterLoopByAnswer(CurrentChapter(),Q100c)",
           "loop": {
             "enabled_loop": true,
@@ -1690,7 +1820,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "An toàn",
+                  "text": "1. An toàn",
                   "code": "1",
                   "media": "",
                   "is_other": false,
@@ -1698,7 +1828,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Đáng tin cậy, bền bỉ",
+                  "text": "2. Đáng tin cậy, bền bỉ",
                   "code": "2",
                   "media": "",
                   "is_other": false,
@@ -1706,7 +1836,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Chất lượng cao",
+                  "text": "3. Chất lượng cao",
                   "code": "3",
                   "media": "",
                   "is_other": false,
@@ -1714,7 +1844,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Vận hành mạnh mẽ",
+                  "text": "4. Vận hành mạnh mẽ",
                   "code": "4",
                   "media": "",
                   "is_other": false,
@@ -1722,7 +1852,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Thiết kế đẹp, hiện đại",
+                  "text": "5. Thiết kế đẹp, hiện đại",
                   "code": "5",
                   "media": "",
                   "is_other": false,
@@ -1730,7 +1860,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Sang trọng / Cao cấp",
+                  "text": "6. Sang trọng / Cao cấp",
                   "code": "6",
                   "media": "",
                   "is_other": false,
@@ -1738,7 +1868,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Tiện nghi, thoải mái",
+                  "text": "7. Tiện nghi, thoải mái",
                   "code": "7",
                   "media": "",
                   "is_other": false,
@@ -1746,7 +1876,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Rộng rãi, phù hợp với gia đình",
+                  "text": "8. Rộng rãi, phù hợp với gia đình",
                   "code": "8",
                   "media": "",
                   "is_other": false,
@@ -1754,7 +1884,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Công nghệ tiên tiến",
+                  "text": "9. Công nghệ tiên tiến",
                   "code": "9",
                   "media": "",
                   "is_other": false,
@@ -1762,7 +1892,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Thông minh và tiện dụng",
+                  "text": "10. Thông minh và tiện dụng",
                   "code": "10",
                   "media": "",
                   "is_other": false,
@@ -1770,7 +1900,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Tiết kiệm nhiên liệu",
+                  "text": "11. Tiết kiệm nhiên liệu",
                   "code": "11",
                   "media": "",
                   "is_other": false,
@@ -1778,7 +1908,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Đáng giá / Giá trị tốt",
+                  "text": "12. Đáng giá / Giá trị tốt",
                   "code": "12",
                   "media": "",
                   "is_other": false,
@@ -1786,7 +1916,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Khác biệt",
+                  "text": "13. Khác biệt",
                   "code": "13",
                   "media": "",
                   "is_other": false,
@@ -1794,7 +1924,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Trẻ trung",
+                  "text": "14. Trẻ trung",
                   "code": "14",
                   "media": "",
                   "is_other": false,
@@ -1802,7 +1932,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Chững chạc",
+                  "text": "15. Chững chạc",
                   "code": "15",
                   "media": "",
                   "is_other": false,
@@ -1810,7 +1940,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Thương hiệu uy tín",
+                  "text": "16. Thương hiệu uy tín",
                   "code": "16",
                   "media": "",
                   "is_other": false,
@@ -1818,7 +1948,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "Khác (ghi rõ: …)",
+                  "text": "99. Khác (ghi rõ: …)",
                   "code": "99",
                   "media": "",
                   "is_other": true,
@@ -1856,6 +1986,7 @@
           "name": "Chapter2",
           "record": false,
           "hide_back": false,
+          "random_question": false,
           "on_enter": "FilterLoopByAnswer(CurrentChapter(),Q100c)",
           "loop": {
             "enabled_loop": true,
@@ -1921,93 +2052,88 @@
               ],
               "topics": [
                 {
-                  "text": "An toàn cho người lái, gia đình",
+                  "text": "1. An toàn cho người lái, gia đình",
                   "code": "1",
                   "is_other": false
                 },
                 {
-                  "text": "Chất lượng cao, bền bỉ",
+                  "text": "2. Chất lượng cao, bền bỉ",
                   "code": "2",
                   "is_other": false
                 },
                 {
-                  "text": "Tiết kiệm nhiên liệu, chi phí",
+                  "text": "3. Tiết kiệm nhiên liệu, chi phí",
                   "code": "3",
                   "is_other": false
                 },
                 {
-                  "text": "Giá trị bán lại tốt",
+                  "text": "4. Giá trị bán lại tốt",
                   "code": "4",
                   "is_other": false
                 },
                 {
-                  "text": "Trải nghiệm lái xe thoải mái",
+                  "text": "5. Trải nghiệm lái xe thoải mái",
                   "code": "5",
                   "is_other": false
                 },
                 {
-                  "text": "Đại lý và hậu mãi thuận tiện",
+                  "text": "6. Đại lý và hậu mãi thuận tiện",
                   "code": "6",
                   "is_other": false
                 },
                 {
-                  "text": "Trang bị an toàn đầy đủ",
+                  "text": "7. Trang bị an toàn đầy đủ",
                   "code": "7",
                   "is_other": false
                 },
                 {
-                  "text": "Không gian nội thất rộng rãi, tiện dụng",
+                  "text": "8. Không gian nội thất rộng rãi, tiện dụng",
                   "code": "8",
                   "is_other": false
                 },
                 {
-                  "text": "Thiết kế ngoại thất đẹp, thu hút",
+                  "text": "9. Thiết kế ngoại thất đẹp, thu hút",
                   "code": "9",
                   "is_other": false
                 },
                 {
-                  "text": "Nội thất hiện đại, cao cấp",
+                  "text": "10. Nội thất hiện đại, cao cấp",
                   "code": "10",
                   "is_other": false
                 },
                 {
-                  "text": "Công nghệ giải trí, kết nối tiên tiến",
+                  "text": "11. Công nghệ giải trí, kết nối tiên tiến",
                   "code": "11",
                   "is_other": false
                 },
                 {
-                  "text": "Nhiều phiên bản và màu sắc",
+                  "text": "12. Nhiều phiên bản và màu sắc",
                   "code": "12",
                   "is_other": false
                 },
                 {
-                  "text": "Thương hiệu uy tín, đáng tin cậy",
+                  "text": "13. Thương hiệu uy tín, đáng tin cậy",
                   "code": "13",
                   "is_other": false
                 },
                 {
-                  "text": "Phù hợp với phong cách sống của tôi",
+                  "text": "14. Phù hợp với phong cách sống của tôi",
                   "code": "14",
                   "is_other": false
                 },
                 {
-                  "text": "Xuất xứ từ một quốc gia tôi yêu thích",
+                  "text": "15. Xuất xứ từ một quốc gia tôi yêu thích",
                   "code": "15",
                   "is_other": false
                 },
                 {
-                  "text": "Nhiều người nổi tiếng sử dụng",
+                  "text": "16. Nhiều người nổi tiếng sử dụng",
                   "code": "16",
                   "is_other": false
                 },
                 {
-                  "text": "Thường xuyên xuất hiện trên truyền thông",
+                  "text": "17. Thường xuyên xuất hiện trên truyền thông",
                   "code": "17",
-                  "is_other": false
-                },
-                {
-                  "text": "Đánh giá sự chú ý của đáp viên - Anh/Chị hãy chọn \"Bình thường\"",
-                  "code": "18",
                   "is_other": false
                 }
               ],
@@ -2042,6 +2168,7 @@
           "name": "Chapter3",
           "record": false,
           "hide_back": false,
+          "random_question": false,
           "on_enter": "",
           "loop": {
             "enabled_loop": false,
@@ -2050,924 +2177,9 @@
           },
           "questions": [
             {
-              "id": "Q104",
-              "type": "MULTI",
-              "text": "Trong 3 tháng gần đây, Anh/Chị biết đến/ nghe đến thông tin của Škoda qua những nguồn nào?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Quảng cáo trên TV phát giữa các chương trình, không có tùy chọn bỏ qua (skip) (VTV, HTV,…)",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo ngoài trời (biển quảng cáo, màn hình LED ngoài trời, quảng cáo tại đường phố, tòa nhà, sân bay…)",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trong nhà (biển/màn hình quảng cáo trong trung tâm thương mại, thang máy, sảnh tòa nhà…)",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên Facebook",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên Instagram",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên TikTok",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên Youtube",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên nền tảng truyền hình trực tuyến, có thể bỏ qua (skip) (VieON, VTVGo, FPTPlay, TV360,…)",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên báo điện tử/trang tin tức (VnExpress, Tuổi Trẻ, Dân trí, Thanh Niên,...)",
-                  "code": "9",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên ứng dụng Grab",
-                  "code": "10",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Website chính thức của Škoda/đại lý",
-                  "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Công cụ tìm kiếm (ví dụ: Google, Bing,...)",
-                  "code": "12",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Người có ảnh hưởng trên mạng xã hội (KOL/KOC/Influencer…)",
-                  "code": "13",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Các website/ diễn đàn đánh giá ô tô",
-                  "code": "14",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Bạn bè, người thân, đồng nghiệp giới thiệu",
-                  "code": "15",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Khác (ghi rõ:…)",
-                  "code": "99",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": true,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()}",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q105a",
-              "type": "OPEN",
-              "text": "Anh / Chị biết đến những dòng xe nào\ncủa Škoda?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Quảng cáo trên TV phát giữa các chương trình, không có tùy chọn bỏ qua (skip) (VTV, HTV,…)",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo ngoài trời (biển quảng cáo, màn hình LED ngoài trời, quảng cáo tại đường phố, tòa nhà, sân bay…)",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trong nhà (biển/màn hình quảng cáo trong trung tâm thương mại, thang máy, sảnh tòa nhà…)",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên Facebook",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên Instagram",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên TikTok",
-                  "code": "6",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên Youtube",
-                  "code": "7",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên nền tảng truyền hình trực tuyến, có thể bỏ qua (skip) (VieON, VTVGo, FPTPlay, TV360,…)",
-                  "code": "8",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên báo điện tử/trang tin tức (VnExpress, Tuổi Trẻ, Dân trí, Thanh Niên,...)",
-                  "code": "9",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Quảng cáo trên ứng dụng Grab",
-                  "code": "10",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Website chính thức của Škoda/đại lý",
-                  "code": "11",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Công cụ tìm kiếm (ví dụ: Google, Bing,...)",
-                  "code": "12",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Người có ảnh hưởng trên mạng xã hội (KOL/KOC/Influencer…)",
-                  "code": "13",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Các website/ diễn đàn đánh giá ô tô",
-                  "code": "14",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Bạn bè, người thân, đồng nghiệp giới thiệu",
-                  "code": "15",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Khác (ghi rõ:…)",
-                  "code": "99",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": true,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()}",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q105b",
-              "type": "MULTI",
-              "text": "Anh/Chị biết đến những dòng xe nào của Škoda sau đây?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Slavia",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Kushaq",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Karoq",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Kodiaq",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Octavia",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Không biết/không nhớ dòng xe nào",
-                  "code": "98",
-                  "media": "",
-                  "is_other": false,
-                  "is_exclusive": true,
-                  "is_header": false
-                },
-                {
-                  "text": "Khác (ghi rõ:...)",
-                  "code": "99",
-                  "media": "",
-                  "is_other": true,
-                  "is_exclusive": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [],
-              "min": "1",
-              "max": "999",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": true,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()}",
-                "on_next": "",
-                "rules": [
-                  {
-                    "condition": "!Contains(CurrentQuestion(),[1,2,3,4,5])",
-                    "action": "Hard",
-                    "message": "Dựa trên những thông tin bạn đã cung cấp, hiện tại bạn không thuộc nhóm đối tượng phù hợp cho nghiên cứu này. Xin cảm ơn bạn đã dành thời gian tham gia khảo sát.\n",
-                    "goto": ""
-                  }
-                ]
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q106a",
-              "type": "SINGLE_GRID",
-              "text": "Vui lòng cho biết mức độ đồng ý của Anh/Chị với các nhận định sau về Škoda Slavia",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Hoàn toàn không đồng ý",
-                  "code": "1",
-                  "is_other": false
-                },
-                {
-                  "text": "Không đồng ý",
-                  "code": "2",
-                  "is_other": false
-                },
-                {
-                  "text": "Bình thường",
-                  "code": "3",
-                  "is_other": false
-                },
-                {
-                  "text": "Đồng ý",
-                  "code": "4",
-                  "is_other": false
-                },
-                {
-                  "text": "Hoàn toàn đồng ý",
-                  "code": "5",
-                  "is_other": false
-                }
-              ],
-              "topics": [
-                {
-                  "text": "Chế tạo chắc chắn, chất lượng",
-                  "code": "1",
-                  "is_other": false
-                },
-                {
-                  "text": "Cảm giác lái ổn định, mạnh mẽ",
-                  "code": "2",
-                  "is_other": false
-                },
-                {
-                  "text": "Chi tiết thông minh, thực dụng",
-                  "code": "3",
-                  "is_other": false
-                },
-                {
-                  "text": "Công nghệ an toàn tiên tiến",
-                  "code": "4",
-                  "is_other": false
-                },
-                {
-                  "text": "Thiết kế thể hiện gu riêng",
-                  "code": "5",
-                  "is_other": false
-                },
-                {
-                  "text": "Phù hợp cho những chuyến đi xa cùng gia đình",
-                  "code": "6",
-                  "is_other": false
-                },
-                {
-                  "text": "Bền bỉ, sử dụng lâu dài",
-                  "code": "7",
-                  "is_other": false
-                },
-                {
-                  "text": "Giữ giá tốt khi bán lại",
-                  "code": "8",
-                  "is_other": false
-                },
-                {
-                  "text": "Xứng đáng với mức giá",
-                  "code": "9",
-                  "is_other": false
-                }
-              ],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": true,
-                "flip_table": false,
-                "two_state": false
-              },
-              "logic": {
-                "on_enter": "if((!Contains(Q100c,[10]))||(!Contains(Q105b,[1]))){QuestionHide()}",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q106b",
-              "type": "SINGLE",
-              "text": "Anh/Chị có cân nhắc lựa chọn Škoda Slavia khi mua ô tô trong thời gian tới không?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Chắc chắn sẽ không mua",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Có thể sẽ không mua",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Có thể mua hoặc không mua",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Có thể sẽ mua",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Chắc chắn sẽ mua",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [
-                {
-                  "text": "Chế tạo chắc chắn, chất lượng",
-                  "code": "1",
-                  "is_other": false
-                },
-                {
-                  "text": "Cảm giác lái ổn định, mạnh mẽ",
-                  "code": "2",
-                  "is_other": false
-                },
-                {
-                  "text": "Chi tiết thông minh, thực dụng",
-                  "code": "3",
-                  "is_other": false
-                },
-                {
-                  "text": "Công nghệ an toàn tiên tiến",
-                  "code": "4",
-                  "is_other": false
-                },
-                {
-                  "text": "Thiết kế thể hiện gu riêng",
-                  "code": "5",
-                  "is_other": false
-                },
-                {
-                  "text": "Phù hợp cho những chuyến đi xa cùng gia đình",
-                  "code": "6",
-                  "is_other": false
-                },
-                {
-                  "text": "Bền bỉ, sử dụng lâu dài",
-                  "code": "7",
-                  "is_other": false
-                },
-                {
-                  "text": "Giữ giá tốt khi bán lại",
-                  "code": "8",
-                  "is_other": false
-                },
-                {
-                  "text": "Xứng đáng với mức giá",
-                  "code": "9",
-                  "is_other": false
-                }
-              ],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if((!Contains(Q100c,[10]))||(!Contains(Q105b,[1]))){QuestionHide()}",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q107a",
-              "type": "SINGLE_GRID",
-              "text": "Vui lòng cho biết mức độ đồng ý của Anh/Chị với các nhận định sau về Škoda Kushaq",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Hoàn toàn không đồng ý",
-                  "code": "1",
-                  "is_other": false
-                },
-                {
-                  "text": "Không đồng ý",
-                  "code": "2",
-                  "is_other": false
-                },
-                {
-                  "text": "Bình thường",
-                  "code": "3",
-                  "is_other": false
-                },
-                {
-                  "text": "Đồng ý",
-                  "code": "4",
-                  "is_other": false
-                },
-                {
-                  "text": "Hoàn toàn đồng ý",
-                  "code": "5",
-                  "is_other": false
-                }
-              ],
-              "topics": [
-                {
-                  "text": "Chế tạo chắc chắn, chất lượng",
-                  "code": "1",
-                  "is_other": false
-                },
-                {
-                  "text": "Cảm giác lái ổn định, mạnh mẽ",
-                  "code": "2",
-                  "is_other": false
-                },
-                {
-                  "text": "Chi tiết thông minh, thực dụng",
-                  "code": "3",
-                  "is_other": false
-                },
-                {
-                  "text": "Công nghệ an toàn tiên tiến",
-                  "code": "4",
-                  "is_other": false
-                },
-                {
-                  "text": "Thiết kế thể hiện gu riêng",
-                  "code": "5",
-                  "is_other": false
-                },
-                {
-                  "text": "Phù hợp cho những chuyến đi xa cùng gia đình",
-                  "code": "6",
-                  "is_other": false
-                },
-                {
-                  "text": "Bền bỉ, sử dụng lâu dài",
-                  "code": "7",
-                  "is_other": false
-                },
-                {
-                  "text": "Giữ giá tốt khi bán lại",
-                  "code": "8",
-                  "is_other": false
-                },
-                {
-                  "text": "Xứng đáng với mức giá",
-                  "code": "9",
-                  "is_other": false
-                }
-              ],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": true,
-                "flip_table": false,
-                "two_state": false
-              },
-              "logic": {
-                "on_enter": "if((!Contains(Q100c,[10]))||(!Contains(Q105b,[2]))){QuestionHide()}",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "Q107b",
-              "type": "SINGLE",
-              "text": "Anh/Chị có cân nhắc lựa chọn Škoda Kushaq khi mua ô tô trong thời gian tới không?",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [
-                {
-                  "text": "Chắc chắn sẽ không mua",
-                  "code": "1",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Có thể sẽ không mua",
-                  "code": "2",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Có thể mua hoặc không mua",
-                  "code": "3",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Có thể sẽ mua",
-                  "code": "4",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "Chắc chắn sẽ mua",
-                  "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                }
-              ],
-              "topics": [
-                {
-                  "text": "Chế tạo chắc chắn, chất lượng",
-                  "code": "1",
-                  "is_other": false
-                },
-                {
-                  "text": "Cảm giác lái ổn định, mạnh mẽ",
-                  "code": "2",
-                  "is_other": false
-                },
-                {
-                  "text": "Chi tiết thông minh, thực dụng",
-                  "code": "3",
-                  "is_other": false
-                },
-                {
-                  "text": "Công nghệ an toàn tiên tiến",
-                  "code": "4",
-                  "is_other": false
-                },
-                {
-                  "text": "Thiết kế thể hiện gu riêng",
-                  "code": "5",
-                  "is_other": false
-                },
-                {
-                  "text": "Phù hợp cho những chuyến đi xa cùng gia đình",
-                  "code": "6",
-                  "is_other": false
-                },
-                {
-                  "text": "Bền bỉ, sử dụng lâu dài",
-                  "code": "7",
-                  "is_other": false
-                },
-                {
-                  "text": "Giữ giá tốt khi bán lại",
-                  "code": "8",
-                  "is_other": false
-                },
-                {
-                  "text": "Xứng đáng với mức giá",
-                  "code": "9",
-                  "is_other": false
-                }
-              ],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "if((!Contains(Q100c,[10]))||(!Contains(Q105b,[2]))){QuestionHide()}",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "HinhAnh",
-              "type": "MEDIA",
-              "text": "Anh chị vui lòng chọn hình ảnh bằng lái / cà vẹt xe / hình xe đang sở hữu",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [],
-              "topics": [],
-              "min": "1",
-              "max": "10",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "PVV",
-              "type": "OPEN",
-              "text": "Ghi nhận tên PVV giới thiệu",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {}
-            },
-            {
-              "id": "End",
+              "id": "HD1",
               "type": "EMPTY",
-              "text": "CẢM ƠN ANH/CHỊ ĐÃ HOÀN THÀNH KHẢO SÁT",
+              "text": "Giới thiệu với đáp viên: Sau đây, chúng tôi sẽ cho Anh/Chị xem một số hình ảnh quảng cáo đã được lược bỏ các yếu tố nhận diện thương hiệu như tên thương hiệu, logo, tagline,... so với quảng cáo gốc. Vui lòng quan sát kỹ các hình ảnh sau đây và trả lời các câu hỏi dưới đây",
               "note": "",
               "media": "",
               "record": false,
@@ -2988,7 +2200,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "",
+                "on_enter": "var a = Random(8)+1;\nvar b=[1,2,3,4];\nif(a==1){b=[1,2,3,4];};\nif(a==2){b=[1,2,4,3];};\nif(a==3){b=[2,1,3,4];};\nif(a==4){b=[2,1,4,3];};\nif(a==5){b=[4,3,2,1];};\nif(a==6){b=[3,4,2,1];};\nif(a==7){b=[4,3,1,2];};\nif(a==8){b=[3,4,1,2];};\nLoopRandom(Chapter4,b);\nLoopRandom(Chapter6,b);",
                 "on_next": "",
                 "rules": []
               },
@@ -2997,7 +2209,1930 @@
               "form": {}
             }
           ],
-          "children": []
+          "children": [
+            {
+              "id": "Chapter4",
+              "name": "Chapter4",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": true,
+                "loop_random": false,
+                "iterations": [
+                  {
+                    "name": "Slavia TVC",
+                    "index": 1
+                  },
+                  {
+                    "name": "Slavia KV",
+                    "index": 2
+                  },
+                  {
+                    "name": "Kushaq TVC",
+                    "index": 3
+                  },
+                  {
+                    "name": "Kushaq KV",
+                    "index": 4
+                  }
+                ]
+              },
+              "questions": [
+                {
+                  "id": "AS1",
+                  "type": "EMPTY",
+                  "text": "<img AS11.jpg><img AS12.jpg><img AS13.jpg><img AS14.jpg>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=1){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "AS2",
+                  "type": "EMPTY",
+                  "text": "<img AS2.jpg>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=2){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "AS3",
+                  "type": "EMPTY",
+                  "text": "<img AS31.jpg><img AS32.jpg><img AS33.jpg><img AS34.jpg>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=3){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "AS4",
+                  "type": "EMPTY",
+                  "text": "<img AS4.jpg>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=4){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "Q200",
+                  "type": "SINGLE",
+                  "text": "Trong 3 tháng gần đây, Anh/Chị có từng thấy những hình ảnh quảng cáo này ở bất kỳ đâu không?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn đã từng thấy",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có thể đã thấy, nhưng không chắc",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chưa từng thấy",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q201",
+                  "type": "SINGLE",
+                  "text": "Theo Anh/Chị, những hình ảnh quảng cáo vừa xem là của thương hiệu ô tô nào?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Ford",
+                      "code": "1",
+                      "media": "ford.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Vinfast",
+                      "code": "2",
+                      "media": "vinfast.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Geely",
+                      "code": "3",
+                      "media": "geely.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Toyota",
+                      "code": "4",
+                      "media": "toyota.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Honda",
+                      "code": "5",
+                      "media": "honda.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Hyundai",
+                      "code": "6",
+                      "media": "huyndai.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "7. Mazda",
+                      "code": "7",
+                      "media": "mazda.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "8. Kia",
+                      "code": "8",
+                      "media": "kia.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "9. Mitsubishi",
+                      "code": "9",
+                      "media": "mitsu.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "10. Skoda",
+                      "code": "10",
+                      "media": "skoda.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "11. Suzuki",
+                      "code": "11",
+                      "media": "suzuki.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "12. MG",
+                      "code": "12",
+                      "media": "mg.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "13. BYD",
+                      "code": "13",
+                      "media": "byd.png",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "98. Không biết / không nhớ thương hiệu nào",
+                      "code": "98",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Khác (ghi rõ:…)",
+                      "code": "99",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(Q200,[3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q202",
+                  "type": "SINGLE",
+                  "text": "Theo Anh/Chị, hình ảnh quảng cáo vừa xem giới thiệu dòng xe nào của Škoda?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Slavia",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Kushaq",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Karoq",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Kodiaq",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Octavia",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "98. Không biết/không nhớ dòng xe nào",
+                      "code": "98",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Khác (ghi rõ:...)",
+                      "code": "99",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q201,[10])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter5",
+              "name": "Chapter5",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HD2",
+                  "type": "EMPTY",
+                  "text": "Sau đây, chúng tôi sẽ cho Anh/Chị xem các quảng cáo ở phiên bản đầy đủ, với các yếu tố nhận diện thương hiệu như trong quảng cáo gốc. Vui lòng xem kỹ các quảng cáo và trả lời các câu hỏi dựa trên trải nghiệm thực tế của Anh/Chị trước khi tham gia khảo sát này.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter6",
+              "name": "Chapter6",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": true,
+                "loop_random": false,
+                "iterations": [
+                  {
+                    "name": "Slavia TVC",
+                    "index": 1
+                  },
+                  {
+                    "name": "Slavia KV",
+                    "index": 2
+                  },
+                  {
+                    "name": "Kushaq TVC",
+                    "index": 3
+                  },
+                  {
+                    "name": "Kushaq KV",
+                    "index": 4
+                  }
+                ]
+              },
+              "questions": [
+                {
+                  "id": "BS1",
+                  "type": "EMPTY",
+                  "text": "Vui lòng bấm View Media để xem video",
+                  "note": "",
+                  "media": "BS1.mp4",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=1){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "BS2",
+                  "type": "EMPTY",
+                  "text": "<img BS2.jpg>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=2){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "BS3",
+                  "type": "EMPTY",
+                  "text": "Vui lòng bấm View Media để xem video",
+                  "note": "",
+                  "media": "BS3.mp4",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=3){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "BS4",
+                  "type": "EMPTY",
+                  "text": "<img BS4.jpg>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999999999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopIndex()!=4){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {
+                    "headers": {
+                      "topic": "Topic",
+                      "before": [],
+                      "code": "Code",
+                      "after": []
+                    },
+                    "rows": []
+                  },
+                  "form": {}
+                },
+                {
+                  "id": "Q300",
+                  "type": "SINGLE",
+                  "text": "Trong 3 tháng qua, trước buổi khảo sát hôm nay, Anh/Chị có từng thấy quảng cáo này không?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn đã từng thấy",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có thể đã thấy, nhưng không chắc",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Chưa từng thấy",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q301",
+                  "type": "MULTI",
+                  "text": "Anh/Chị đã thấy quảng cáo này ở đâu?\n\n<no>{0}</no>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quảng cáo trên TV phát giữa các chương trình, không có tùy chọn bỏ qua (skip) (VTV, HTV,…)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Quảng cáo ngoài trời (biển quảng cáo, màn hình LED ngoài trời, quảng cáo tại đường phố, tòa nhà, sân bay…)",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Quảng cáo trong nhà (biển/màn hình quảng cáo trong trung tâm thương mại, thang máy, sảnh tòa nhà…)",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Quảng cáo trên Facebook",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quảng cáo trên Instagram",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Quảng cáo trên TikTok",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "7. Quảng cáo trên Youtube",
+                      "code": "7",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "8. Quảng cáo trên nền tảng truyền hình trực tuyến, có thể bỏ qua (skip) (VieON, VTVGo, FPTPlay, TV360,…)",
+                      "code": "8",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "9. Quảng cáo trên báo điện tử/trang tin tức (VnExpress, Tuổi Trẻ, Dân trí, Thanh Niên,...)",
+                      "code": "9",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "10. Quảng cáo trên ứng dụng Grab",
+                      "code": "10",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "11. Công cụ tìm kiếm (ví dụ: Google, Bing,...)",
+                      "code": "11",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "12. Các website/ diễn đàn đánh giá ô tô",
+                      "code": "12",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "98. Không rõ kênh nào",
+                      "code": "98",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": true,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Khác (ghi rõ:…)",
+                      "code": "99",
+                      "media": "",
+                      "is_other": true,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(Contains(Q300,[3])){QuestionHide()};\nvar a=\"\";\nif((LoopIndex()==1)||(LoopIndex()==3)){a=\"Chỉ tính những lần thấy trước buổi khảo sát hôm nay, kể cả các phiên bản video ngắn hơn\"};\nif((LoopIndex()==2)||(LoopIndex()==4)){a=\"Chỉ tính những lần thấy trước buổi khảo sát hôm nay, kể cả các phiên bản khác kích thước\"};\nSetQuestionText(CurrentQuestion(),a);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter7",
+              "name": "Chapter7",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "Q302",
+                  "type": "SINGLE",
+                  "text": "Trước khi xem các quảng cáo vừa rồi trong khảo sát này, Anh/Chị đã từng biết đến thương hiệu Škoda chưa?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Tôi biết đến thương hiệu Škoda <b>lần đầu tiên</b> khi thấy các quảng cáo này ở bên ngoài (TV, mạng xã hội, biển quảng cáo…), trước buổi khảo sát hôm nay",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Tôi đã biết đến thương hiệu Škoda <b>từ trước đó, qua một nguồn khác / nội dung khác</b>, không phải nhờ các quảng cáo này",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "98. Không chắc / Không nhớ rõ",
+                      "code": "98",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!(Contains(Q100c,[10])&&(Contains(Q300_1,[1,2])||Contains(Q300_2,[1,2])||Contains(Q300_3,[1,2])||Contains(Q300_4,[1,2])))){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q303",
+                  "type": "MULTI",
+                  "text": "Anh/Chị biết đến/ nghe đến thông tin của Škoda qua những nguồn nào?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quảng cáo trên TV phát giữa các chương trình, không có tùy chọn bỏ qua (skip) (VTV, HTV,…)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Quảng cáo ngoài trời (biển quảng cáo, màn hình LED ngoài trời, quảng cáo tại đường phố, tòa nhà, sân bay…)",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Quảng cáo trong nhà (biển/màn hình quảng cáo trong trung tâm thương mại, thang máy, sảnh tòa nhà…)",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Quảng cáo trên Facebook",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quảng cáo trên Instagram",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Quảng cáo trên TikTok",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "7. Quảng cáo trên Youtube",
+                      "code": "7",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "8. Quảng cáo trên nền tảng truyền hình trực tuyến, có thể bỏ qua (skip) (VieON, VTVGo, FPTPlay, TV360,…)",
+                      "code": "8",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "9. Quảng cáo trên báo điện tử/trang tin tức (VnExpress, Tuổi Trẻ, Dân trí, Thanh Niên,…)",
+                      "code": "9",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "10. Quảng cáo trên ứng dụng Grab",
+                      "code": "10",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "11. Website chính thức của Škoda/đại lý",
+                      "code": "11",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "12. Công cụ tìm kiếm (ví dụ: Google, Bing,…)",
+                      "code": "12",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "13. Người có ảnh hưởng trên mạng xã hội (KOL/KOC/Influencer…)",
+                      "code": "13",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "14. Các website/ diễn đàn đánh giá ô tô",
+                      "code": "14",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "15. Bạn bè, người thân, đồng nghiệp giới thiệu",
+                      "code": "15",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99. Khác (ghi rõ:…)",
+                      "code": "99",
+                      "media": "",
+                      "is_other": true,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q400R1",
+                  "type": "SINGLE",
+                  "text": "Với mỗi dòng xe dưới đây của Skoda, Anh/Chị biết đến trước hay sau khi xem các quảng cáo?\n\n<blue>Slavia</blue>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Đã biết trước khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Biết đến sau khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Hoàn toàn không biết dòng xe này",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q400R2",
+                  "type": "SINGLE",
+                  "text": "Với mỗi dòng xe dưới đây của Skoda, Anh/Chị biết đến trước hay sau khi xem các quảng cáo?\n\n<blue>Kushaq</blue>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Đã biết trước khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Biết đến sau khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Hoàn toàn không biết dòng xe này",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q400R3",
+                  "type": "SINGLE",
+                  "text": "Với mỗi dòng xe dưới đây của Skoda, Anh/Chị biết đến trước hay sau khi xem các quảng cáo?\n\n<blue>Karoq</blue>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Đã biết trước khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Hoàn toàn không biết dòng xe này",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q400R4",
+                  "type": "SINGLE",
+                  "text": "Với mỗi dòng xe dưới đây của Skoda, Anh/Chị biết đến trước hay sau khi xem các quảng cáo?\n\n<blue>Kodiaq</blue>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Đã biết trước khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Biết đến sau khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Hoàn toàn không biết dòng xe này",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q400R5",
+                  "type": "SINGLE",
+                  "text": "Với mỗi dòng xe dưới đây của Skoda, Anh/Chị biết đến trước hay sau khi xem các quảng cáo?\n\n<blue>Octavia</blue>",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Đã biết trước khi xem quảng cáo\\n(không tính lần xem trong khảo sát)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Hoàn toàn không biết dòng xe này",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q100c,[10])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q401",
+                  "type": "SINGLE_GRID",
+                  "text": "Vui lòng cho biết mức độ đồng ý của Anh/Chị với các nhận định sau về Škoda Slavia.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Hoàn toàn không đồng ý",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Không đồng ý",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Bình thường",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Đồng ý",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Hoàn toàn đồng ý",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Chế tạo chắc chắn, chất lượng",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Cảm giác lái ổn định, mạnh mẽ",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Chi tiết thông minh, thực dụng",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Công nghệ an toàn tiên tiến",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Thiết kế thể hiện gu riêng",
+                      "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. Phù hợp cho những chuyến đi xa cùng gia đình",
+                      "code": "6",
+                      "is_other": false
+                    },
+                    {
+                      "text": "7. Bền bỉ, sử dụng lâu dài",
+                      "code": "7",
+                      "is_other": false
+                    },
+                    {
+                      "text": "8. Giữ giá tốt khi bán lại",
+                      "code": "8",
+                      "is_other": false
+                    },
+                    {
+                      "text": "9. Xứng đáng với mức giá",
+                      "code": "9",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q400R1,[1,2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q402",
+                  "type": "SINGLE",
+                  "text": "Anh/Chị có cân nhắc lựa chọn Škoda Slavia khi mua ô tô trong thời gian tới không?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không mua",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có thể sẽ không mua",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Có thể mua hoặc không mua",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Có thể sẽ mua",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ mua",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Chế tạo chắc chắn, chất lượng",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Cảm giác lái ổn định, mạnh mẽ",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Chi tiết thông minh, thực dụng",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Công nghệ an toàn tiên tiến",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Thiết kế thể hiện gu riêng",
+                      "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. Phù hợp cho những chuyến đi xa cùng gia đình",
+                      "code": "6",
+                      "is_other": false
+                    },
+                    {
+                      "text": "7. Bền bỉ, sử dụng lâu dài",
+                      "code": "7",
+                      "is_other": false
+                    },
+                    {
+                      "text": "8. Giữ giá tốt khi bán lại",
+                      "code": "8",
+                      "is_other": false
+                    },
+                    {
+                      "text": "9. Xứng đáng với mức giá",
+                      "code": "9",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q400R1,[1,2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q403",
+                  "type": "SINGLE_GRID",
+                  "text": "Vui lòng cho biết mức độ đồng ý của Anh/Chị với các nhận định sau về Škoda Kushaq.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Hoàn toàn không đồng ý",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Không đồng ý",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Bình thường",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Đồng ý",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "Hoàn toàn đồng ý",
+                      "code": "5",
+                      "is_other": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Chế tạo chắc chắn, chất lượng",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Cảm giác lái ổn định, mạnh mẽ",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Chi tiết thông minh, thực dụng",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Công nghệ an toàn tiên tiến",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Thiết kế thể hiện gu riêng",
+                      "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. Phù hợp cho những chuyến đi xa cùng gia đình",
+                      "code": "6",
+                      "is_other": false
+                    },
+                    {
+                      "text": "7. Bền bỉ, sử dụng lâu dài",
+                      "code": "7",
+                      "is_other": false
+                    },
+                    {
+                      "text": "8. Giữ giá tốt khi bán lại",
+                      "code": "8",
+                      "is_other": false
+                    },
+                    {
+                      "text": "9. Xứng đáng với mức giá",
+                      "code": "9",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "flip_table": false,
+                    "two_state": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q400R2,[1,2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q404",
+                  "type": "SINGLE",
+                  "text": "Anh/Chị có cân nhắc lựa chọn Škoda Kushaq khi mua ô tô trong thời gian tới không?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không mua",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có thể sẽ không mua",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Có thể mua hoặc không mua",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Có thể sẽ mua",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ mua",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [
+                    {
+                      "text": "1. Chế tạo chắc chắn, chất lượng",
+                      "code": "1",
+                      "is_other": false
+                    },
+                    {
+                      "text": "2. Cảm giác lái ổn định, mạnh mẽ",
+                      "code": "2",
+                      "is_other": false
+                    },
+                    {
+                      "text": "3. Chi tiết thông minh, thực dụng",
+                      "code": "3",
+                      "is_other": false
+                    },
+                    {
+                      "text": "4. Công nghệ an toàn tiên tiến",
+                      "code": "4",
+                      "is_other": false
+                    },
+                    {
+                      "text": "5. Thiết kế thể hiện gu riêng",
+                      "code": "5",
+                      "is_other": false
+                    },
+                    {
+                      "text": "6. Phù hợp cho những chuyến đi xa cùng gia đình",
+                      "code": "6",
+                      "is_other": false
+                    },
+                    {
+                      "text": "7. Bền bỉ, sử dụng lâu dài",
+                      "code": "7",
+                      "is_other": false
+                    },
+                    {
+                      "text": "8. Giữ giá tốt khi bán lại",
+                      "code": "8",
+                      "is_other": false
+                    },
+                    {
+                      "text": "9. Xứng đáng với mức giá",
+                      "code": "9",
+                      "is_other": false
+                    }
+                  ],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(Q400R2,[1,2])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "ChapterEnd",
+              "name": "ChapterEnd",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HinhAnh",
+                  "type": "MEDIA",
+                  "text": "Anh chị vui lòng chọn hình ảnh bằng lái / cà vẹt xe / hình xe đang sở hữu",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1",
+                  "max": "1",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "PVV",
+                  "type": "OPEN",
+                  "text": "Ghi nhận tên PVV giới thiệu",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "End",
+                  "type": "EMPTY",
+                  "text": "CẢM ƠN ANH/CHỊ ĐÃ HOÀN THÀNH KHẢO SÁT",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            }
+          ]
         }
       ]
     }
