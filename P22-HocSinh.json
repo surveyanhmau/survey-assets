@@ -3244,7 +3244,7 @@
                 }
               ],
               "topics": [],
-              "min": "1",
+              "min": "3",
               "max": "3",
               "unit": "",
               "display_columns": 1,
@@ -3600,6 +3600,14 @@
                   "media": "",
                   "is_other": true,
                   "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "98. Không cần hình thức hỗ trợ nào kể trên",
+                  "code": "98",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": true,
                   "is_header": false
                 }
               ],
