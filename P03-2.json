@@ -5,7 +5,7 @@
       "id": "Root",
       "name": "Root",
       "record": false,
-      "hide_back": true,
+      "hide_back": false,
       "random_question": false,
       "on_enter": "",
       "loop": {
@@ -1167,14 +1167,7 @@
           "logic": {
             "on_enter": "",
             "on_next": "",
-            "rules": [
-              {
-                "condition": "!Contains(CurrentQuestion(),[10])",
-                "action": "Hard",
-                "message": "Dựa trên những thông tin bạn đã cung cấp, hiện tại bạn không thuộc nhóm đối tượng phù hợp cho nghiên cứu này. Xin cảm ơn bạn đã dành thời gian tham gia khảo sát.",
-                "goto": ""
-              }
-            ]
+            "rules": []
           },
           "conjoint": {},
           "number_grid": {},
