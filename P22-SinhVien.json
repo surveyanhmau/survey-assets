@@ -2171,7 +2171,7 @@
               ],
               "topics": [],
               "min": "1",
-              "max": "3",
+              "max": "99",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -2491,7 +2491,7 @@
               ],
               "topics": [],
               "min": "1",
-              "max": "3",
+              "max": "999",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -2579,7 +2579,7 @@
               ],
               "topics": [],
               "min": "1",
-              "max": "3",
+              "max": "999",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -2591,7 +2591,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "FilterAnswerByAnswer(Q403b,Q403a);\nAnswerVisible(Q403b,[99],true,false);",
+                "on_enter": "if(Contains(Q403a,[98])){QuestionHide()};\nFilterAnswerByAnswer(Q403b,Q403a);\nAnswerVisible(Q403b,[99],true,false);",
                 "on_next": "",
                 "rules": []
               },
@@ -3580,7 +3580,7 @@
             {
               "id": "Q605",
               "type": "MULTI",
-              "text": "Theo bạn, để chuẩn bị tốt hơn cho công việc sau khi tốt nghiệp, những kiến thức và kỹ năng quan trọng nào liên quan đến AI bạn cần được trang bị là gì?",
+              "text": "Theo bạn, để chuẩn bị tốt hơn cho công việc sau khi tốt nghiệp, bạn cần được trang bị những kiến thức và kỹ năng quan trọng nào liên quan đến AI?",
               "note": "",
               "media": "",
               "record": false,
