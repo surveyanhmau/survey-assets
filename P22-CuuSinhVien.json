@@ -135,7 +135,7 @@
             {
               "id": "S1",
               "type": "SINGLE",
-              "text": "Vui lòng cho biết khu vực bạn sinh sống hiện tại?",
+              "text": "Vui lòng cho biết khu vực bạn sinh sống hiện tại? (tính theo đơn vị hành chính trước sát nhập ngày 1/7/2025)",
               "note": "",
               "media": "",
               "record": false,
@@ -2531,7 +2531,7 @@
                 }
               ],
               "topics": [],
-              "min": "1",
+              "min": "3",
               "max": "3",
               "unit": "",
               "display_columns": 1,
