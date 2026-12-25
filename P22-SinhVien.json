@@ -3865,7 +3865,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "if(!Contains(S13,[2])){QuestionHide()};",
+                "on_enter": "",
                 "on_next": "",
                 "rules": []
               },
