@@ -1406,7 +1406,7 @@
               "realcam": false,
               "options": {
                 "answer_random": false,
-                "topic_random": false,
+                "topic_random": true,
                 "flip_table": false,
                 "two_state": false
               },
@@ -1531,7 +1531,7 @@
               "realcam": false,
               "options": {
                 "answer_random": false,
-                "topic_random": false,
+                "topic_random": true,
                 "flip_table": false,
                 "two_state": false
               },
@@ -1656,7 +1656,7 @@
               "realcam": false,
               "options": {
                 "answer_random": false,
-                "topic_random": false,
+                "topic_random": true,
                 "flip_table": false,
                 "two_state": false
               },
@@ -1849,7 +1849,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -2011,7 +2011,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -2100,50 +2100,43 @@
             {
               "id": "Q302",
               "type": "SINGLE",
-              "text": "Bạn tìm được công việc đầu tiên bằng cách nào?",
+              "text": "Bạn tìm được công việc đầu tiên thông qua đâu?",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Trường giới thiệu việc làm (kể cả qua ngày hội việc làm, hội thảo tuyển dụng, mạng lưới cựu sinh viên của trường)",
+                  "text": "1. Kênh hỗ trợ việc làm của trường (trung tâm hướng nghiệp, ngày hội việc làm, hội thảo tuyển dụng...)",
                   "code": "1",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "2. Thực tập do trường tổ chức hoặc giới thiệu",
+                  "text": "2. Chương trình thực tập do trường tổ chức hoặc kết nối với doanh nghiệp",
                   "code": "2",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "3. Thực tập tự tìm (không do trường giới thiệu)",
+                  "text": "3. Tự tìm kiếm và ứng tuyển (thông qua website tuyển dụng, mạng xã hội, website công ty...)",
                   "code": "3",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "4. Tự ứng tuyển công ty",
+                  "text": "4. Bạn bè, người quen giới thiệu",
                   "code": "4",
                   "media": "",
                   "is_other": false,
                   "is_header": false
                 },
                 {
-                  "text": "5. Bạn bè, người quen giới thiệu",
+                  "text": "5. Gia đình hoặc người thân giới thiệu",
                   "code": "5",
-                  "media": "",
-                  "is_other": false,
-                  "is_header": false
-                },
-                {
-                  "text": "6. Gia đình giới thiệu",
-                  "code": "6",
                   "media": "",
                   "is_other": false,
                   "is_header": false
@@ -2342,7 +2335,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -2454,7 +2447,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -2558,7 +2551,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -2938,7 +2931,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -3033,7 +3026,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -3153,7 +3146,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -3337,7 +3330,7 @@
               "realtime": false,
               "realcam": false,
               "options": {
-                "answer_random": false,
+                "answer_random": true,
                 "search": false
               },
               "logic": {
@@ -3398,7 +3391,7 @@
             {
               "id": "HinhAnh",
               "type": "MEDIA",
-              "text": "Anh/chị/bạn hãy cho chúng tôi một trong các hình ảnh dưới đây một trong các hình ảnh dưới đây để xác minh thông tin anh/chị/ bạn đã từng theo học đại học (hình ảnh chụp tại trường/đồng phục trường, bằng tốt nghiệp, thẻ sinh viên, bảng điểm, giấy tờ xác nhận học tập)",
+              "text": "Anh/chị/bạn hãy cho chúng tôi một trong các hình ảnh dưới đây để xác minh thông tin anh/chị/ bạn đã từng theo học đại học (hình ảnh chụp tại trường/đồng phục trường, bằng tốt nghiệp, thẻ sinh viên, bảng điểm, giấy tờ xác nhận học tập).",
               "note": "",
               "media": "",
               "record": false,
