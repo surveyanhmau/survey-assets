@@ -31,7 +31,7 @@
             {
               "id": "HD1",
               "type": "EMPTY",
-              "text": "Xin chào,\nChúng tôi đang thực hiện một nghiên cứu nhằm tìm hiểu suy nghĩ và kỳ vọng của học sinh đối với các trường Đại học tại Việt Nam.\nRất mong bạn dành khoảng 15–20 phút để tham gia khảo sát và chia sẻ ý kiến của mình.\nMọi thông tin bạn cung cấp sẽ được bảo mật và chỉ sử dụng cho mục đích nghiên cứu. Không có câu trả lời đúng hay sai; chúng tôi mong muốn ghi nhận ý kiến và quan điểm thực tế của bạn.\nXin chân thành cảm ơn sự hợp tác của Bạn!",
+              "text": "Xin chào,\nChúng tôi đang thực hiện một nghiên cứu nhằm tìm hiểu suy nghĩ và kỳ vọng của học sinh đối với các trường Đại học tại Việt Nam.\nRất mong bạn dành khoảng 15–20 phút để tham gia khảo sát và chia sẻ ý kiến của mình.\nMọi thông tin bạn cung cấp sẽ được bảo mật và chỉ sử dụng cho mục đích nghiên cứu. Không có câu trả lời đúng hay sai; chúng tôi mong muốn ghi nhận ý kiến và quan điểm thực tế của bạn.\nXin chân thành cảm ơn sự hợp tác của Bạn!\nLưu ý:\nKhảo sát chỉ dành cho thuê bao là học sinh nhận được tin nhắn từ tổng đài Vinaphone.\nMỗi thuê bao chỉ được tham gia khảo sát 1 lần.",
               "note": "",
               "media": "",
               "record": false,
@@ -55,6 +55,59 @@
                 "on_enter": "",
                 "on_next": "",
                 "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "Q1",
+              "type": "SINGLE",
+              "text": "Bằng việc lựa chọn “Đồng ý” dưới đây, bạn xác nhận đã đọc, hiểu các thông tin giới thiệu và tự nguyện đồng ý tham gia khảo sát.",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Đồng ý",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không đồng ý",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[2])",
+                    "action": "Hard",
+                    "message": "ĐÓNG",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
@@ -4580,6 +4633,59 @@
               "form": {}
             },
             {
+              "id": "Q2",
+              "type": "SINGLE",
+              "text": "Bằng việc lựa chọn “Đồng ý” dưới đây, bạn xác nhận đồng ý cung cấp số điện thoại để nhận quà tặng sau khi hoàn thành khảo sát.",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Đồng ý",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không đồng ý",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[2])",
+                    "action": "Hard",
+                    "message": "ĐÓNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
               "id": "SDT",
               "type": "NUMBER",
               "text": "Xin hãy cung cấp số điện thoại để chúng tôi liên hệ nếu cần bố sung thông tin",
@@ -4621,7 +4727,7 @@
             {
               "id": "End",
               "type": "EMPTY",
-              "text": "Cảm ơn bạn đã tham gia khảo sát!",
+              "text": "Chúng tôi sẽ kiểm tra thông tin bạn cung cấp, nếu thông tin hợp lệ, chúng tôi sẽ gửi mã nạp card điện thoại đến bạn trong vòng 72 giờ. Nếu có bất kỳ thắc mắc gì, hãy liên hệ với chúng tôi qua Email: support@gcomm-global.com hoặc Số Điện Thoại: +84-869069488.\nGiờ làm việc: 9:00 - 17:30 (Thứ Hai đến Thứ Sáu)\nCảm ơn bạn đã tham gia khảo sát!",
               "note": "",
               "media": "",
               "record": false,
