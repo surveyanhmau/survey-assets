@@ -16,78 +16,6 @@
       "questions": [],
       "children": [
         {
-          "id": "Recruit",
-          "name": "Recruit",
-          "record": false,
-          "hide_back": false,
-          "random_question": false,
-          "on_enter": "",
-          "loop": {
-            "enabled_loop": false,
-            "loop_random": false,
-            "iterations": []
-          },
-          "questions": [
-            {
-              "id": "TenPVV",
-              "type": "OPEN",
-              "text": "Ghi nhân tên  PVV / người giới thiệu",
-              "note": "",
-              "media": "",
-              "record": false,
-              "readonly": false,
-              "answers": [],
-              "topics": [],
-              "min": "",
-              "max": "",
-              "unit": "",
-              "display_columns": 1,
-              "no_answer": false,
-              "integer_only": true,
-              "realtime": false,
-              "realcam": false,
-              "options": {
-                "answer_random": false,
-                "topic_random": false,
-                "search": false
-              },
-              "logic": {
-                "on_enter": "",
-                "on_next": "",
-                "rules": []
-              },
-              "conjoint": {},
-              "number_grid": {},
-              "form": {
-                "fields": [
-                  {
-                    "code": "1",
-                    "text": "Họ và tên đáp viên",
-                    "type": "text"
-                  },
-                  {
-                    "code": "2",
-                    "text": "Địa chỉ",
-                    "type": "text"
-                  },
-                  {
-                    "code": "3",
-                    "text": "Số điện thoại",
-                    "type": "number",
-                    "unit": ""
-                  },
-                  {
-                    "code": "4",
-                    "text": "Tên PVV",
-                    "type": "text"
-                  }
-                ]
-              }
-            }
-          ],
-          "children": []
-        },
-        {
           "id": "Chapter1",
           "name": "Chapter1",
           "record": false,
@@ -251,7 +179,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(CurrentQuestion(),[3,5,7,10,11,12,97])",
+                    "condition": "!Contains(CurrentQuestion(),[9])",
                     "action": "Hard",
                     "message": "ĐÓNG",
                     "goto": ""
