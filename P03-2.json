@@ -141,7 +141,7 @@
               "is_header": false
             },
             {
-              "text": "99. Khác (vui lòng ghi rõ:…)",
+              "text": "99. Khác",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -981,7 +981,7 @@
         {
           "id": "Q100b",
           "type": "OPEN_GRID",
-          "text": "Ngoài thương hiệu vừa nêu, Anh/Chị còn biết những thương hiệu ô tô nào khác?",
+          "text": "Ngoài thương hiệu vừa nêu, Anh/Chị còn biết những thương hiệu ô tô nào khác?\n(Anh/Chị vui lòng nhập ít nhất 1 thương hiệu. Có thể để trống các ô còn lại nếu không biết thêm thương hiệu nào khác.)",
           "note": "",
           "media": "",
           "record": false,
@@ -1039,7 +1039,7 @@
           "readonly": false,
           "answers": [
             {
-              "text": "1. Ford",
+              "text": "Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
@@ -1047,7 +1047,7 @@
               "is_header": false
             },
             {
-              "text": "2. Vinfast",
+              "text": "Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
@@ -1055,7 +1055,7 @@
               "is_header": false
             },
             {
-              "text": "3. Geely",
+              "text": "Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
@@ -1063,7 +1063,7 @@
               "is_header": false
             },
             {
-              "text": "4. Toyota",
+              "text": "Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
@@ -1071,7 +1071,7 @@
               "is_header": false
             },
             {
-              "text": "5. Honda",
+              "text": "Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
@@ -1079,7 +1079,7 @@
               "is_header": false
             },
             {
-              "text": "6. Hyundai",
+              "text": "Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
@@ -1087,7 +1087,7 @@
               "is_header": false
             },
             {
-              "text": "7. Mazda",
+              "text": "Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
@@ -1095,7 +1095,7 @@
               "is_header": false
             },
             {
-              "text": "8. Kia",
+              "text": "Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
@@ -1103,7 +1103,7 @@
               "is_header": false
             },
             {
-              "text": "9. Mitsubishi",
+              "text": "Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
@@ -1111,7 +1111,7 @@
               "is_header": false
             },
             {
-              "text": "10. Skoda",
+              "text": "Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
@@ -1119,7 +1119,7 @@
               "is_header": false
             },
             {
-              "text": "11. Suzuki",
+              "text": "Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
@@ -1127,7 +1127,7 @@
               "is_header": false
             },
             {
-              "text": "12. MG",
+              "text": "MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
@@ -1135,7 +1135,7 @@
               "is_header": false
             },
             {
-              "text": "13. BYD",
+              "text": "BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
@@ -1143,7 +1143,7 @@
               "is_header": false
             },
             {
-              "text": "99. Khác (ghi rõ:…)",
+              "text": "Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": true,
@@ -1183,7 +1183,7 @@
           "readonly": false,
           "answers": [
             {
-              "text": "1. Ford",
+              "text": "Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
@@ -1191,7 +1191,7 @@
               "is_header": false
             },
             {
-              "text": "2. Vinfast",
+              "text": "Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
@@ -1199,7 +1199,7 @@
               "is_header": false
             },
             {
-              "text": "3. Geely",
+              "text": "Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
@@ -1207,7 +1207,7 @@
               "is_header": false
             },
             {
-              "text": "4. Toyota",
+              "text": "Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
@@ -1215,7 +1215,7 @@
               "is_header": false
             },
             {
-              "text": "5. Honda",
+              "text": "Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
@@ -1223,7 +1223,7 @@
               "is_header": false
             },
             {
-              "text": "6. Hyundai",
+              "text": "Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
@@ -1231,7 +1231,7 @@
               "is_header": false
             },
             {
-              "text": "7. Mazda",
+              "text": "Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
@@ -1239,7 +1239,7 @@
               "is_header": false
             },
             {
-              "text": "8. Kia",
+              "text": "Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
@@ -1247,7 +1247,7 @@
               "is_header": false
             },
             {
-              "text": "9. Mitsubishi",
+              "text": "Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
@@ -1255,7 +1255,7 @@
               "is_header": false
             },
             {
-              "text": "10. Skoda",
+              "text": "Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
@@ -1263,7 +1263,7 @@
               "is_header": false
             },
             {
-              "text": "11. Suzuki",
+              "text": "Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
@@ -1271,7 +1271,7 @@
               "is_header": false
             },
             {
-              "text": "12. MG",
+              "text": "MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
@@ -1279,7 +1279,7 @@
               "is_header": false
             },
             {
-              "text": "13. BYD",
+              "text": "BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
@@ -1287,7 +1287,7 @@
               "is_header": false
             },
             {
-              "text": "99. Khác (ghi rõ:…)",
+              "text": "Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -1327,98 +1327,98 @@
           "readonly": false,
           "answers": [
             {
-              "text": "1. Ford",
+              "text": "Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "2. Vinfast",
+              "text": "Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "3. Geely",
+              "text": "Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "4. Toyota",
+              "text": "Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "5. Honda",
+              "text": "Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "6. Hyundai",
+              "text": "Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "7. Mazda",
+              "text": "Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "8. Kia",
+              "text": "Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "9. Mitsubishi",
+              "text": "Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "10. Skoda",
+              "text": "Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "11. Suzuki",
+              "text": "Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "12. MG",
+              "text": "MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "13. BYD",
+              "text": "BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
               "is_header": false
             },
             {
-              "text": "99. Khác (ghi rõ:…)",
+              "text": "Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -1484,72 +1484,72 @@
           ],
           "topics": [
             {
-              "text": "1. Ford",
+              "text": "Ford",
               "code": "1",
               "is_other": false
             },
             {
-              "text": "2. Vinfast",
+              "text": "Vinfast",
               "code": "2",
               "is_other": false
             },
             {
-              "text": "3. Geely",
+              "text": "Geely",
               "code": "3",
               "is_other": false
             },
             {
-              "text": "4. Toyota",
+              "text": "Toyota",
               "code": "4",
               "is_other": false
             },
             {
-              "text": "5. Honda",
+              "text": "Honda",
               "code": "5",
               "is_other": false
             },
             {
-              "text": "6. Hyundai",
+              "text": "Hyundai",
               "code": "6",
               "is_other": false
             },
             {
-              "text": "7. Mazda",
+              "text": "Mazda",
               "code": "7",
               "is_other": false
             },
             {
-              "text": "8. Kia",
+              "text": "Kia",
               "code": "8",
               "is_other": false
             },
             {
-              "text": "9. Mitsubishi",
+              "text": "Mitsubishi",
               "code": "9",
               "is_other": false
             },
             {
-              "text": "10. Skoda",
+              "text": "Skoda",
               "code": "10",
               "is_other": false
             },
             {
-              "text": "11. Suzuki",
+              "text": "Suzuki",
               "code": "11",
               "is_other": false
             },
             {
-              "text": "12. MG",
+              "text": "MG",
               "code": "12",
               "is_other": false
             },
             {
-              "text": "13. BYD",
+              "text": "BYD",
               "code": "13",
               "is_other": false
             },
             {
-              "text": "99. Khác (ghi rõ:…)",
+              "text": "Khác (ghi rõ:…)",
               "code": "99",
               "is_other": false
             }
@@ -1580,7 +1580,7 @@
         {
           "id": "Q101a",
           "type": "SINGLE",
-          "text": "Vui lòng cho biết \"Anh/Chị hiện có đang sỡ hữu ô tô không?",
+          "text": "Vui lòng cho biết Anh/Chị hiện có đang sỡ hữu ô tô không?",
           "note": "",
           "media": "",
           "record": false,
@@ -1633,7 +1633,7 @@
           "readonly": false,
           "answers": [
             {
-              "text": "1. Ford",
+              "text": "Ford",
               "code": "1",
               "media": "ford.png",
               "is_other": false,
@@ -1641,7 +1641,7 @@
               "is_header": false
             },
             {
-              "text": "2. Vinfast",
+              "text": "Vinfast",
               "code": "2",
               "media": "vinfast.png",
               "is_other": false,
@@ -1649,7 +1649,7 @@
               "is_header": false
             },
             {
-              "text": "3. Geely",
+              "text": "Geely",
               "code": "3",
               "media": "geely.png",
               "is_other": false,
@@ -1657,7 +1657,7 @@
               "is_header": false
             },
             {
-              "text": "4. Toyota",
+              "text": "Toyota",
               "code": "4",
               "media": "toyota.png",
               "is_other": false,
@@ -1665,7 +1665,7 @@
               "is_header": false
             },
             {
-              "text": "5. Honda",
+              "text": "Honda",
               "code": "5",
               "media": "honda.png",
               "is_other": false,
@@ -1673,7 +1673,7 @@
               "is_header": false
             },
             {
-              "text": "6. Hyundai",
+              "text": "Hyundai",
               "code": "6",
               "media": "huyndai.png",
               "is_other": false,
@@ -1681,7 +1681,7 @@
               "is_header": false
             },
             {
-              "text": "7. Mazda",
+              "text": "Mazda",
               "code": "7",
               "media": "mazda.png",
               "is_other": false,
@@ -1689,7 +1689,7 @@
               "is_header": false
             },
             {
-              "text": "8. Kia",
+              "text": "Kia",
               "code": "8",
               "media": "kia.png",
               "is_other": false,
@@ -1697,7 +1697,7 @@
               "is_header": false
             },
             {
-              "text": "9. Mitsubishi",
+              "text": "Mitsubishi",
               "code": "9",
               "media": "mitsu.png",
               "is_other": false,
@@ -1705,7 +1705,7 @@
               "is_header": false
             },
             {
-              "text": "10. Skoda",
+              "text": "Skoda",
               "code": "10",
               "media": "skoda.png",
               "is_other": false,
@@ -1713,7 +1713,7 @@
               "is_header": false
             },
             {
-              "text": "11. Suzuki",
+              "text": "Suzuki",
               "code": "11",
               "media": "suzuki.png",
               "is_other": false,
@@ -1721,7 +1721,7 @@
               "is_header": false
             },
             {
-              "text": "12. MG",
+              "text": "MG",
               "code": "12",
               "media": "mg.png",
               "is_other": false,
@@ -1729,7 +1729,7 @@
               "is_header": false
             },
             {
-              "text": "13. BYD",
+              "text": "BYD",
               "code": "13",
               "media": "byd.png",
               "is_other": false,
@@ -1737,7 +1737,7 @@
               "is_header": false
             },
             {
-              "text": "99. Khác (ghi rõ:…)",
+              "text": "Khác (ghi rõ:…)",
               "code": "99",
               "media": "",
               "is_other": false,
@@ -1766,6 +1766,161 @@
           "conjoint": {},
           "number_grid": {},
           "form": {}
+        },
+        {
+          "id": "Q102a",
+          "type": "MULTI_GRID",
+          "text": "Dưới đây là một số tính từ/đặc điểm mô tả thương hiệu. Theo Anh/Chị, 3 tính từ/đặc điểm nào phù hợp nhất với thương hiệu ô tô này?",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "An toàn",
+              "code": "1",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Đáng tin cậy, bền bỉ",
+              "code": "2",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Chất lượng cao",
+              "code": "3",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Vận hành mạnh mẽ",
+              "code": "4",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Thiết kế đẹp, hiện đại",
+              "code": "5",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Sang trọng / Cao cấp",
+              "code": "6",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Tiện nghi, thoải mái",
+              "code": "7",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Rộng rãi, phù hợp với gia đình",
+              "code": "8",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Công nghệ tiên tiến",
+              "code": "9",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Thông minh và tiện dụng",
+              "code": "10",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Tiết kiệm nhiên liệu",
+              "code": "11",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Đáng giá / Giá trị tốt",
+              "code": "12",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Khác biệt",
+              "code": "13",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Trẻ trung",
+              "code": "14",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Chững chạc",
+              "code": "15",
+              "is_other": false,
+              "is_exclusive": false
+            },
+            {
+              "text": "Thương hiệu uy tín",
+              "code": "16",
+              "is_other": false,
+              "is_exclusive": false
+            }
+          ],
+          "topics": [
+            {
+              "text": "Toyota",
+              "code": "4",
+              "is_other": false
+            },
+            {
+              "text": "Honda",
+              "code": "5",
+              "is_other": false
+            },
+            {
+              "text": "Hyundai",
+              "code": "6",
+              "is_other": false
+            },
+            {
+              "text": "Kia",
+              "code": "8",
+              "is_other": false
+            },
+            {
+              "text": "Skoda",
+              "code": "10",
+              "is_other": false
+            }
+          ],
+          "min": "1",
+          "max": "3",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": true,
+            "topic_random": false,
+            "flip_table": true
+          },
+          "logic": {
+            "on_enter": "FilterTopicByAnswer(CurrentQuestion(),Q100c)",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
         }
       ],
       "children": [
@@ -1775,7 +1930,7 @@
           "record": false,
           "hide_back": false,
           "random_question": false,
-          "on_enter": "FilterLoopByAnswer(CurrentChapter(),Q100c)",
+          "on_enter": "ChapterHide();\nFilterLoopByAnswer(CurrentChapter(),Q100c);",
           "loop": {
             "enabled_loop": true,
             "loop_random": false,
@@ -1813,7 +1968,7 @@
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. An toàn",
+                  "text": "An toàn",
                   "code": "1",
                   "media": "",
                   "is_other": false,
@@ -1821,7 +1976,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "2. Đáng tin cậy, bền bỉ",
+                  "text": "Đáng tin cậy, bền bỉ",
                   "code": "2",
                   "media": "",
                   "is_other": false,
@@ -1829,7 +1984,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "3. Chất lượng cao",
+                  "text": "Chất lượng cao",
                   "code": "3",
                   "media": "",
                   "is_other": false,
@@ -1837,7 +1992,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "4. Vận hành mạnh mẽ",
+                  "text": "Vận hành mạnh mẽ",
                   "code": "4",
                   "media": "",
                   "is_other": false,
@@ -1845,7 +2000,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "5. Thiết kế đẹp, hiện đại",
+                  "text": "Thiết kế đẹp, hiện đại",
                   "code": "5",
                   "media": "",
                   "is_other": false,
@@ -1853,7 +2008,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "6. Sang trọng / Cao cấp",
+                  "text": "Sang trọng / Cao cấp",
                   "code": "6",
                   "media": "",
                   "is_other": false,
@@ -1861,7 +2016,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "7. Tiện nghi, thoải mái",
+                  "text": "Tiện nghi, thoải mái",
                   "code": "7",
                   "media": "",
                   "is_other": false,
@@ -1869,7 +2024,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "8. Rộng rãi, phù hợp với gia đình",
+                  "text": "Rộng rãi, phù hợp với gia đình",
                   "code": "8",
                   "media": "",
                   "is_other": false,
@@ -1877,7 +2032,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "9. Công nghệ tiên tiến",
+                  "text": "Công nghệ tiên tiến",
                   "code": "9",
                   "media": "",
                   "is_other": false,
@@ -1885,7 +2040,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "10. Thông minh và tiện dụng",
+                  "text": "Thông minh và tiện dụng",
                   "code": "10",
                   "media": "",
                   "is_other": false,
@@ -1893,7 +2048,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "11. Tiết kiệm nhiên liệu",
+                  "text": "Tiết kiệm nhiên liệu",
                   "code": "11",
                   "media": "",
                   "is_other": false,
@@ -1901,7 +2056,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "12. Đáng giá / Giá trị tốt",
+                  "text": "Đáng giá / Giá trị tốt",
                   "code": "12",
                   "media": "",
                   "is_other": false,
@@ -1909,7 +2064,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "13. Khác biệt",
+                  "text": "Khác biệt",
                   "code": "13",
                   "media": "",
                   "is_other": false,
@@ -1917,7 +2072,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "14. Trẻ trung",
+                  "text": "Trẻ trung",
                   "code": "14",
                   "media": "",
                   "is_other": false,
@@ -1925,7 +2080,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "15. Chững chạc",
+                  "text": "Chững chạc",
                   "code": "15",
                   "media": "",
                   "is_other": false,
@@ -1933,7 +2088,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "16. Thương hiệu uy tín",
+                  "text": "Thương hiệu uy tín",
                   "code": "16",
                   "media": "",
                   "is_other": false,
@@ -1941,7 +2096,7 @@
                   "is_header": false
                 },
                 {
-                  "text": "99. Khác (ghi rõ: …)",
+                  "text": "Khác (ghi rõ: …)",
                   "code": "99",
                   "media": "",
                   "is_other": true,
@@ -1980,7 +2135,7 @@
           "record": false,
           "hide_back": false,
           "random_question": false,
-          "on_enter": "FilterLoopByAnswer(CurrentChapter(),Q100c)",
+          "on_enter": "FilterLoopByAnswer(CurrentChapter(),Q100c);",
           "loop": {
             "enabled_loop": true,
             "loop_random": false,
@@ -2045,87 +2200,87 @@
               ],
               "topics": [
                 {
-                  "text": "1. An toàn cho người lái, gia đình",
+                  "text": "An toàn cho người lái, gia đình",
                   "code": "1",
                   "is_other": false
                 },
                 {
-                  "text": "2. Chất lượng cao, bền bỉ",
+                  "text": "Chất lượng cao, bền bỉ",
                   "code": "2",
                   "is_other": false
                 },
                 {
-                  "text": "3. Tiết kiệm nhiên liệu, chi phí",
+                  "text": "Tiết kiệm nhiên liệu, chi phí",
                   "code": "3",
                   "is_other": false
                 },
                 {
-                  "text": "4. Giá trị bán lại tốt",
+                  "text": "Giá trị bán lại tốt",
                   "code": "4",
                   "is_other": false
                 },
                 {
-                  "text": "5. Trải nghiệm lái xe thoải mái",
+                  "text": "Trải nghiệm lái xe thoải mái",
                   "code": "5",
                   "is_other": false
                 },
                 {
-                  "text": "6. Đại lý và hậu mãi thuận tiện",
+                  "text": "Đại lý và hậu mãi thuận tiện",
                   "code": "6",
                   "is_other": false
                 },
                 {
-                  "text": "7. Trang bị an toàn đầy đủ",
+                  "text": "Trang bị an toàn đầy đủ",
                   "code": "7",
                   "is_other": false
                 },
                 {
-                  "text": "8. Không gian nội thất rộng rãi, tiện dụng",
+                  "text": "Không gian nội thất rộng rãi, tiện dụng",
                   "code": "8",
                   "is_other": false
                 },
                 {
-                  "text": "9. Thiết kế ngoại thất đẹp, thu hút",
+                  "text": "Thiết kế ngoại thất đẹp, thu hút",
                   "code": "9",
                   "is_other": false
                 },
                 {
-                  "text": "10. Nội thất hiện đại, cao cấp",
+                  "text": "Nội thất hiện đại, cao cấp",
                   "code": "10",
                   "is_other": false
                 },
                 {
-                  "text": "11. Công nghệ giải trí, kết nối tiên tiến",
+                  "text": "Công nghệ giải trí, kết nối tiên tiến",
                   "code": "11",
                   "is_other": false
                 },
                 {
-                  "text": "12. Nhiều phiên bản và màu sắc",
+                  "text": "Nhiều phiên bản và màu sắc",
                   "code": "12",
                   "is_other": false
                 },
                 {
-                  "text": "13. Thương hiệu uy tín, đáng tin cậy",
+                  "text": "Thương hiệu uy tín, đáng tin cậy",
                   "code": "13",
                   "is_other": false
                 },
                 {
-                  "text": "14. Phù hợp với phong cách sống của tôi",
+                  "text": "Phù hợp với phong cách sống của tôi",
                   "code": "14",
                   "is_other": false
                 },
                 {
-                  "text": "15. Xuất xứ từ một quốc gia tôi yêu thích",
+                  "text": "Xuất xứ từ một quốc gia tôi yêu thích",
                   "code": "15",
                   "is_other": false
                 },
                 {
-                  "text": "16. Nhiều người nổi tiếng sử dụng",
+                  "text": "Nhiều người nổi tiếng sử dụng",
                   "code": "16",
                   "is_other": false
                 },
                 {
-                  "text": "17. Thường xuyên xuất hiện trên truyền thông",
+                  "text": "Thường xuyên xuất hiện trên truyền thông",
                   "code": "17",
                   "is_other": false
                 }
@@ -2172,7 +2327,7 @@
             {
               "id": "HD1",
               "type": "EMPTY",
-              "text": "Giới thiệu với đáp viên: Sau đây, chúng tôi sẽ cho Anh/Chị xem một số hình ảnh quảng cáo đã được lược bỏ các yếu tố nhận diện thương hiệu như tên thương hiệu, logo, tagline,... so với quảng cáo gốc. Vui lòng quan sát kỹ các hình ảnh sau đây và trả lời các câu hỏi dưới đây",
+              "text": "Sau đây, chúng tôi sẽ cho Anh/Chị xem một số hình ảnh quảng cáo đã được lược bỏ các yếu tố nhận diện thương hiệu như tên thương hiệu, logo, tagline,... so với quảng cáo gốc. Vui lòng quan sát kỹ các hình ảnh sau đây và trả lời các câu hỏi dưới đây",
               "note": "",
               "media": "",
               "record": false,
@@ -2452,105 +2607,105 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. Ford",
+                      "text": "Ford",
                       "code": "1",
                       "media": "ford.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "2. Vinfast",
+                      "text": "Vinfast",
                       "code": "2",
                       "media": "vinfast.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "3. Geely",
+                      "text": "Geely",
                       "code": "3",
                       "media": "geely.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "4. Toyota",
+                      "text": "Toyota",
                       "code": "4",
                       "media": "toyota.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "5. Honda",
+                      "text": "Honda",
                       "code": "5",
                       "media": "honda.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "6. Hyundai",
+                      "text": "Hyundai",
                       "code": "6",
                       "media": "huyndai.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "7. Mazda",
+                      "text": "Mazda",
                       "code": "7",
                       "media": "mazda.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "8. Kia",
+                      "text": "Kia",
                       "code": "8",
                       "media": "kia.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "9. Mitsubishi",
+                      "text": "Mitsubishi",
                       "code": "9",
                       "media": "mitsu.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "10. Skoda",
+                      "text": "Skoda",
                       "code": "10",
                       "media": "skoda.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "11. Suzuki",
+                      "text": "Suzuki",
                       "code": "11",
                       "media": "suzuki.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "12. MG",
+                      "text": "MG",
                       "code": "12",
                       "media": "mg.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "13. BYD",
+                      "text": "BYD",
                       "code": "13",
                       "media": "byd.png",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "98. Không biết / không nhớ thương hiệu nào",
+                      "text": "Không biết / không nhớ thương hiệu nào",
                       "code": "98",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "99. Khác (ghi rõ:…)",
+                      "text": "Khác (ghi rõ:…)",
                       "code": "99",
                       "media": "",
                       "is_other": true,
@@ -2589,49 +2744,49 @@
                   "readonly": false,
                   "answers": [
                     {
-                      "text": "1. Slavia",
+                      "text": "Slavia",
                       "code": "1",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "2. Kushaq",
+                      "text": "Kushaq",
                       "code": "2",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "3. Karoq",
+                      "text": "Karoq",
                       "code": "3",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "4. Kodiaq",
+                      "text": "Kodiaq",
                       "code": "4",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "5. Octavia",
+                      "text": "Octavia",
                       "code": "5",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "98. Không biết/không nhớ dòng xe nào",
+                      "text": "Không biết/không nhớ dòng xe nào",
                       "code": "98",
                       "media": "",
                       "is_other": false,
                       "is_header": false
                     },
                     {
-                      "text": "99. Khác (ghi rõ:...)",
+                      "text": "Khác (ghi rõ:...)",
                       "code": "99",
                       "media": "",
                       "is_other": true,
