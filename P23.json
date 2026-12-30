@@ -1,5 +1,5 @@
 {
-  "functions": "function MaSP(){\nvar a=Answer(MSBCH)%2;\nvar b1=\"\";\nvar b2=\"\";\nvaf b3=\"5C7\";\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b1=\"6A8\";b2=\"9B2\";};\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==0)){b1=\"9B2\";b2=\"6A8\";};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==1)){b1=\"9B2\";b2=\"6A8\";};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==0)){b1=\"6A8\";b2=\"9B2\";};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==1)){b1=\"1S5\";b2=\"4R7\";b3=\"\";};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==0)){b1=\"4R7\";b2=\"1S5\";b3=\"\";};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==1)){b1=\"1S5\";b2=\"4R7\";b3=\"\";};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==0)){b1=\"4R7\";b2=\"1S5\";b3=\"\";};\nvar d=[b1,b2,b3];\nreturn d;\n}\nfunction MangSP(){\nvar a=Answer(MSBCH)%2;\nvar b=[1,2,3];\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b=[1,2,3];};\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==0)){b=[2,1,3];};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==1)){b=[2,1,3];};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==0)){b=[1,2,3];};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==1)){b=[4,5];};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==0)){b=[5,4];};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==1)){b=[4,5];};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==0)){b=[5,4];};\nreturn b;\n}",
+  "functions": "function MaSP(){\nvar a=Answer(MSBCH)%2;\nvar b1=\"\";\nvar b2=\"\";\nvar b3=\"5C7\";\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b1=\"6A8\";b2=\"9B2\";};\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==0)){b1=\"9B2\";b2=\"6A8\";};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==1)){b1=\"9B2\";b2=\"6A8\";};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==0)){b1=\"6A8\";b2=\"9B2\";};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==1)){b1=\"1S5\";b2=\"4R7\";b3=\"\";};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==0)){b1=\"4R7\";b2=\"1S5\";b3=\"\";};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==1)){b1=\"1S5\";b2=\"4R7\";b3=\"\";};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==0)){b1=\"4R7\";b2=\"1S5\";b3=\"\";};\nvar d=[b1,b2,b3];\nreturn d;\n}\nfunction MangSP(){\nvar a=Answer(MSBCH)%2;\nvar b=[1,2,3];\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b=[1,2,3];};\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==0)){b=[2,1,3];};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==1)){b=[2,1,3];};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==0)){b=[1,2,3];};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==1)){b=[4,5];};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==0)){b=[5,4];};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==1)){b=[4,5];};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==0)){b=[5,4];};\nreturn b;\n}\nfunction CheckMSBCH(){\nvar a=Answer(MSBCH);\nvar b=0;\nif(((a>=6001)&&(a<=6098))||((a>=60001)&&(a<=60098))){b=1;};\nif(((a>=8001)&&(a<=8098))||((a>=80001)&&(a<=80098))){b=2;};\nreturn b;\n}",
   "chapters": [
     {
       "id": "Root",
@@ -120,7 +120,7 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "((Answer(CurrentQuestion())%1000)>98)||((Answer(CurrentQuestion())%1000)==0)",
+                    "condition": "CheckMSBCH()==0",
                     "action": "Hard",
                     "message": "Mã số bảng câu hỏi không tồn tại",
                     "goto": ""
@@ -282,7 +282,14 @@
               "logic": {
                 "on_enter": "",
                 "on_next": "",
-                "rules": []
+                "rules": [
+                  {
+                    "condition": "!Contains(CurrentQuestion(),[CheckMSBCH()])",
+                    "action": "Hard",
+                    "message": "MSBCH không phù hợp cho khu vực bạn chọn",
+                    "goto": ""
+                  }
+                ]
               },
               "conjoint": {},
               "number_grid": {},
