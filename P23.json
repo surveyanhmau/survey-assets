@@ -1726,7 +1726,71 @@
             "loop_random": false,
             "iterations": []
           },
-          "questions": [],
+          "questions": [
+            {
+              "id": "HD1",
+              "type": "EMPTY",
+              "text": "PVV GIỚI THIỆU:\nHôm nay chúng tôi sẽ mời chị đến đây để nhờ chị thử và đánh giá lần lượt 3 sản phẩm lạp xưởng tươi. Ở đây không có câu trả lời nào là đúng hay sai, chị cảm nhận như thế nào thì cứ thoải mái cho chúng tôi biết ý kiến đánh giá của chị",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "topic_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
+              "id": "HD2",
+              "type": "EMPTY",
+              "text": "Mã số bảng câu hỏi: {0}\nSản phẩm thử lần thứ nhất: {1}\nSản phẩm thử lần thứ hai: {2}\n<no>{3}:</no> {4}",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "var a=Answer(MSBCH)%2;\nvar b0=Answer(MSBCH);\nvar b1=\"\";\nvar b2=\"\";\nvar b3=\"Sản phẩm thử lần thứ ba\";\nvaf b4=\"5C7\";\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b1=}",
+                "on_next": "",
+                "rules": []
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            }
+          ],
           "children": []
         },
         {
