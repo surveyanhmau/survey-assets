@@ -124,12 +124,6 @@
                     "action": "Hard",
                     "message": "Mã số bảng câu hỏi không tồn tại",
                     "goto": ""
-                  },
-                  {
-                    "condition": "((Answer(MSBCH)>6098)&&(Answer(MSBCH)<8001))||((Answer(MSBCH)>8098)&&(Answer(MSBCH)<60001))||((Answer(MSBCH)>60098)&&(Answer(MSBCH)<80001))",
-                    "action": "Hard",
-                    "message": "Mã số bảng câu hỏi không tồn tại",
-                    "goto": ""
                   }
                 ]
               },
