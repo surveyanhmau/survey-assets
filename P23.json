@@ -1782,7 +1782,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "var b0=Answer(MSBCH);\nvar b1=MaSP()[0];\nvar b2=MaSP()[1];\nvar b3=\"\";\nvar b4=\"\";\nif(Contains(S0,[1])){b3=MaSP()[2];b4=\"Sản phẩm thử lần thứ ba:\";}\nSetQuestionText(CurrentQuestion(),[b0,b1,b2,b3,b4]);\nLoopVisible(Chapter1,MangSP());\nLoopRandom(Chapter1,MangSP());",
+                "on_enter": "var b0=Answer(MSBCH);\nvar b1=MaSP()[0];\nvar b2=MaSP()[1];\nvar b3=\"\";\nvar b4=\"\";\nif(Contains(S0,[1])){b3=MaSP()[2];b4=\"Sản phẩm thử lần thứ ba:\";};\nSetQuestionText(CurrentQuestion(),[b0,b1,b2,b3,b4]);\nLoopVisible(Chapter1,MangSP());\nLoopRandom(Chapter1,MangSP());",
                 "on_next": "",
                 "rules": []
               },
