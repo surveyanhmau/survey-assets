@@ -61,6 +61,59 @@
               "form": {}
             },
             {
+              "id": "Q0",
+              "type": "SINGLE",
+              "text": "<1.html>",
+              "note": "",
+              "media": "",
+              "record": false,
+              "readonly": false,
+              "answers": [
+                {
+                  "text": "1. Đồng ý",
+                  "code": "1",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                },
+                {
+                  "text": "2. Không đồng ý",
+                  "code": "2",
+                  "media": "",
+                  "is_other": false,
+                  "is_header": false
+                }
+              ],
+              "topics": [],
+              "min": "",
+              "max": "",
+              "unit": "",
+              "display_columns": 1,
+              "no_answer": false,
+              "integer_only": true,
+              "realtime": false,
+              "realcam": false,
+              "options": {
+                "answer_random": false,
+                "search": false
+              },
+              "logic": {
+                "on_enter": "",
+                "on_next": "",
+                "rules": [
+                  {
+                    "condition": "Contains(CurrentQuestion(),[2])",
+                    "action": "Hard",
+                    "message": "ĐÓNG",
+                    "goto": ""
+                  }
+                ]
+              },
+              "conjoint": {},
+              "number_grid": {},
+              "form": {}
+            },
+            {
               "id": "Q1",
               "type": "SINGLE",
               "text": "Bằng việc lựa chọn “Đồng ý” dưới đây, bạn xác nhận đã đọc, hiểu các thông tin giới thiệu và tự nguyện đồng ý tham gia khảo sát.",
