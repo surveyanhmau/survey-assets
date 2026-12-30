@@ -1,5 +1,5 @@
 {
-  "functions": "",
+  "functions": "function MaSP(){\nvar a=Answer(MSBCH)%2;\nvar b1=\"\";\nvar b2=\"\";\nvaf b3=\"5C7\";\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b1=\"6A8\";b2=\"9B2\";};\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==0)){b1=\"9B2\";b2=\"6A8\";};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==1)){b1=\"9B2\";b2=\"6A8\";};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==0)){b1=\"6A8\";b2=\"9B2\";};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==1)){b1=\"1S5\";b2=\"4R7\";b3=\"\";};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==0)){b1=\"4R7\";b2=\"1S5\";b3=\"\";};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==1)){b1=\"1S5\";b2=\"4R7\";b3=\"\";};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==0)){b1=\"4R7\";b2=\"1S5\";b3=\"\";};\nvar d=[b1,b2,b3];\nreturn d;\n}\nfunction MangSP(){\nvar a=Answer(MSBCH)%2;\nvar b=[1,2,3];\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b=[1,2,3];};\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==0)){b=[2,1,3];};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==1)){b=[2,1,3];};\nif((((Answer(MSBCH)>=8001)&&(Answer(MSBCH)<=8054))||((Answer(MSBCH)>=80001)&&(Answer(MSBCH)<=80054)))&&(a==0)){b=[1,2,3];};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==1)){b=[4,5];};\nif((((Answer(MSBCH)>=6055)&&(Answer(MSBCH)<=6098))||((Answer(MSBCH)>=60055)&&(Answer(MSBCH)<=60098)))&&(a==0)){b=[5,4];};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==1)){b=[4,5];};\nif((((Answer(MSBCH)>=8055)&&(Answer(MSBCH)<=8098))||((Answer(MSBCH)>=80055)&&(Answer(MSBCH)<=80098)))&&(a==0)){b=[5,4];};\nreturn b;\n}",
   "chapters": [
     {
       "id": "Root",
@@ -599,7 +599,7 @@
               "form": {}
             },
             {
-              "id": "Q4b",
+              "id": "S4b",
               "type": "SINGLE",
               "text": "DP auto code class",
               "note": "",
@@ -1728,7 +1728,7 @@
           },
           "questions": [
             {
-              "id": "HD1",
+              "id": "HD01",
               "type": "EMPTY",
               "text": "PVV GIỚI THIỆU:\nHôm nay chúng tôi sẽ mời chị đến đây để nhờ chị thử và đánh giá lần lượt 3 sản phẩm lạp xưởng tươi. Ở đây không có câu trả lời nào là đúng hay sai, chị cảm nhận như thế nào thì cứ thoải mái cho chúng tôi biết ý kiến đánh giá của chị",
               "note": "",
@@ -1760,9 +1760,9 @@
               "form": {}
             },
             {
-              "id": "HD2",
+              "id": "HD02",
               "type": "EMPTY",
-              "text": "Mã số bảng câu hỏi: {0}\nSản phẩm thử lần thứ nhất: {1}\nSản phẩm thử lần thứ hai: {2}\n<no>{3}:</no> {4}",
+              "text": "Mã số bảng câu hỏi: {0}\nSản phẩm thử lần thứ nhất: {1}\nSản phẩm thử lần thứ hai: {2}\n<no>{4}</no> {3}",
               "note": "",
               "media": "",
               "record": false,
@@ -1782,7 +1782,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "var a=Answer(MSBCH)%2;\nvar b0=Answer(MSBCH);\nvar b1=\"\";\nvar b2=\"\";\nvar b3=\"Sản phẩm thử lần thứ ba\";\nvaf b4=\"5C7\";\nif(((Answer(MSBCH)<=6054)||((Answer(MSBCH)>=60001)&&(Answer(MSBCH)<=60054)))&&(a==1)){b1=}",
+                "on_enter": "var b0=Answer(MSBCH);\nvar b1=MaSP()[0];\nvar b2=MaSP()[1];\nvar b3=\"\";\nvar b4=\"\";\nif(Contains(S0,[1])){b3=MaSP()[2];b4=\"Sản phẩm thử lần thứ ba:\";}\nSetQuestionText(CurrentQuestion(),[b0,b1,b2,b3,b4]);\nLoopVisible(Chapter1,MangSP());\nLoopRandom(Chapter1,MangSP());",
                 "on_next": "",
                 "rules": []
               },
@@ -1791,7 +1791,2555 @@
               "form": {}
             }
           ],
-          "children": []
+          "children": [
+            {
+              "id": "Chapter1",
+              "name": "Chapter1",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": true,
+                "loop_random": false,
+                "iterations": [
+                  {
+                    "name": "6A8",
+                    "index": 1
+                  },
+                  {
+                    "name": "9B2",
+                    "index": 2
+                  },
+                  {
+                    "name": "5C7",
+                    "index": 3
+                  },
+                  {
+                    "name": "1S5",
+                    "index": 4
+                  },
+                  {
+                    "name": "4R7",
+                    "index": 5
+                  }
+                ]
+              },
+              "questions": [
+                {
+                  "id": "MaSP",
+                  "type": "OPEN",
+                  "text": "Mã sản phẩm thử",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": true,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetAnswer(CurrentQuestion(),LoopName());",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD1",
+                  "type": "EMPTY",
+                  "text": "PVV ĐI LẤY ĐĨA ĐỰNG 1 CÂY LẠP XƯỞNG TRƯỚC KHI CHIÊN, 1 LY NƯỚC VÀ 1 DĨA CỦ ĐẬU\nDÙNG GIẤY THẤM KHÔ BỀ MẶT CÂY LẠP XƯỞNG TRÁNH ĐỌNG NƯỚC TRÊN THÂN LẠP XƯỞNG TRƯỚC KHI MANG LÊN CHO ĐÁP VIÊN. \n\nLƯU Ý: PVV DỰA VÀO TUỔI CỦA ĐÁP VIÊN ĐỂ XƯNG HÔ CHO PHÙ HỢP\nPVV nói : \"Bây giờ mời chị đánh giá sản phẩm lạp xưởng thứ nhất. Trước tiên là đánh giá cảm quan về sản phẩm trước khi chiên\"",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q1",
+                  "type": "SINGLE",
+                  "text": "Dựa trên quan sát tổng thể, Chị THÍCH HAY KHÔNG THÍCH về ngoại quan của cây lạp xưởng này?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không thích",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không thích",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không thích cũng không ghét",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Thích",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Rất thích",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q2",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về MÀU SẮC của cây lạp xưởng này như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá nhạt so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi nhạt so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi sậm/đậm so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá sậm/đậm so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD2",
+                  "type": "EMPTY",
+                  "text": "PVV NÓI : \n\"Mời chị dùng củ đậu & uống nước lọc để tráng vị trước khi ăn thử lạp xưởng. Bây giờ tôi sẽ đi lấy sản phẩm nhé.\"\nSAU KHI ĐV ĐÃ ĂN CỦ ĐẬU & UỐNG NƯỚC XONG RỒI PVV MỚI ĐI CẤT ĐĨA ĐỰNG LẠP XƯỞNG CHƯA CHIÊN & LẤY MẪU THỬ ĐÃ CHIÊN TƯƠNG ỨNG VỚI MÃ ROTATION.\n",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD3",
+                  "type": "EMPTY",
+                  "text": "PVV nói : \n\"Bây giờ Chị hãy quan sát và đánh giá cảm quan về sản phẩm lạp xưởng này sau khi chiên\"",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q3",
+                  "type": "SINGLE",
+                  "text": "Dựa trên quan sát, Chị THÍCH HAY KHÔNG THÍCH về sản phẩm lạp xưởng này sau khi chiên?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không thích",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không thích",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không thích cũng không ghét",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Thích",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Rất thích",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q4",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về MÀU SẮC của cây lạp xưởng này sau khi chiên như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá nhạt so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi nhạt so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi sậm/đậm so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá sậm/đậm so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q5",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về ĐỘ BÓNG/MỌNG của vỏ ngoài cây lạp xưởng này sau khi chiên như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá ít bóng/mọng so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi ít bóng/mọng so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi bóng/mọng so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá bóng/mọng so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD4",
+                  "type": "EMPTY",
+                  "text": "PVV nói : \n\"Bây giờ mời Chị ăn thử một nửa/1/3 cây lạp xưởng này và cảm nhận”",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q6",
+                  "type": "SINGLE",
+                  "text": "Nhìn chung, Chị THÍCH HAY KHÔNG THÍCH sản phẩm lạp xưởng này sau khi ăn thử?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không thích",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không thích",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không thích cũng không ghét",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Thích",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Rất thích",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(Q6,[1,2,3])",
+                        "action": "Goto",
+                        "message": "",
+                        "goto": "Q7b"
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q7a",
+                  "type": "OPEN",
+                  "text": "Có điểm nào chị THÍCH về cây lạp xưởng này sau khi ăn (ví dụ mùi thơm, vị ngọt, vị mặn, độ cứng/ mềm, cảm giác khi nhai…)? Còn gì nữa không ?",
+                  "note": "PROBE HẾT Ý \nPVV GHI LẠI HẾT TẤT CẢ CÁC Ý THÍCH CỦA ĐÁP VIÊN TRƯỚC, SAU ĐÓ LÀM RÕ CHO TỪNG Ý",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(Q6,[1,2,3])",
+                        "action": "Goto",
+                        "message": "",
+                        "goto": "Q8"
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q7b",
+                  "type": "OPEN",
+                  "text": "Điểm nào chị KHÔNG THÍCH, dù là nhỏ nhất về cây lạp xưởng này sau khi ăn (ví dụ mùi thơm, vị ngọt, vị mặn, độ cứng/ mềm, cảm giác khi nhai…)? Còn gì nữa không ?",
+                  "note": "PROBE HẾT Ý \nPVV GHI LẠI HẾT TẤT CẢ CÁC Ý  KHÔNG THÍCH CỦA ĐÁP VIÊN TRƯỚC, SAU ĐÓ LÀM RÕ CHO TỪNG Ý",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "Contains(Q6,[1,2,3])",
+                        "action": "Goto",
+                        "message": "",
+                        "goto": "Q7a"
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q8",
+                  "type": "SINGLE",
+                  "text": "Chị THÍCH HAY KHÔNG THÍCH VỀ MÙI của lạp xưởng này?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không thích",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không thích",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không thích cũng không ghét",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Thích",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Rất thích",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD5",
+                  "type": "EMPTY",
+                  "text": "PVV nói:\n“Bây giờ tôi sẽ hỏi chị một số câu hỏi về vị của cây lạp xưởng này”",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q9",
+                  "type": "SINGLE",
+                  "text": "Chị THÍCH HAY KHÔNG THÍCH VỀ VỊ của lạp xưởng này?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không thích",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không thích",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không thích cũng không ghét",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Thích",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Rất thích",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q10",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về ĐỘ MẶN của lạp xưởng này như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá nhạt/lạt so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi nhạt/lạt so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi mặn so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá mặn so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q11",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về ĐỘ NGỌT của lạp xưởng này như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá ít ngọt so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi ít ngọt so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi ngọt so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá ngọt so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q12",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về ĐỘ BÉO của lạp xưởng này như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá ít béo so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi ít béo so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi béo/ngậy so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá béo/ngậy so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q13",
+                  "type": "SINGLE",
+                  "text": "Chị THÍCH HAY KHÔNG THÍCH HẬU VỊ của lạp xưởng này sau khi ăn?\nLưu ý: Hậu vị là vị còn đọng lại ở trong miệng sau khi ăn",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không thích",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không thích",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không thích cũng không ghét",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Thích",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Rất thích",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopOrder()==3){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD6",
+                  "type": "EMPTY",
+                  "text": "PVV nói: \n“Bây giờ tôi sẽ hỏi chị một số câu hỏi về cảm giác khi ăn, khi nhai sản phẩm”",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q14",
+                  "type": "SINGLE",
+                  "text": "Chị THÍCH HAY KHÔNG THÍCH VỀ KẾT CẤU (CẢM GIÁC KHI NHAI) của lạp xưởng này?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Hoàn toàn không thích",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Không thích",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không thích cũng không ghét",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Thích",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Rất thích",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q15",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về ĐỘ CỨNG/BỞ KHI NHAI của lạp xưởng này như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá bở so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi bở so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi cứng so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá cứng so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q16",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về ĐỘ DAI CỦA PHẦN THỊT cây lạp xưởng này như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá ít dai so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi ít dai so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi dai so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá dai so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q17",
+                  "type": "SINGLE",
+                  "text": "Chị nhận xét về ĐỘ MỌNG NƯỚC của lạp xưởng này như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Quá khô so với ý tôi",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Hơi khô so với ý tôi",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Vừa phải hợp với ý tôi",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Hơi mọng nước so với ý tôi",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Quá mọng nước so với ý tôi",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q18",
+                  "type": "SINGLE",
+                  "text": "Nếu sản phẩm lạp xưởng này được bán ở nơi Chị hay mua lạp xưởng với mức giá hợp lý và trọng lượng 700 gram/ túi thì Ý ĐỊNH MUA của Chị như thế nào?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không mua",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có thể sẽ không mua",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không chắc có mua hoặc không",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Có thể sẽ mua",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ mua",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "Q19",
+                  "type": "OPEN",
+                  "text": "Theo chị thì lạp xưởng này cần cải thiện thêm điểm gì (Bất kể về hương vị, mùi, màu sắc, kết cấu,…), dù là ít nhất để chị thích nó hơn nữa?\n\n(Probe đến khi đáp viên nói không còn gì nữa mới thôi) \nPVV chú ý ghi lại hết tất cả các ý thích của đáp viên trước, sau đó làm rõ cho từng ý\n",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD7",
+                  "type": "EMPTY",
+                  "text": "PVV CẤT SẢN PHẨM ĐÁP VIÊN VỪA THỬ XONG VÀ DỌN DẸP GỌN BÀN TRƯỚC KHI THỬ MẪU KẾ TIẾP.",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopOrder()>1){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD8",
+                  "type": "EMPTY",
+                  "text": "PVV DỌN DẸP GỌN BÀN SAU ĐÓ ĐỂ 3 DĨA PHẦN SẢN PHẨM CÒN LẠI SAU KHI THỬ TRƯỚC MẶT ĐÁP VIÊN THEO THỨ TỰ THỬ TỪ TRÁI QUA PHẢI THEO ROTATION - THEO HƯỚNG CỦA ĐÁP VIÊN. \nSản phẩm thử lần 1: {0}\nSản phẩm thử lần 2: {1}\nSản phẩm thử lần 3: {2}",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(LoopOrder()<3){QuestionHide()};\nvar a1=MaSP()[0];\nvar a2=MaSP()[1];\nvar a3=MaSP()[2];\nSetQuestionText(CurrentQuestion(),[a1,a2,a3]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD9",
+                  "type": "EMPTY",
+                  "text": "PVV DỌN DẸP GỌN BÀN SAU ĐÓ ĐỂ 2 DĨA PHẦN SẢN PHẨM CÒN LẠI SAU KHI THỬ TRƯỚC MẶT ĐÁP VIÊN THEO THỨ TỰ THỬ TỪ TRÁI QUA PHẢI THEO ROTATION - THEO HƯỚNG CỦA ĐÁP VIÊN.\nSản phẩm thử lần 1: {0}\nSản phẩm thử lần 2: {1}",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!((LoopOrder()==2)&&(Contains(S0,[2,3])))){QuestionHide()};\nvar a1=MaSP()[0];\nvar a2=MaSP()[1];\nSetQuestionText(CurrentQuestion(),[a1,a2]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter2",
+              "name": "Chapter2",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "if(!Contains(S0,[1])){ChapterHide()};",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "R1",
+                  "type": "RANKING",
+                  "text": "Chị hãy xếp hạng 3 SẢN PHẨM chị vừa thử theo thứ hạng từ thích nhất đến ít thích nhất?\nVới 1 là Thích nhất, 2 là Thích thứ nhì và 3 là Thích thứ ba",
+                  "note": "SHOWTABLET – PVV ĐỂ ĐÁP VIÊN TỰ CHỌN CÂU TRẢ LỜI PHÙ HỢP",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Sản phẩm thử lần {0} 6A8",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "Sản phẩm thử lần {0} 9B2",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "Sản phẩm thử lần 3 5C7",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(MangSP()[0]==1){SetAnswerText(CurrentQuestion(),1,[\"1\"]);SetAnswerText(CurrentQuestion(),2,[\"2\"]);AnswerRandom(CurrentQuestion(),[1,2,3]);};\nif(MangSP()[0]==2){SetAnswerText(CurrentQuestion(),1,[\"2\"]);SetAnswerText(CurrentQuestion(),2,[\"1\"]);AnswerRandom(CurrentQuestion(),[2,1,3]);};",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "(Answer(\"Q6_\"+AnswerRank(CurrentQuestion(),1))<Answer(\"Q6_\"+AnswerRank(CurrentQuestion(),2)))||(Answer(\"Q6_\"+AnswerRank(CurrentQuestion(),2))<Answer(\"Q6_\"+AnswerRank(CurrentQuestion(),3)))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC VỚI Q6",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R2a",
+                  "type": "OPEN",
+                  "text": "Xin cho biết lý do vì sao Chị lại thích sản phẩm {0} NHẤT?\n(Probe đến khi đáp viên nói không còn gì nữa mới thôi) \nPVV chú ý ghi lại hết tất cả các ý thích của đáp viên trước, sau đó làm rõ cho từng ý  \n\nLưu ý:\n- Phải làm rõ ý như khi Đáp viên nói \"Vị mặn vừa hơn\" => làm rõ \"Vị mặn vừa hơn (ít mặn hơn SP kia)\"\n- Không chấp nhận ý “vừa phải hơn”\n- Chỉ tập trung vào SP thích nhất và không so sánh ngược lại",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[AnswerTextRank(R1,1)]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R2b",
+                  "type": "OPEN",
+                  "text": "Xin cho biết lý do vì sao Chị lại xếp sản phẩm {0} ở vị trí THỨ NHÌ trong 3 sản phẩm đã thử?\n(Probe đến khi đáp viên nói không còn gì nữa mới thôi) \nPVV chú ý ghi lại hết tất cả các ý chính của đáp viên trước, sau đó làm rõ cho từng ý",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[AnswerTextRank(R1,2)]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R2c",
+                  "type": "OPEN",
+                  "text": "Xin cho biết lý do vì sao Chị lại ÍT THÍCH sản phẩm {0} hơn 2 sản phẩm còn lại?\n(Probe đến khi đáp viên nói không còn gì nữa mới thôi) \nPVV chú ý ghi lại hết tất cả các ý chính của đáp viên trước, sau đó làm rõ cho từng ý",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[AnswerTextRank(R1,3)]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter3",
+              "name": "Chapter3",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "if(!Contains(S0,[2,3])){ChapterHide()};",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "R3",
+                  "type": "SINGLE",
+                  "text": "Sau khi ăn thử 2 sản phẩm lạp xưởng, Chị thích sản phẩm nào hơn?",
+                  "note": "SHOWTABLET – PVV ĐỂ ĐÁP VIÊN TỰ CHỌN CÂU TRẢ LỜI PHÙ HỢP",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "Sản phẩm thử lần {0} : 1S5",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "Sản phẩm thử lần {0} : 4R7",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(MangSP()[0]==4){SetAnswerText(CurrentQuestion(),1,[\"1\"]);SetAnswerText(CurrentQuestion(),2,[\"2\"]);AnswerRandom(CurrentQuestion(),[1,2]);};\nif(MangSP()[0]==5){SetAnswerText(CurrentQuestion(),1,[\"2\"]);SetAnswerText(CurrentQuestion(),2,[\"1\"]);AnswerRandom(CurrentQuestion(),[2,1]);};",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "(Contains(CurrentQuestion(),[1])&&(Answer(Q6_4)<Answer(Q6_5)))||(Contains(CurrentQuestion(),[2])&&(Answer(Q6_4)>Answer(Q6_5)))",
+                        "action": "Hard",
+                        "message": "SAI LOGIC VỚI Q6",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R4",
+                  "type": "OPEN",
+                  "text": "Xin cho biết lý do vì sao Chị lại thích sản phẩm {0} HƠN?\n(Probe đến khi đáp viên nói không còn gì nữa mới thôi) \nPVV chú ý ghi lại hết tất cả các ý thích của đáp viên trước, sau đó làm rõ cho từng ý  \n\nLưu ý:\n- Phải làm rõ ý như khi Đáp viên nói \"Vị mặn vừa hơn\" => làm rõ \"Vị mặn vừa hơn (ít mặn hơn SP kia)\"\n- Không chấp nhận ý “vừa phải hơn”\n- Chỉ tập trung vào SP thích hơn và không so sánh ngược lại",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "SetQuestionText(CurrentQuestion(),[AnswerText(R3)]);",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "Chapter4",
+              "name": "Chapter4",
+              "record": false,
+              "hide_back": false,
+              "random_question": false,
+              "on_enter": "",
+              "loop": {
+                "enabled_loop": false,
+                "loop_random": false,
+                "iterations": []
+              },
+              "questions": [
+                {
+                  "id": "HD10",
+                  "type": "EMPTY",
+                  "text": "PVV ĐỂ LẠI DĨA SẢN PHẨM {0} TRƯỚC MẶT ĐÁP VIÊN VÀ LẤY TÚI SẢN PHẨM MOCK-UP ĐỂ ĐƯA CHO ĐÁP VIÊN XEM VÀ NÓI: \n“BÂY GIỜ TÔI SẼ HỎI CHỊ VỀ SẢN PHẨM LẠP XƯỞNG NÀY”",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "var a=\"\";\nif(AnswerRank(R1,1)==1){a=\"6A8\";};\nif(AnswerRank(R1,1)==2){a=\"9B2\";};\nif((AnswerRank(R1,1)==3)&&(AnswerRank(R1,2)==1)){a=\"6A8\";}\nif((AnswerRank(R1,1)==3)&&(AnswerRank(R1,2)==2)){a=\"9B2\";}\nSetQuestionText(CurrentQuestion(),[a]);\nif(!Contains(S0,[1])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "HD11",
+                  "type": "EMPTY",
+                  "text": "PVV ĐỂ LẠI DĨA SẢN PHẨM {0} TRƯỚC MẶT ĐÁP VIÊN VÀ LẤY TÚI SẢN PHẨM MOCK-UP ĐỂ ĐƯA CHO ĐÁP VIÊN XEM VÀ NÓI: \n“BÂY GIỜ TÔI SẼ HỎI CHỊ VỀ SẢN PHẨM LẠP XƯỞNG NÀY”",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "var a=\"\";\nif(Contains(R3,[1])){a=\"1S5\";};\nif(Contains(R3,[2])){a=\"4R7\";};\nSetQuestionText(CurrentQuestion(),[a]);\nif(!Contains(S0,[2,3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R5a",
+                  "type": "SINGLE",
+                  "text": "Chị muốn mua sản phẩm lạp xưởng này như thế nào nếu nó được bán với MỨC GIÁ …,000/GÓI 700 GRAM tại cửa hàng/đại lý chuyên bán thực phẩm bảo quản lạnh?",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không mua",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có thể sẽ không mua",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không chắc có mua hoặc không",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Có thể sẽ mua",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ mua",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R5b",
+                  "type": "NUMBER",
+                  "text": "Theo Chị, mức giá bao nhiêu là phù hợp cho sản phẩm lạp xưởng này với GÓI 700 GRAM bán tại cửa hàng/đại lý chuyên bán thực phẩm bảo quản lạnh?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1000",
+                  "max": "999999999",
+                  "unit": "Đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(R5a,[1,2,3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R6a",
+                  "type": "SINGLE",
+                  "text": "Chị muốn mua sản phẩm lạp xưởng này như thế nào nếu nó được bán với MỨC GIÁ …,000/GÓI 280 GRAM tại siêu thị/đại siêu thị/siêu thị mini?\n",
+                  "note": "SHOWTABLET – PVV ĐỌC 1 LẦN THANG ĐIỂM CHO ĐÁP VIÊN",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chắc chắn sẽ không mua",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Có thể sẽ không mua",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Không chắc có mua hoặc không",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Có thể sẽ mua",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Chắc chắn sẽ mua",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "R6b",
+                  "type": "NUMBER",
+                  "text": "Theo Chị, mức giá bao nhiêu là phù hợp cho sản phẩm lạp xưởng này với GÓI 280 GRAM bán tại siêu thị/đại siêu thị/siêu thị mini?",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [],
+                  "topics": [],
+                  "min": "1000",
+                  "max": "999999999",
+                  "unit": "Đồng",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "topic_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "if(!Contains(R6a,[1,2,3])){QuestionHide()};",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "U1",
+                  "type": "MULTI",
+                  "text": "Chị thường mua LẠP XƯỞNG TƯƠI NƯỚNG ĐÁ dưới những hình thức nào sau đây?",
+                  "note": "SHOWTABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Mua lạp xưởng đã chế biến sẵn và ăn ngay tại nơi bán",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Mua lạp xưởng đã chế biến sẵn và mang về ăn",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Mua lạp xưởng chưa chế biến để tự chế biến tại nhà",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "!Contains(CurrentQuestion(),[3])",
+                        "action": "Hard",
+                        "message": "NGƯNG",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "U2",
+                  "type": "SINGLE",
+                  "text": "Chị thường mua LẠP XƯỞNG TƯƠI NƯỚNG ĐÁ ở đâu?",
+                  "note": "SHOW TABLET",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "1. Chợ truyền thống",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Cửa hàng tạp hóa",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Cửa hàng/đại lý chuyên bán lẻ các thực phẩm bảo quản lạnh",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Đại lý/nhà phân phối chuyên bán sỉ các thực phẩm bảo quản lạnh",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Siêu thị (Lotte/Winmart/Coopmart/Aeon/...)",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Cửa hàng tiện lợi (Circle K/ 7 Eleven/...)",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "7. Siêu thị mini (Winmart+/Winlife/Bách Hóa Xanh...)",
+                      "code": "7",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "8. Mua online trên các sàn thương mại điện tử (Shopee/Tiktok/Lazada/...)",
+                      "code": "8",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "9. Mua online trên các hội nhóm/ Mạng xã hội (Facebook/ Zalo/ …)",
+                      "code": "9",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "10. Mua của người quen/chị bè làm tại nhà",
+                      "code": "10",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "11. Mua của người nhà dưới quê gửi lên",
+                      "code": "11",
+                      "media": "",
+                      "is_other": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác: Ghi rõ …",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "",
+                  "max": "",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": []
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                },
+                {
+                  "id": "U3",
+                  "type": "MULTI",
+                  "text": "",
+                  "note": "",
+                  "media": "",
+                  "record": false,
+                  "readonly": false,
+                  "answers": [
+                    {
+                      "text": "DỊP ĐẶC BIỆT",
+                      "code": "100",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": true
+                    },
+                    {
+                      "text": "1. Cho việc chuẩn bị các dịp lễ nhanh gọn hơn (đám giỗ, tất niên...)",
+                      "code": "1",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "2. Cho trải nghiệm ẩm thực mới",
+                      "code": "2",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "3. Để tự thưởng cho bản thân",
+                      "code": "3",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "4. Cho những dịp tụ tập, tiệc tùng, picnic ngoài trời",
+                      "code": "4",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "5. Cho những dịp tụ tập, tiệc tùng tại nhà",
+                      "code": "5",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "6. Món quà/phần thưởng cho người thân/chị bè",
+                      "code": "6",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "BỮA ĂN PHỤ",
+                      "code": "200",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": true
+                    },
+                    {
+                      "text": "7. Ăn vội trên đường",
+                      "code": "7",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "8. Để ăn vặt cho đỡ buồn miệng",
+                      "code": "8",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "9. Để bổ sung năng lượng",
+                      "code": "9",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "10. Để chống đói vào lúc đói",
+                      "code": "10",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "11. Ăn nhẹ vào bữa xế chiều",
+                      "code": "11",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "12. Ăn nhẹ vào bữa khuya",
+                      "code": "12",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "BỮA ĂN CHÍNH",
+                      "code": "300",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": true
+                    },
+                    {
+                      "text": "13. Ăn kèm với các món ăn khác trong bữa sáng (cơm, bánh mì, mì gói,…)",
+                      "code": "13",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "14. Ăn kèm với các món ăn khác trong bữa trưa (cơm, bánh mì, mì gói,…)",
+                      "code": "14",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "15. Ăn kèm với các món ăn khác trong bữa tối (cơm, bánh mì, mì gói,…)",
+                      "code": "15",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "16. Thay thế cho bữa chính (sáng/trưa/tối) không kèm thêm món gì",
+                      "code": "16",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "97. Khác (nêu rõ) …….",
+                      "code": "97",
+                      "media": "",
+                      "is_other": true,
+                      "is_exclusive": false,
+                      "is_header": false
+                    },
+                    {
+                      "text": "99.",
+                      "code": "99",
+                      "media": "",
+                      "is_other": false,
+                      "is_exclusive": true,
+                      "is_header": false
+                    }
+                  ],
+                  "topics": [],
+                  "min": "1",
+                  "max": "999",
+                  "unit": "",
+                  "display_columns": 1,
+                  "no_answer": false,
+                  "integer_only": true,
+                  "realtime": false,
+                  "realcam": false,
+                  "options": {
+                    "answer_random": false,
+                    "search": false
+                  },
+                  "logic": {
+                    "on_enter": "",
+                    "on_next": "",
+                    "rules": [
+                      {
+                        "condition": "(!Contains(U1,[1,2]))&&Contains(U3,[7])",
+                        "action": "Hard",
+                        "message": "SAI LOGIC",
+                        "goto": ""
+                      }
+                    ]
+                  },
+                  "conjoint": {},
+                  "number_grid": {},
+                  "form": {}
+                }
+              ],
+              "children": []
+            }
+          ]
         },
         {
           "id": "ChapterEnd",
