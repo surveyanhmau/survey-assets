@@ -140,7 +140,7 @@
                 "search": false
               },
               "logic": {
-                "on_enter": "",
+                "on_enter": "SetAnswer(CurrentQuestion(),[1,2,3,4,5,6]);",
                 "on_next": "",
                 "rules": [
                   {
