@@ -62,31 +62,73 @@
             },
             {
               "id": "Q0",
-              "type": "SINGLE",
-              "text": "Thỏa thuận xử lý và bảo vệ dữ liệu cá nhân\nTrước khi sử dụng dịch vụ, vui lòng đọc và xác nhận Biên bản thỏa thuận về xử lý và bảo vệ dữ liệu cá nhân khách hàng VNPT.\n<1.html>",
+              "type": "MULTI",
+              "text": "Thỏa thuận xử lý và bảo vệ dữ liệu cá nhân\nTrước khi sử dụng dịch vụ, vui lòng đọc và xác nhận Biên bản thỏa thuận về xử lý và bảo vệ dữ liệu cá nhân khách hàng VNPT.\n<1.html>\nPhụ lục 01: Xác nhận sự đồng ý đối với mục đích xử lý dữ liệu cá nhân\nGhi chú: Quý khách có quyền tích thêm các mục đích quy định tại khoản 3, 4, 5, 6 Điều 3 Biên Bản.\nBằng việc đánh dấu vào các ô đồng ý dưới đây, Khách hàng xác nhận đồng ý cho VNPT xử lý dữ liệu cá nhân cho các mục đích như sau:",
               "note": "",
               "media": "",
               "record": false,
               "readonly": false,
               "answers": [
                 {
-                  "text": "1. Đồng ý",
+                  "text": "1. Cung cấp Sản phẩm, hàng hóa, dịch vụ cho Khách hàng theo Hợp đồng. (Theo khoản 1 Điều 3 Biên Bản)",
                   "code": "1",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 },
                 {
-                  "text": "2. Không đồng ý",
+                  "text": "2. Thực hiện các nghĩa vụ của VNPT theo quy định của pháp luật. (Theo khoản 2 Điều 3 Biên Bản)",
                   "code": "2",
                   "media": "",
                   "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "3. Nâng cao chất lượng sản phẩm, hàng hóa, dịch vụ mà VNPT cung cấp cho Khách hàng. (Theo khoản 3 Điều 3 Biên Bản)",
+                  "code": "3",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "4. Kinh doanh dịch vụ tiếp thị, quảng cáo, giới thiệu sản phẩm, hàng hóa, dịch vụ và hoạt động có tính chất thương mại khác phù hợp với nhu cầu của Khách hàng hoặc VNPT cho rằng Khách hàng quan tâm. (Theo khoản 4 Điều 3 Biên Bản)",
+                  "code": "4",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "5. Kinh doanh dịch vụ nghiên cứu thị trường, thăm dò dư luận, môi giới. (Theo khoản 5 Điều 3 Biên Bản)",
+                  "code": "5",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "6. Tổ chức giới thiệu và xúc tiến thương mại. (Theo khoản 6 Điều 3 Biên Bản)",
+                  "code": "6",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
+                  "is_header": false
+                },
+                {
+                  "text": "Tôi xác nhận đã đọc, hiểu và đồng ý toàn bộ nội dung của Biên bản thỏa thuận về xử lý và bảo vệ dữ liệu cá nhân khách hàng",
+                  "code": "7",
+                  "media": "",
+                  "is_other": false,
+                  "is_exclusive": false,
                   "is_header": false
                 }
               ],
               "topics": [],
-              "min": "",
-              "max": "",
+              "min": "1",
+              "max": "999",
               "unit": "",
               "display_columns": 1,
               "no_answer": false,
@@ -102,9 +144,9 @@
                 "on_next": "",
                 "rules": [
                   {
-                    "condition": "Contains(CurrentQuestion(),[2])",
+                    "condition": "(!Contains(CurrentQuestion(),[1]))||(!Contains(CurrentQuestion(),[2]))||(!Contains(CurrentQuestion(),[3]))||(!Contains(CurrentQuestion(),[4]))||(!Contains(CurrentQuestion(),[5]))||(!Contains(CurrentQuestion(),[6]))||(!Contains(CurrentQuestion(),[7]))",
                     "action": "Hard",
-                    "message": "ĐÓNG",
+                    "message": "Để bỏ chọn một, một số hoặc tất cả mục đích xử lý dữ liệu cá nhân, vui lòng đến cửa hàng, các kênh giao dịch trực tiếp khác của VNPT hoặc liên hệ tổng đài 18001091 (0đ) để được hỗ trợ.",
                     "goto": ""
                   }
                 ]
