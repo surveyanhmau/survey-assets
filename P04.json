@@ -15,6 +15,103 @@
       },
       "questions": [
         {
+          "id": "Q10",
+          "type": "WINPICTURE",
+          "text": "Sau đây chúng tôi sẽ hiển thị những cặp ảnh, bạn hãy chọn ra ảnh mà bạn cảm thấy tốt hơn",
+          "note": "",
+          "media": "",
+          "record": false,
+          "readonly": false,
+          "answers": [
+            {
+              "text": "",
+              "code": "1",
+              "media": "1.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "2",
+              "media": "2.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "3",
+              "media": "3.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "4",
+              "media": "4.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "5",
+              "media": "5.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "6",
+              "media": "6.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "7",
+              "media": "7.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "8",
+              "media": "8.jpg",
+              "is_other": false,
+              "is_header": false
+            },
+            {
+              "text": "",
+              "code": "9",
+              "media": "9.jpg",
+              "is_other": false,
+              "is_header": false
+            }
+          ],
+          "topics": [],
+          "min": "",
+          "max": "",
+          "unit": "",
+          "display_columns": 1,
+          "no_answer": false,
+          "integer_only": true,
+          "realtime": false,
+          "realcam": false,
+          "options": {
+            "answer_random": true,
+            "search": false,
+            "record": false,
+            "max": 2
+          },
+          "logic": {
+            "on_enter": "",
+            "on_next": "",
+            "rules": []
+          },
+          "conjoint": {},
+          "number_grid": {},
+          "form": {}
+        },
+        {
           "id": "PVV",
           "type": "OPEN",
           "text": "Ghi nhận tên PVV mời",
